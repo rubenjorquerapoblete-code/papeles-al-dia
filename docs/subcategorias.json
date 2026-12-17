@@ -1,0 +1,534 @@
+{
+  "revisado": "2026-12-17",
+  "subcategorias": [
+    {
+      "slug": "reunificacion-familiar",
+      "nombre": "Reunificación familiar",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reunificacion-familiar/",
+      "para_quien": "Personas extranjeras con vínculo con una persona chilena o extranjera titular de Residencia Definitiva: cónyuge o figura análoga, padre o madre, hijo/a menor de 18 años, hijo/a con discapacidad, hijo/a soltero/a menor de 24 años que esté estudiando, o menor de edad bajo su cuidado personal o curaduría.",
+      "donde_postular": "Ambos: en el Portal de Trámites Digitales, opción “Residencia Temporal en el extranjero” si estás fuera de Chile, o “Residencia Temporal en Chile” si estás dentro del país.",
+      "documentos": [
+        "Documento de identificación: desde el extranjero, pasaporte vigente; en Chile, se acepta documento de identidad vigente.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco, sin accesorios (JPG o PNG).",
+        "Cónyuge: Certificado de Matrimonio con la persona chilena o residente definitivo.",
+        "Unión civil: Certificado de Unión Civil.",
+        "Hijo/a menor de 18 años: certificado de nacimiento y Declaración de Cuidados y expensas firmada ante notario con firma electrónica avanzada.",
+        "Hijo/a soltero/a de 18 a 24 años que estudia: certificado de nacimiento y certificado de matrícula o alumno regular de institución chilena reconocida por el Estado.",
+        "Hijo/a con discapacidad: certificado de nacimiento y acreditar la discapacidad. En Chile: Certificado de Inscripción en el Registro Nacional de la Discapacidad (Registro Civil), Resolución de la COMPIN, o certificado de la institución oficial del país de origen legalizado o apostillado. Desde el exterior: certificado de la institución oficial del país de origen, legalizado o apostillado.",
+        "Menor al cuidado: certificado de nacimiento, Declaración de Cuidados y expensas, y certificado de tutoría o custodia.",
+        "Madre o padre: certificado de nacimiento del hijo/a chileno/a (Registro Civil) o del titular de Residencia Definitiva.",
+        "Si estás en Chile con Permanencia Transitoria: copia de la Tarjeta Única Migratoria (TUM) o del timbre de ingreso."
+      ],
+      "duracion_y_prorroga": "Se puede pedir prórroga acreditando que se mantiene vigente el vínculo con la persona chilena o titular de Residencia Definitiva.",
+      "puede_trabajar": "Sí, puede desempeñar actividades lícitas remuneradas, con los límites del Código del Trabajo para menores de edad.",
+      "notas": [
+        "Pasaporte con vigencia no inferior a un año desde la solicitud (solicitudes desde el exterior).",
+        "Certificado de antecedentes con vigencia no superior a 60 días desde su emisión.",
+        "Documentos en idioma distinto del español o inglés: traducción oficial.",
+        "Documentos extranjeros: apostillados o legalizados.",
+        "Documentos privados: adjuntar dentro de 30 días desde su emisión; públicos: dentro de 60 días.",
+        "Todo documento en PDF."
+      ]
+    },
+    {
+      "slug": "actividades-remuneradas",
+      "nombre": "Extranjeros que desarrollan actividades lícitas remuneradas",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/actividades-remuneradas/",
+      "para_quien": "Personas extranjeras que quieren establecerse en Chile por un tiempo limitado para trabajar con contrato (subordinación o dependencia) o con una oferta formal de trabajo aceptada. También incluye contratos de prestación de servicios.",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior.",
+      "documentos": [
+        "Pasaporte vigente.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Contrato de trabajo, contrato de prestación de servicios, o carta de oferta de trabajo protocolizada ante notario público chileno más carta del solicitante aceptando la oferta, firmada ante el Consulado.",
+        "Acreditar liquidez para la contratación del solicitante.",
+        "Carpeta Tributaria del empleador o contratante (si tiene Inicio de Actividades); si no, acreditar solvencia económica suficiente.",
+        "Empleador sin fines de lucro: certificado de vigencia y certificado del directorio de la personalidad jurídica (Registro Civil).",
+        "Empleador con fines de lucro: documento de representación legal de quien firma; en prestación de servicios u oferta, certificado de Inicio de Actividades del SII."
+      ],
+      "duracion_y_prorroga": "Con contrato: hasta dos años, prorrogable por dos años de manera sucesiva. Con oferta laboral: permiso de 90 días corridos; al presentar el contrato definitivo se otorga prórroga de 1 año. La vigencia se cuenta desde el ingreso al país.",
+      "puede_trabajar": "Sí, es un permiso para trabajar. Puede cambiar de empleador sin informar a SERMIG, salvo en el permiso de 90 días por oferta laboral.",
+      "notas": [
+        "Con oferta laboral: 45 días corridos desde el ingreso para presentar copia del contrato autorizada ante notario y constancia de inscripción electrónica (art. 9° bis Código del Trabajo).",
+        "Si el contrato con quien hizo la oferta no se concreta, SERMIG deja sin efecto el permiso de 90 días y dispone el abandono del país.",
+        "El contrato debe firmarlo el empleador ante notario chileno y la persona extranjera ante el consulado competente.",
+        "Trabajo por cuenta propia: contrato previo con chileno o residente definitivo, por servicios que excedan 90 días corridos, celebrado ante el Consulado.",
+        "Prórroga: acreditar que continúa desarrollando actividades lícitas remuneradas.",
+        "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
+      ]
+    },
+    {
+      "slug": "estudiantes",
+      "nombre": "Estudiantes de establecimientos reconocidos por el Estado",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/estudiantes/",
+      "para_quien": "Personas extranjeras que quieren establecerse en Chile para estudiar en establecimientos educacionales reconocidos por el Estado.",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior.",
+      "documentos": [
+        "Pasaporte vigente.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Certificado de alumno regular o certificado de matrícula.",
+        "Acreditar sustento económico: depósitos bancarios, giros periódicos, declaración jurada de expensas de su mantenedor en Chile firmada ante notario (quien debe acreditar ingresos), entre otros.",
+        "Si es becado: certificado de beca con período, financiamiento y centro de estudios."
+      ],
+      "duracion_y_prorroga": "Prórroga: acreditar que sigue con los estudios que dieron lugar al permiso y el sustento económico.",
+      "puede_trabajar": "Sí, hasta 30 horas semanales, sin autorización adicional, en la entidad educacional o con cualquier otro empleador.",
+      "notas": [
+        "Si excede las 30 horas semanales puede perder la calidad de estudiante.",
+        "El permiso se puede revocar si pierde la calidad de estudiante regular, salvo caso fortuito o fuerza mayor.",
+        "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
+        "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
+      ]
+    },
+    {
+      "slug": "trabajadores-de-temporada",
+      "nombre": "Trabajadores de temporada",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/trabajadores-de-temporada/",
+      "para_quien": "Personas extranjeras que quieren ingresar a Chile para trabajos estacionales específicos por períodos limitados, únicos o interanuales. Requiere contrato con empleador con inicio de actividades en el SII, o una oferta formal si es nacional de un país con convenio bilateral de trabajadores temporarios.",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior.",
+      "documentos": [
+        "Pasaporte vigente.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Contrato de trabajo, o carta de oferta de trabajo protocolizada ante notario chileno más carta de aceptación firmada ante el Consulado.",
+        "Acreditar liquidez para la contratación del solicitante.",
+        "Empleador sin fines de lucro: certificado de vigencia y del directorio de la personalidad jurídica (Registro Civil).",
+        "Empleador con fines de lucro: documento de representación legal; con oferta, certificado de Inicio de Actividades del SII."
+      ],
+      "duracion_y_prorroga": "Hasta 5 años, prorrogable por 2 años más. La estadía no puede superar 6 meses en cada año calendario.",
+      "puede_trabajar": "Sí, en trabajos de temporada. Si termina el contrato puede cambiar de empleador sin informar a SERMIG.",
+      "notas": [
+        "Si el análisis es favorable se entrega un Certificado de Residencia Temporal en trámite para ingresar al país.",
+        "Al ingresar tiene 45 días para presentar copia del contrato autorizada ante notario chileno y constancia de inscripción electrónica (art. 9º bis Código del Trabajo). Si no, SERMIG puede rechazar la solicitud y ordenar el abandono del país.",
+        "El contrato debe firmarlo el empleador ante notario chileno y la persona extranjera ante el consulado.",
+        "Si necesita trabajar más de 6 meses al año, puede cambiar a la subcategoría de actividades lícitas remuneradas sin salir del país; ese tiempo como temporero no cuenta para la Residencia Definitiva.",
+        "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
+      ]
+    },
+    {
+      "slug": "custodia-de-gendarmeria",
+      "nombre": "Extranjeros bajo custodia de Gendarmería de Chile",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/custodia-de-gendarmeria/",
+      "para_quien": "Personas extranjeras bajo control de Gendarmería: cumpliendo pena privativa de libertad, en prisión preventiva, en libertad vigilada o con penas sustitutivas de la Ley 18.216.",
+      "donde_postular": "Desde Chile. Gendarmería ingresa la solicitud para personas en prisión preventiva o cumpliendo pena; las personas con pena sustitutiva o libertad condicional la gestionan directamente en el Portal de Trámites Digitales.",
+      "documentos": [
+        "Documento de identidad.",
+        "Titulares de Permanencia Transitoria: copia de la TUM o del timbre de ingreso.",
+        "Certificado de antecedentes penales apostillado o legalizado del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Informe de Gendarmería (con extracto de filiación penal si corresponde y otros documentos laborales o familiares).",
+        "Copia de sentencia firme y ejecutoriada, resolución de prisión preventiva o documento con la medida de libertad vigilada o de la Ley 18.216.",
+        "Si tiene hijo o cónyuge chileno: certificado de nacimiento, matrimonio o unión civil."
+      ],
+      "duracion_y_prorroga": "",
+      "puede_trabajar": "",
+      "notas": [
+        "Certificado de antecedentes con vigencia no superior a 60 días.",
+        "Gendarmería orienta a la persona condenada y facilita la documentación."
+      ]
+    },
+    {
+      "slug": "tribunales-de-justicia",
+      "nombre": "Extranjeros que se encuentran en Chile por orden de Tribunales de Justicia nacionales",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/tribunales-de-justicia/",
+      "para_quien": "Personas extranjeras que están en Chile o deben trasladarse al país por orden de Tribunales de Justicia chilenos, mientras sea necesario para el proceso judicial en que son parte.",
+      "donde_postular": "La solicitud la ingresa un funcionario/a del Tribunal en el Portal de Trámites Digitales de SERMIG.",
+      "documentos": [
+        "Documento de identificación.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Certificado de causa emitido por el tribunal respectivo."
+      ],
+      "duracion_y_prorroga": "",
+      "puede_trabajar": "",
+      "notas": [
+        "Certificado de antecedentes con vigencia no superior a 60 días.",
+        "Titulares de Permanencia Transitoria: copia de la TUM o del timbre de ingreso."
+      ]
+    },
+    {
+      "slug": "razones-humanitarias",
+      "nombre": "Razones humanitarias",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/razones-humanitarias/",
+      "para_quien": "Personas extranjeras que se encuentran en Chile y son víctimas de algún tipo de violencia o vulnerabilidad.",
+      "donde_postular": "La ficha indica que es para personas que se encuentran en Chile. Cada caso tiene su propio procedimiento.",
+      "documentos": [],
+      "duracion_y_prorroga": "",
+      "puede_trabajar": "",
+      "notas": [
+        "Se subclasifica en 5 casos con requisitos distintos: niños, niñas y adolescentes; embarazadas; trata de personas; tráfico ilícito de personas; violencia intrafamiliar o de género.",
+        "Fichas de cada caso: /residencia-temporal/subcategorias/nna/, /embarazadas/, /trata/, /trafico/, /vif/."
+      ]
+    },
+    {
+      "slug": "acuerdos-internacionales",
+      "nombre": "Personas acogidas a acuerdos internacionales",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/acuerdos-internacionales/",
+      "para_quien": "Nacionales o residentes de Estados con acuerdos internacionales vigentes con Chile que autorizan residir temporalmente en el país. Incluye Working Holiday y capítulos de entrada temporal de Tratados de Libre Comercio.",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior. Working Holiday: en el Portal de Trámites Digitales, tipo de residencia “Tratados Internacionales”, opción “Working Holiday”.",
+      "documentos": [
+        "Hoja de identificación del pasaporte con vigencia no inferior a un año.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Documentos de suficiencia económica.",
+        "Documentos exigidos en el acuerdo o tratado correspondiente."
+      ],
+      "duracion_y_prorroga": "Los requisitos y efectos son los establecidos en el acuerdo o tratado aplicable.",
+      "puede_trabajar": "Working Holiday permite vivir y trabajar en Chile por un periodo limitado.",
+      "notas": [
+        "Working Holiday: Alemania, Australia, Austria, Canadá (Movilidad de Jóvenes), Corea, Dinamarca, Francia, Hungría, Irlanda, Islandia, Japón, Luxemburgo, Nueva Zelanda, Polonia, Portugal, República Checa, Suecia (suspendido), Suiza (Convenio de Trabajo para Pasantes) y Alianza del Pacífico (Colombia, México, Perú).",
+        "TLC con entrada temporal: Australia, Brasil, Canadá, Centroamérica, Colombia, Corea del Sur, Estados Unidos, México, Perú.",
+        "Admite dependientes según art. 74 Ley 21.325; excepcionalmente, el Acuerdo Working Holiday.",
+        "Los documentos no se exigen si el tratado exime expresamente de presentarlos.",
+        "Antecedentes con vigencia no superior a 60 días."
+      ]
+    },
+    {
+      "slug": "religiosos",
+      "nombre": "Personas religiosas de cultos reconocidos oficialmente",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/religiosos/",
+      "para_quien": "Personas extranjeras que pertenecen a una entidad religiosa constituida legalmente en Chile (Ley 19.638) y necesitan permanecer en el país por razones vinculadas directamente con el ejercicio del culto.",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior.",
+      "documentos": [
+        "Pasaporte vigente.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Certificado de la Iglesia, congregación o culto con la individualización del solicitante, el objeto de sus actividades en Chile y la declaración de que se hará cargo de los gastos de manutención.",
+        "Certificado de personalidad jurídica (Registro Civil).",
+        "Certificado de directorio (Registro Civil).",
+        "Informe favorable de la Oficina Nacional de Asuntos Religiosos (ONAR) de SEGPRES."
+      ],
+      "duracion_y_prorroga": "Se puede pedir prórroga acreditando la continuidad de las actividades que dieron origen al permiso.",
+      "puede_trabajar": "",
+      "notas": [
+        "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
+        "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días.",
+        "Documentos privados: dentro de 30 días desde su emisión; públicos: dentro de 60 días. Todo en PDF."
+      ]
+    },
+    {
+      "slug": "tratamiento-medico",
+      "nombre": "Extranjeros que se encuentran bajo tratamiento médico",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/tratamiento-medico/",
+      "para_quien": "Personas extranjeras bajo tratamientos médicos que deban iniciarse o continuarse ante prestadores de salud inscritos en la Superintendencia de Salud y con domicilio en Chile.",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior.",
+      "documentos": [
+        "Pasaporte vigente.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Certificado médico con la enfermedad, tipo de tratamiento, duración y costo.",
+        "Documentos que acrediten medios económicos para subsistir y financiar el tratamiento (basta un seguro de salud con coberturas suficientes para el tratamiento)."
+      ],
+      "duracion_y_prorroga": "Prórroga: acreditar la continuidad del tratamiento y solvencia económica para los gastos durante la residencia.",
+      "puede_trabajar": "",
+      "notas": [
+        "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
+        "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
+      ]
+    },
+    {
+      "slug": "jubilados-y-rentistas",
+      "nombre": "Extranjeros jubilados y rentistas",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/jubilados-y-rentistas/",
+      "para_quien": "Personas con pensión por jubilación de su país de residencia, o con rentas constantes por bienes raíces o activos financieros. El monto debe recibirse de forma regular y cubrir al menos sus necesidades básicas según indicadores del Ministerio de Desarrollo Social y Familia.",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior.",
+      "documentos": [
+        "Pasaporte vigente.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Jubilados: certificado de jubilación con monto y duración, legalizado o apostillado.",
+        "Jubilados: comprobante del último pago de pensión, legalizado o apostillado.",
+        "Rentista de bienes raíces: certificado de dominio del bien (legalizado o apostillado, no necesario si el bien está en Chile), contrato de arriendo legalizado o apostillado y documentos de ingresos por arriendo.",
+        "Rentista de activos financieros: certificado de titularidad de los activos (legalizado o apostillado, no necesario si rentan en Chile) y documentos de los ingresos que generan."
+      ],
+      "duracion_y_prorroga": "Prórroga: jubilados acreditan mantener la condición de jubilado y solvencia económica; rentistas acreditan con documentación vigente su condición de rentista y recursos suficientes.",
+      "puede_trabajar": "",
+      "notas": [
+        "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
+        "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
+      ]
+    },
+    {
+      "slug": "ex-titulares-residencia-definitiva",
+      "nombre": "Ex titulares de Residencia Definitiva",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/ex-titulares-residencia-definitiva/",
+      "para_quien": "Personas extranjeras que alguna vez tuvieron Residencia Definitiva (o Permanencia Definitiva bajo el DL 1.094) y se les revocó tácitamente según el art. 43 del DL 1.094 o el art. 83 de la Ley 21.325.",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior.",
+      "documentos": [
+        "Pasaporte vigente.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Documentos de sustento económico que cubra al menos las necesidades básicas según indicadores del Ministerio de Desarrollo Social y Familia."
+      ],
+      "duracion_y_prorroga": "",
+      "puede_trabajar": "",
+      "notas": [
+        "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
+        "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
+      ]
+    },
+    {
+      "slug": "inversionistas",
+      "nombre": "Inversionistas y personal relacionado",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/inversionistas/",
+      "para_quien": "Representantes legales y gerentes de empresas extranjeras que buscan invertir en Chile un monto igual o superior a quinientos mil dólares de EE.UU. (o equivalente) para producir bienes o servicios. También gerentes, alta dirección y personal técnico especialista contratados en empresas en Chile controladas por un inversionista extranjero con al menos 10% del derecho a voto o del capital.",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior.",
+      "documentos": [
+        "Pasaporte vigente.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Carta de Patrocinio emitida por la Agencia de Promoción de Inversión Extranjera (InvestChile).",
+        "Documento con los detalles de la inversión: objeto, monto y naturaleza de las funciones.",
+        "Si es dueño/a o socio/a de una empresa constituida, puede agregar: escritura de constitución y modificaciones, certificado de inicio de actividades, carpeta tributaria electrónica y pago de patente municipal."
+      ],
+      "duracion_y_prorroga": "Prórroga: documentos del progreso en la materialización de la inversión, carpeta tributaria electrónica de la empresa, comprobante de patente municipal del periodo y documentos del vínculo contractual y renta asociada (apostillados o legalizados). Es condición la ejecución del Proyecto de Inversión y presentar la información como empresa consolidada.",
+      "puede_trabajar": "",
+      "notas": [
+        "Carta de Patrocinio: https://tools.investchile.gob.cl/carta-patrocinio",
+        "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
+        "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
+      ]
+    },
+    {
+      "slug": "negocios",
+      "nombre": "Negocios de múltiple entrada",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/negocios/",
+      "para_quien": "Personas extranjeras que deben entrar regularmente a Chile para gestiones ejecutivas o directivas relacionadas con negocios o inversiones que empresas mantienen en Chile.",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior.",
+      "documentos": [
+        "Pasaporte vigente.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de 18 años).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Documento con los motivos de la visita y los intereses económicos y comerciales.",
+        "Carta o certificado de la institución extranjera que representa, con su función, intereses y renta asociada, apostillado o legalizado."
+      ],
+      "duracion_y_prorroga": "La estadía total durante las visitas no puede sumar más de seis meses en cada año calendario. Prórroga: acreditar la continuidad de las actividades que dieron origen al permiso.",
+      "puede_trabajar": "",
+      "notas": [
+        "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
+        "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
+      ]
+    },
+    {
+      "slug": "reciprocidad-internacional",
+      "nombre": "Mercosur: Principio de reciprocidad internacional",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/",
+      "para_quien": "Nacionales de los Estados Partes del acuerdo Mercosur, Bolivia y Chile: ciudadanos/as de Argentina, Bolivia, Brasil, Paraguay y Uruguay (art. 70 N° 13 Ley 21.325).",
+      "donde_postular": "Desde el extranjero. Trámite disponible solo desde el exterior.",
+      "documentos": [
+        "Pasaporte vigente; Bolivia puede presentar DNI vigente por convenio bilateral.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de edad).",
+        "Fotografía reciente a color, fondo blanco (JPG o PNG)."
+      ],
+      "duracion_y_prorroga": "Vigencia de hasta 2 años. Prórroga: acreditar la continuidad de las actividades que dieron origen al permiso.",
+      "puede_trabajar": "Sí, puede desempeñar actividades lícitas remuneradas, con los límites del Código del Trabajo para menores de edad.",
+      "notas": [
+        "Costo según nacionalidad en la sección de aranceles migratorios: https://serviciomigraciones.cl/aranceles-migratorios/",
+        "El Acuerdo Migratorio Bolivia-Chile eliminó el arancel de solicitud para nacionales bolivianos.",
+        "Guía paso a paso oficial: https://serviciomigraciones.cl/wp-content/uploads/2023/12/Guia-Reciprocidad-internacional.pdf",
+        "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
+        "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
+      ]
+    },
+    {
+      "slug": "embarazadas",
+      "nombre": "Residencia para embarazadas",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/embarazadas/",
+      "para_quien": "Mujeres extranjeras mayores de 18 años que están en Chile con Permanencia Transitoria o Residencia Temporal y tienen un certificado médico de embarazo. Es un caso de razones humanitarias.",
+      "donde_postular": "Desde Chile. Trámite disponible solo desde Chile, opción “Residencia Temporal en Chile” > “Otro tipo de residencia > Embarazadas”. Puede pedirlo la mujer o el Servicio de Salud correspondiente.",
+      "documentos": [
+        "Pasaporte o documento de identificación del país de origen.",
+        "Certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años.",
+        "Fotografía reciente a color, con fondo blanco.",
+        "Tarjeta Única Migratoria (TUM) o último Estampado Electrónico.",
+        "Certificado de embarazo del profesional tratante de la Red Asistencial del Ministerio de Salud, legalizado ante Notario Público con firma electrónica avanzada."
+      ],
+      "duracion_y_prorroga": "",
+      "puede_trabajar": "",
+      "notas": [
+        "Al enviar la solicitud llega un comprobante al correo, que puede servir para salir de Chile si es necesario.",
+        "Si la solicitud es acogida, se pide entregar el certificado de embarazo original.",
+        "Si cumple los requisitos, recibe el Certificado de Residencia Temporal en trámite.",
+        "Tras otorgarse: descargar el Estampado Electrónico (previo pago si corresponde) y pedir hora en el Registro Civil para la cédula dentro de 30 días; si no, sanción según art. 106 Ley 21.325.",
+        "Con RUN vigente puede acceder a atención pre y post natal en salud pública, licencias y fuero maternal, subsidio familiar, asignación maternal y subsidio al recién nacido.",
+        "Antecedentes con vigencia no superior a 60 días."
+      ]
+    }
+  ],
+  "tramites": [
+    {
+      "slug": "prorroga",
+      "nombre": "Prórroga de Residencia Temporal",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/prorroga/",
+      "resumen": "Solicitud para renovar el permiso de Residencia Temporal actual, manteniendo la misma subcategoría y calidad. Se hace en Chile, en el Portal de Trámites Digitales, con ClaveÚnica o cuenta del postulante. Trámite disponible solo desde Chile.",
+      "pasos": [
+        "Revisa que estás dentro de los últimos 90 días anteriores al vencimiento de tu permiso.",
+        "Ingresa al Portal de Trámites Digitales (https://tramites.serviciomigraciones.cl/) con ClaveÚnica o tu cuenta.",
+        "Adjunta la documentación general: hoja de identificación del pasaporte o documento de identidad; Estampado Electrónico o Visa consular (con la hoja del pasaporte con timbre de ingreso); Cédula de Identidad chilena; certificado de antecedentes penales del país de origen o de residencia en los últimos 5 años (mayores de edad); fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Adjunta la documentación específica de tu subcategoría, que acredite que mantienes las condiciones por las que se te otorgó el permiso.",
+        "Si trabajas con contrato: certificado de vigencia de contrato firmado ante notario y certificados de cotizaciones previsionales de AFP y Salud. Si trabajas por cuenta propia: contrato civil o mercantil vigente y certificados del SII. En ambos casos: carpeta tributaria del empleador o contratante, o acreditar su solvencia económica.",
+        "Envía la solicitud."
+      ],
+      "notas": [
+        "Plazo: dentro de los últimos 90 días anteriores al vencimiento del permiso actual.",
+        "Todas las subcategorías se pueden prorrogar por dos años de manera sucesiva, salvo trabajadores de temporada (solo hasta 2 años adicionales) y el permiso para mujeres embarazadas (no se puede prorrogar).",
+        "Si pides la prórroga con el permiso vencido, debes declarar tu infracción y pagar una multa (Declaración de infracción: https://tramites.extranjeria.gob.cl/tramites/ver_ficha/280).",
+        "Puede pedirla quien tenga Residencia Temporal otorgada bajo la antigua ley o la Ley 21.325.",
+        "Certificado de antecedentes con vigencia no superior a 60 días. Documentos extranjeros apostillados o legalizados; privados dentro de 30 días y públicos dentro de 60 días desde su emisión; todo en PDF."
+      ]
+    },
+    {
+      "slug": "estampado",
+      "nombre": "Estampado Electrónico",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/estampado-electronico/",
+      "resumen": "Documento digital que acredita la condición de residente temporal en Chile. Reemplaza el estampado físico en el pasaporte y tiene validez legal en todo el país. Incluye datos del titular, subcategoría y fecha de vencimiento. No tiene costo adicional al pago de derechos de residencia.",
+      "pasos": [
+        "Solicitud desde Chile a partir del 14 de mayo de 2022 (o Residencia Temporal otorgada tras rechazo de Residencia Definitiva): paga los derechos si corresponde; recibirás automáticamente el Estampado Electrónico ACTIVADO en tu correo. También queda en la bandeja de entrada del Portal de Trámites Digitales.",
+        "Solicitud desde Chile antes del 14 de mayo de 2022: paga los derechos; 10 días después entra al Portal, trámite “Estampado Electrónico” (https://tramites.extranjeria.gob.cl/tramites/iniciar/272), con los datos de la resolución o de tu documento de identidad.",
+        "Solicitud desde el exterior o recurso administrativo digital: entra al Portal con la misma cuenta, ve a la bandeja de entrada, busca el trámite por su ID y descarga el documento.",
+        "Recurso administrativo en papel: usa el trámite “Estampado Electrónico” en el Portal con los datos de la resolución o tu documento.",
+        "Revisa tus datos antes de descargar. Si hay un error, pide una rectificación.",
+        "Luego pide hora en el Registro Civil para tu Cédula de Identidad."
+      ],
+      "notas": [
+        "Permiso otorgado en el extranjero: 120 días hábiles desde la notificación para descargar el EE; luego 90 días corridos para ingresar a Chile.",
+        "Permiso otorgado en Chile: plazo de 180 días corridos para pagar los derechos.",
+        "Datos para descargar con la resolución: fecha de nacimiento, nacionalidad, fecha y número de la resolución. Con documento: tipo de documento, número de pasaporte o DNI, país otorgante y fecha de nacimiento.",
+        "Dependientes solo pueden descargarlo cuando el titular haya obtenido y activado su Estampado.",
+        "Permisos otorgados después del 12 de febrero de 2022 ya NO se registran en la PDI.",
+        "Cédula: si obtuviste la residencia en el exterior, pide hora en el Registro Civil dentro de 30 días desde tu ingreso a Chile; si la obtuviste en Chile, dentro de 30 días desde la descarga del Estampado. Si no, sanción según art. 106 Ley 21.325.",
+        "Si puedes trabajar o estudiar depende de tu subcategoría."
+      ]
+    },
+    {
+      "slug": "cambio-subcategoria",
+      "nombre": "Cambio de subcategoría o calidad de Residencia Temporal",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/cambio-de-subcategoria-o-calidad/",
+      "resumen": "Las personas con Residencia Temporal pueden pedir cambiar de subcategoría migratoria, o cambiar de calidad de titular a dependiente y viceversa. Se hace en Chile, en el Portal de Trámites Digitales. Trámite disponible solo desde Chile.",
+      "pasos": [
+        "Pide el cambio con no más de noventa días de anticipación a la fecha de vencimiento de tu permiso.",
+        "Ingresa al Portal de Trámites Digitales con ClaveÚnica o tu cuenta.",
+        "Adjunta la documentación general: hoja de identificación del pasaporte o documento de identidad; Estampado Electrónico o Visa consular (con hoja del pasaporte con timbre de ingreso); Cédula de Identidad chilena; certificado de antecedentes penales (mayores de edad); fotografía reciente a color, fondo blanco (JPG o PNG).",
+        "Adjunta los documentos de la nueva subcategoría a la que postulas.",
+        "Envía la solicitud."
+      ],
+      "notas": [
+        "Titulares deben cumplir los requisitos del Decreto 177 de 2022 para la nueva subcategoría.",
+        "Residentes oficiales que terminaron su misión, con un año o más en esa calidad, y sus dependientes, pueden postular a otro permiso de residencia.",
+        "El nuevo decreto de subcategorías no afecta derechos adquiridos de quienes ya tenían Residencia Temporal.",
+        "Certificado de antecedentes con vigencia no superior a 60 días; documentos en PDF."
+      ]
+    },
+    {
+      "slug": "prorroga-turista",
+      "nombre": "Prórroga de Permanencia Transitoria",
+      "url": "https://serviciomigraciones.cl/permanencia-transitoria/prorroga/",
+      "resumen": "Si tienes Permanencia Transitoria (por ejemplo, turista), cualquiera haya sido su duración original, puedes prorrogarla por una sola vez, por hasta noventa días corridos. Debes iniciarla antes del vencimiento del período original de tu Tarjeta Única Migratoria (TUM).",
+      "pasos": [
+        "Inicia el trámite antes de que venza el período original de tu TUM.",
+        "Ingresa al Portal de Trámites Digitales con ClaveÚnica o tu cuenta: https://tramites.extranjeria.gob.cl/tramites/ver_ficha/263",
+        "Adjunta la imagen escaneada de la hoja de identificación del documento vigente con que ingresaste (pasaporte, cédula de identidad o DNI).",
+        "Adjunta la Tarjeta Única Migratoria (TUM).",
+        "Adjunta autorización previa o visa, si corresponde.",
+        "Paga los derechos: USD 100 (niños, niñas y adolescentes están exentos).",
+        "Acredita medios lícitos de subsistencia para el período de prórroga.",
+        "Adjunta una declaración detallada de los motivos que hacen necesaria la prórroga."
+      ],
+      "notas": [
+        "Se puede prorrogar una sola vez, por hasta 90 días corridos.",
+        "Medios de subsistencia: cartola, certificado o estado de cuenta bancario actualizado del titular con verificación digital; si no la tiene, legalizado ante notario con firma electrónica avanzada.",
+        "También sirve un voucher o comprobante de retiro de dinero con nombre, fecha y monto, legalizado ante notario con firma electrónica avanzada.",
+        "Si te mantiene un tercero: datos y documento de identidad del sostenedor, declaración jurada de expensas firmada ante notario con firma electrónica avanzada, y acreditar los medios del sostenedor.",
+        "Documentos que no estén en español o inglés: traducción oficial y legalizados ante notario con firma electrónica avanzada.",
+        "Tripulantes: la prórroga de Tarjeta de Tripulante también se pide en el Portal de Trámites Digitales."
+      ]
+    }
+  ],
+  "formularios": [
+    {
+      "nombre": "Solicitud de Residencia Temporal en el extranjero (formulario en línea)",
+      "url": "https://tramites.extranjeria.gob.cl/tramites/ver_ficha/245",
+      "para_que": "Formulario digital del Portal de Trámites para pedir Residencia Temporal desde fuera de Chile. Se llena en línea, no es descargable."
+    },
+    {
+      "nombre": "Solicitud de Residencia Temporal en Chile (formulario en línea)",
+      "url": "https://tramites.extranjeria.gob.cl/tramites/ver_ficha/244",
+      "para_que": "Formulario digital para pedir Residencia Temporal, prórroga o cambio de subcategoría estando en Chile. Se llena en línea."
+    },
+    {
+      "nombre": "Prórroga de Permanencia Transitoria (formulario en línea)",
+      "url": "https://tramites.extranjeria.gob.cl/tramites/ver_ficha/263",
+      "para_que": "Formulario digital para extender por una vez, hasta 90 días corridos, la Permanencia Transitoria (turista)."
+    },
+    {
+      "nombre": "Estampado Electrónico (trámite en línea)",
+      "url": "https://tramites.extranjeria.gob.cl/tramites/iniciar/272",
+      "para_que": "Descarga del Estampado Electrónico con datos de la resolución o del documento de identidad."
+    },
+    {
+      "nombre": "Declaración de infracción (trámite en línea)",
+      "url": "https://tramites.extranjeria.gob.cl/tramites/ver_ficha/280",
+      "para_que": "Declarar una infracción migratoria y pagar la multa, por ejemplo si se pide la prórroga con el permiso vencido."
+    },
+    {
+      "nombre": "Formulario Renuncia a la Nacionalidad chilena (PDF)",
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/05/Formulario-Renuncia-Nacionalidad.pdf",
+      "para_que": "Formulario PDF para imprimir y completar con letra imprenta, para renunciar a la nacionalidad chilena."
+    },
+    {
+      "nombre": "Carta de Patrocinio InvestChile (en línea)",
+      "url": "https://tools.investchile.gob.cl/carta-patrocinio",
+      "para_que": "Carta exigida en la subcategoría Inversionistas; la emite la Agencia de Promoción de Inversión Extranjera."
+    },
+    {
+      "nombre": "Guía paso a paso Reciprocidad internacional (PDF, guía)",
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2023/12/Guia-Reciprocidad-internacional.pdf",
+      "para_que": "Guía oficial para postular a la Residencia Temporal Mercosur por reciprocidad. No es un formulario."
+    },
+    {
+      "nombre": "Guía uso del Portal de Trámites para niños, niñas y adolescentes (PDF, guía)",
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/06/Guia-Portal-Tramites-NNA.pdf",
+      "para_que": "Guía oficial para hacer trámites migratorios de NNA en el Portal. No es un formulario."
+    },
+    {
+      "nombre": "Guía Pronunciamiento de nacionalidad (PDF, guía)",
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2023/12/Guia-Pronunciamiento-nacionalidad.pdf",
+      "para_que": "Guía oficial del trámite de pronunciamiento de nacionalidad y sus documentos. No es un formulario."
+    },
+    {
+      "nombre": "Guía N°5 Documentos de viaje para ingresar o salir de Chile (PDF, guía)",
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/07/Guia-5-Documentos-viaje-Chile.pdf",
+      "para_que": "Guía oficial sobre qué documentos sirven para entrar y salir de Chile. No es un formulario."
+    },
+    {
+      "nombre": "Documentos que habilitan para trabajar (PDF)",
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2024/08/Documentos-que-Habilitan-para-Trabajar-Final.pdf",
+      "para_que": "Listado oficial de los únicos documentos que habilitan a personas extranjeras para trabajar en Chile."
+    },
+    {
+      "nombre": "Paso a paso solicitud Tarjeta de Viaje APEC ABTC (PDF, guía)",
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/10/Paso-a-paso-solicitud-Tramite-ABTC.pdf",
+      "para_que": "Guía oficial del trámite de la Tarjeta de Viaje de Negocios APEC. No es un formulario."
+    },
+    {
+      "nombre": "Manual TLC Chile–Estados Unidos, entrada temporal (PDF, español)",
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2022/02/manual_tlc_usachile_en_espanol.pdf",
+      "para_que": "Guía de requisitos para personas de negocios de EE.UU. bajo el TLC (subcategoría Acuerdos internacionales)."
+    },
+    {
+      "nombre": "Manual TLC Chile–Estados Unidos, entrada temporal (PDF, inglés)",
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2022/02/manual_tlc_usachile_en_ingles.pdf",
+      "para_que": "Versión en inglés del manual TLC Chile–EE.UU."
+    },
+    {
+      "nombre": "Manual TLC Chile–México, entrada temporal (PDF)",
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2022/02/manual_mexico.pdf",
+      "para_que": "Guía de requisitos para personas de negocios de México bajo el TLC."
+    }
+  ],
+  "notas_generales": [
+    "No se encontró en serviciomigraciones.cl un modelo oficial descargable de Declaración Jurada de Expensas, Declaración de Cuidados y expensas ni de poder. Las fichas solo exigen que se firmen ante notario con firma electrónica avanzada.",
+    "Criterios comunes en casi todas las fichas: pasaporte con vigencia no inferior a un año (solicitudes desde el exterior); antecedentes penales con vigencia no superior a 60 días; documentos en otro idioma que español o inglés con traducción oficial; documentos extranjeros apostillados o legalizados; documentos privados dentro de 30 días y públicos dentro de 60 días desde su emisión; todo en PDF; foto en JPG o PNG."
+  ]
+}

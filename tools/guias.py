@@ -92,13 +92,14 @@ GUIAS = [
 ]
 
 CSS = """:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--mint:#b8f5d0;--line:light-dark(#d9d9d9,#333);--soft:light-dark(#f4f4f4,#171717)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+*{box-sizing:border-box}main,footer{overflow-wrap:anywhere}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
 a{color:inherit}h1,h2{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1}h1{font-size:clamp(30px,5vw,44px);margin:0 0 .4em}h2{font-size:24px;margin:1.6em 0 .4em}
 .wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}.top{border-bottom:1px solid var(--line);padding:12px 0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}.brand svg{width:40px;height:40px}.brand b{font-family:"Space Grotesk",sans-serif;font-size:20px;display:block;line-height:1.1}.brand small{font-size:13px;opacity:.75}
 .notice{background:var(--soft);font-size:14px;padding:10px 0}.lead{font-size:19px}.meta{font-size:14px;opacity:.7}
 .cta{background:var(--mint);color:#0b0b0b;border-radius:16px;padding:20px;margin:28px 0}.cta a{display:inline-block;background:#0b0b0b;color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px;margin-top:8px}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}
+.btn{display:inline-block;background:#0b0b0b;color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px}
 footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0;font-size:14px}footer ul{padding-left:18px}"""
 
 def header():
@@ -106,7 +107,7 @@ def header():
 <div class="notice"><div class="wrap"><b>Información independiente.</b> No somos SERMIG ni un sitio del gobierno. Los trámites oficiales se hacen solo en serviciomigraciones.cl. Confirma siempre los requisitos en la ficha oficial.</div></div>'''
 
 def links(actual):
-    return "".join(f'<li><a href="/{g["slug"]}/">{html.escape(g["h1"])}</a></li>' for g in GUIAS if g["slug"] != actual)
+    return "".join(f'<li><a href="/{g["slug"]}/">{html.escape(g["h1"])}</a></li>' for g in GUIAS[:5] if g["slug"] != actual)
 
 def pagina(g):
     url = f'{BASE}/{g["slug"]}/'
@@ -142,18 +143,91 @@ def pagina(g):
 {faqs}
 <div class="cta"><b>Que no se te venza el permiso.</b><br>Te avisamos por correo 90, 60 y 30 días antes del vencimiento. Gratis.<br><a href="/">Calcular mis fechas</a></div>
 </main>
-<footer><div class="wrap"><b>Otras guías</b><ul>{links(g["slug"])}</ul><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
+<div class="cta"><b>¿Quieres que te ayudemos a prepararlo?</b><br>Revisamos tus documentos y te acompañamos a llenar la solicitud. Nunca pedimos tu ClaveÚnica.<br><a href="/preparacion-de-tramites/">Ver planes</a></div>
+<footer><div class="wrap"><b>Guías principales</b><ul>{links(g["slug"])}</ul><p><a href="/guias/">Ver todas las guías</a></p><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
 </body>
 </html>
 '''
+
+
+# ---------- Subcategorías y trámites (datos en docs/subcategorias.json) ----------
+DATA = json.load(open(os.path.join(os.path.dirname(__file__), "..", "docs", "subcategorias.json")))
+YA = {"reunificacion-familiar": "/reunificacion-familiar/", "actividades-remuneradas": "/visa-de-trabajo-chile/"}
+TRAM_SLUG = {"prorroga": "prorroga-residencia-temporal", "estampado": "estampado-electronico", "cambio-subcategoria": "cambio-de-subcategoria", "prorroga-turista": "prorroga-visa-turista-chile"}
+TITULOS_SUB = {
+ "estudiantes": "Visa de estudiante en Chile 2026: requisitos y documentos",
+ "trabajadores-de-temporada": "Visa de trabajador de temporada en Chile: requisitos",
+ "custodia-de-gendarmeria": "Residencia temporal para personas bajo custodia de Gendarmería",
+ "tribunales-de-justicia": "Residencia temporal por orden de un tribunal en Chile",
+ "razones-humanitarias": "Visa humanitaria en Chile 2026: quién puede pedirla",
+ "acuerdos-internacionales": "Residencia por acuerdos internacionales en Chile (TLC, APEC)",
+ "religiosos": "Visa para religiosos en Chile: requisitos y documentos",
+ "tratamiento-medico": "Residencia temporal por tratamiento médico en Chile",
+ "jubilados-y-rentistas": "Visa de jubilado o rentista en Chile 2026: requisitos",
+ "ex-titulares-residencia-definitiva": "Volver a Chile si perdiste la residencia definitiva",
+ "inversionistas": "Visa de inversionista en Chile 2026: requisitos",
+ "negocios": "Visa de negocios de múltiple entrada en Chile",
+ "reciprocidad-internacional": "Visa Mercosur en Chile 2026: requisitos y documentos",
+ "embarazadas": "Residencia temporal para mujeres embarazadas en Chile",
+}
+def ul(xs): return "<ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in xs) + "</ul>" if xs else ""
+def sub_guias():
+    out = []
+    for x in DATA["subcategorias"]:
+        if x["slug"] in YA: continue
+        body = [("¿Para quién es?", f"<p>{html.escape(x['para_quien'])}</p>"),
+                ("¿Desde dónde se postula?", f"<p>{html.escape(x['donde_postular'])}</p>")]
+        if x["documentos"]: body.append(("Documentos que pide SERMIG", ul(x["documentos"])))
+        if x.get("duracion_y_prorroga"): body.append(("Duración y prórroga", f"<p>{html.escape(x['duracion_y_prorroga'])}</p>"))
+        if x.get("puede_trabajar"): body.append(("¿Puedo trabajar?", f"<p>{html.escape(x['puede_trabajar'])}</p>"))
+        if x["notas"]: body.append(("Datos importantes", ul(x["notas"])))
+        body.append(("Fuente oficial", f'<p>Ficha de SERMIG: <a href="{html.escape(x["url"])}" rel="nofollow">{html.escape(x["nombre"])}</a>. Revisa ahí los requisitos antes de postular.</p>'))
+        t = TITULOS_SUB.get(x["slug"], x["nombre"] + " en Chile: requisitos")
+        out.append({"slug": "residencia-temporal/" + x["slug"], "title": t, "h1": x["nombre"],
+            "desc": (x["para_quien"][:120] + " Requisitos, documentos y desde dónde postular.").replace("  ", " "),
+            "lead": "Subcategoría de residencia temporal. Resumen de la ficha oficial de SERMIG: quién puede pedirla, desde dónde y qué documentos necesitas.",
+            "body": body,
+            "faq": [(f"¿Desde dónde se pide la residencia por {x['nombre'].lower()}?", x["donde_postular"])] + ([("¿Qué documentos necesito?", "; ".join(x["documentos"][:4]))] if x["documentos"] else [])})
+    for t in DATA["tramites"]:
+        body = [("Resumen", f"<p>{html.escape(t['resumen'])}</p>")]
+        if t["pasos"]: body.append(("Paso a paso", "<ol>" + "".join(f"<li>{html.escape(p)}</li>" for p in t["pasos"]) + "</ol>"))
+        if t["notas"]: body.append(("Datos importantes", ul(t["notas"])))
+        body.append(("Fuente oficial", f'<p>Ficha de SERMIG: <a href="{html.escape(t["url"])}" rel="nofollow">{html.escape(t["nombre"])}</a>.</p>'))
+        out.append({"slug": TRAM_SLUG.get(t["slug"], t["slug"]), "title": t["nombre"] + " en Chile 2026: paso a paso", "h1": t["nombre"] + ": paso a paso",
+            "desc": t["resumen"][:150], "lead": t["resumen"], "body": body, "faq": [(f"¿Cómo se hace la {t['nombre'].lower()}?", " ".join(t["pasos"][:3]) or t["resumen"])]})
+    return out
+GUIAS += sub_guias()
+
+SERVICIO = {"slug": "preparacion-de-tramites", "title": "Preparación de trámites migratorios en Chile | Papeles al día",
+ "h1": "Te ayudamos a preparar tu trámite migratorio",
+ "desc": "Revisión de documentos y llenado asistido de tu solicitud a SERMIG: dejamos todo listo y te acompañamos por videollamada mientras postulas. Nunca pedimos tu ClaveÚnica.",
+ "lead": "Postular sin errores ahorra meses. Revisamos tus documentos, preparamos cada respuesta de tu solicitud y te acompañamos mientras tú la envías.",
+ "body": [
+  ("Planes", '<ul><li><b>Revisión de documentos — $14.990.</b> Revisamos que tus documentos cumplan las reglas de SERMIG (vigencia, apostilla, traducción, formato PDF) y te decimos qué falta.</li><li><b>Preparación completa con acompañamiento — $24.990.</b> Incluye la revisión, te entregamos cada respuesta de la solicitud lista para copiar y te acompañamos por videollamada mientras la envías.</li></ul><p>Los precios no incluyen el arancel oficial de SERMIG, que se paga solo por los canales oficiales.</p><p><a class="btn" href="https://tally.so/r/OQPjd8?interes=preparacion">Quiero que me ayuden</a></p>'),
+  ("Cómo funciona", "<ol><li>Haces el cuestionario y dejas tus datos.</li><li>Te escribimos por correo para confirmar tu caso y el plan.</li><li>Nos envías los documentos (PDF) por un canal seguro.</li><li>Te devolvemos la revisión y las respuestas preparadas.</li><li>En una videollamada, tú entras al portal con tu ClaveÚnica y envías la solicitud con nuestra guía.</li></ol>"),
+  ("Lo que nunca hacemos", "<ul><li>No pedimos tu ClaveÚnica ni tus contraseñas: son personales.</li><li>No prometemos aprobación: la decisión es solo de SERMIG.</li><li>No cobramos aranceles oficiales ni “aceleramos” trámites.</li><li>Para casos con rechazo, expulsión o permiso vencido te derivamos a un abogado.</li></ul>"),
+ ],
+ "faq": [("¿Necesitan mi ClaveÚnica?", "No. Tú envías la solicitud con tu propia ClaveÚnica; nosotros preparamos todo y te acompañamos."),
+         ("¿El precio incluye el arancel de SERMIG?", "No. El arancel oficial se paga directamente a SERMIG.")]}
 
 root = os.path.join(os.path.dirname(__file__), "..")
 for g in GUIAS:
     d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(pagina(g))
-urls = [BASE + "/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
+for g in [SERVICIO]:
+    d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w").write(pagina(g))
+# Índice de guías
+idx = {"slug": "guias", "title": "Guías de trámites migratorios en Chile 2026 | Papeles al día", "h1": "Todas las guías de trámites migratorios",
+ "desc": "Guías de residencia temporal, residencia definitiva, visas de trabajo, estudiante, Mercosur, humanitaria y más trámites de SERMIG en Chile.",
+ "lead": "Elige tu trámite. Cada guía resume la ficha oficial de SERMIG.",
+ "body": [("Residencia y visas", "<ul>" + "".join(f'<li><a href="/{g["slug"]}/">{html.escape(g["h1"])}</a></li>' for g in GUIAS) + "</ul>")],
+ "faq": [("¿Estas guías son oficiales?", "No. Son resúmenes independientes de las fichas de SERMIG. Confirma siempre en serviciomigraciones.cl.")]}
+d = os.path.join(root, "guias"); os.makedirs(d, exist_ok=True)
+open(os.path.join(d, "index.html"), "w").write(pagina(idx))
+urls = [BASE + "/", BASE + "/guias/", BASE + "/preparacion-de-tramites/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
 open(os.path.join(root, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>{FECHA}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(os.path.join(root, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 # Bloque de guías para la portada
-open(os.path.join(root, "tools", "_links.html"), "w").write("".join(f'<li><a href="/{g["slug"]}/">{html.escape(g["h1"])}</a></li>' for g in GUIAS))
+open(os.path.join(root, "tools", "_links.html"), "w").write("".join(f'<li><a href="/{g["slug"]}/">{html.escape(g["h1"])}</a></li>' for g in GUIAS[:5]))
 print("ok", len(GUIAS))

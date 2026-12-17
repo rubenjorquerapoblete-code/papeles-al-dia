@@ -1,0 +1,47 @@
+# Lista de tareas: Papeles al día (vencemipermiso.cl)
+
+Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea, revisar aquí que no esté hecha.
+
+## Hecho (no repetir)
+
+### Investigación
+- [x] Ideas de negocio comparadas; elegida: herramienta de trámites migratorios en Chile (ver `docs/plan.md`).
+- [x] Demanda en Google Trends para Chile y Perú, y competencia revisada.
+- [x] Fichas de SERMIG leídas el 17/12/2026: residencia temporal, definitiva, las 16 subcategorías, prórroga, estampado electrónico, cambio de subcategoría y prórroga de turista. Datos en `docs/subcategorias.json`.
+- [x] Regla vigente confirmada: trabajo, estudios y Mercosur se piden solo desde el extranjero; un turista en Chile solo puede pedir reunificación familiar.
+- [x] Formularios oficiales buscados: casi todo se hace en línea en el Portal de Trámites Digitales. SERMIG no publica plantilla de declaración jurada de expensas ni de poder.
+
+### Página y dominio
+- [x] Cuestionario de 5 preguntas con resultado, lista de documentos, costo y fechas de aviso (`index.html`).
+- [x] Formulario Tally `OQPjd8` conectado (correo, autorización, 7 campos ocultos, agradecimiento en español).
+- [x] Repositorio GitHub `papeles-al-dia` con GitHub Pages.
+- [x] Dominio vencemipermiso.cl comprado en NIC Chile (vence 17/12/2027), DNS en Cloudflare (4 registros A y 1 CNAME, solo DNS), HTTPS activo.
+- [x] Logo (`logo.svg`) y aviso definitivo de sitio independiente.
+
+### Google (SEO)
+- [x] Palabras clave investigadas (residencia definitiva chile, requisitos, visa de trabajo, visa temporal, visa turista, consulta con ClaveÚnica, visa humanitaria).
+- [x] 5 guías principales + 14 guías de subcategorías + 4 guías de trámites + índice `/guias/` + página de servicio `/preparacion-de-tramites/`. Se generan con `python3 tools/guias.py`.
+- [x] Título, descripción, canonical, datos estructurados (Article, FAQPage, WebSite), `sitemap.xml` y `robots.txt`.
+- [x] Google Search Console: propiedad de dominio verificada con Cloudflare y sitemap enviado (`https://vencemipermiso.cl/sitemap.xml`).
+
+### Servicio pagado
+- [x] Modelo elegido por defecto: llenado asistido. Revisión de documentos $14.990; preparación completa con videollamada $24.990. Nunca se pide la ClaveÚnica. (El usuario puede cambiar precios.)
+
+## Pendiente (en orden)
+
+1. [ ] **Indexación:** en Search Console, "Inspeccionar URL" → "Solicitar indexación" para la portada y las 5 guías principales. Revisar en 1-2 semanas el informe "Páginas".
+2. [ ] **Completar datos que faltan** en `docs/subcategorias.json`: casos de razones humanitarias (NNA, trata, tráfico, violencia intrafamiliar) y "¿puede trabajar?" en las subcategorías donde la ficha no lo dice.
+3. [ ] **Cuestionario:** sumar las subcategorías nuevas (jubilado, inversionista, humanitaria, embarazada, temporada, religioso, tratamiento médico, Mercosur) como opciones del motivo, con su resultado.
+4. [ ] **Plantillas propias** (no oficiales, decirlo en la página): declaración jurada de expensas, carta de oferta de trabajo, checklist en PDF. Venta posible a $3.990.
+5. [ ] **Cobro:** conectar Mercado Pago o Flow para los planes de $14.990 y $24.990.
+6. [ ] **Envío de avisos:** automatizar los correos a 90, 60 y 30 días con las respuestas de Tally (por ejemplo Tally → Google Sheets → Make/Zapier o Brevo).
+7. [ ] **Política de privacidad** (Ley 21.719) y términos del servicio pagado, enlazados en el pie de página.
+8. [ ] **Difusión:** compartir en grupos de Facebook de migrantes en Chile. Meta: 100 correos en Tally.
+9. [ ] **Abogados aliados:** acordar derivación de casos complejos ($10.000–25.000 por contacto).
+10. [ ] **Más guías SEO:** certificado de antecedentes apostillado, consultar estado de solicitud, cédula de extranjería, nacionalidad chilena, multas migratorias.
+11. [ ] **Fase 2 Perú:** carné de extranjería, CPP, cambio de calidad migratoria (tasas Banco de la Nación).
+
+## Datos útiles
+- Tally: formulario `OQPjd8`; respuestas en Submissions.
+- Cloudflare: zona vencemipermiso.cl, servidores `abdullah.ns.cloudflare.com` y `nataly.ns.cloudflare.com`. No borrar el registro TXT de Google.
+- Claves guardadas en la configuración de Claude: Tally (api.tally.so). No hay token de Cloudflare guardado.
