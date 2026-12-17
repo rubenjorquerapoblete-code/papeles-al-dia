@@ -24,11 +24,11 @@ Herramienta gratuita para migrantes en Chile: un cuestionario de 5 preguntas que
 - Todo el texto en español, simple y cercano.
 
 ## Publicación
-- GitHub Pages activo desde `main`, carpeta raíz: https://rubenjorquerapoblete-code.github.io/papeles-al-dia/
+- GitHub Pages activo desde `main`, carpeta raíz, con dominio propio https://vencemipermiso.cl (antes https://rubenjorquerapoblete-code.github.io/papeles-al-dia/).
 - Formulario Tally `OQPjd8` publicado con correo, casilla de autorización, 7 campos ocultos y página de agradecimiento en español.
 
 ## Pendiente: dominio vencemipermiso.cl
-Comprado en NIC Chile (vence 17/12/2027). El 17/12/2026 se cambiaron los servidores DNS en NIC Chile a `nataly.ns.cloudflare.com` y `abdullah.ns.cloudflare.com`, y el usuario importó en Cloudflare los registros de `dns/vencemipermiso.cl.txt` (comprobar que tengan la nube gris). Siguiente paso: cuando Cloudflare marque la zona como activa, hacer el punto 3.
+Comprado en NIC Chile (vence 17/12/2027). El 17/12/2026 se cambiaron los servidores DNS en NIC Chile a `nataly.ns.cloudflare.com` y `abdullah.ns.cloudflare.com`, y el usuario importó en Cloudflare los registros de `dns/vencemipermiso.cl.txt` (comprobar que tengan la nube gris). Zona activa en Cloudflare con los 5 registros (DNS only). El archivo `CNAME` ya está en el repositorio. Falta activar "Enforce HTTPS" en Settings → Pages y luego el punto 4.
 
 1. Cloudflare: la zona `vencemipermiso.cl` ya está creada (plan Free) pero sin registros. Cargar los de `dns/vencemipermiso.cl.txt` con la API (`api.cloudflare.com`, token "Edit zone DNS" solo para esa zona, guardado como network secret), todos con `proxied: false`:
    - 4 registros A en `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
