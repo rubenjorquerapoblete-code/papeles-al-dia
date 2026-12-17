@@ -21,3 +21,21 @@ Herramienta gratuita para migrantes en Chile: un cuestionario de 5 preguntas que
 - No pedir RUT, pasaporte ni Clave Única.
 - Datos personales: cumplir la Ley 21.719 de protección de datos de Chile.
 - Todo el texto en español, simple y cercano.
+
+## Publicación
+- GitHub Pages activo desde `main`, carpeta raíz: https://rubenjorquerapoblete-code.github.io/papeles-al-dia/
+- Formulario Tally `OQPjd8` publicado con correo, casilla de autorización, 7 campos ocultos y página de agradecimiento en español.
+
+## Pendiente: dominio vencemipermiso.cl
+Comprado en NIC Chile (vence 17/12/2027). Hoy NIC lo tiene en "Redireccionamiento Web" hacia la dirección de GitHub Pages.
+
+1. Cloudflare: la zona `vencemipermiso.cl` ya está creada (plan Free) pero sin registros. Cargar los de `dns/vencemipermiso.cl.txt` con la API (`api.cloudflare.com`, token "Edit zone DNS" solo para esa zona, guardado como network secret), todos con `proxied: false`:
+   - 4 registros A en `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+   - CNAME `www` → `rubenjorquerapoblete-code.github.io`
+2. Leer los 2 nameservers de la zona y dárselos al usuario para que, en NIC Chile (Mis dominios → engranaje → Configuración Técnica), cambie a "Servidores DNS" y los agregue.
+3. Solo cuando el DNS ya apunte a GitHub (comprobar con `dig vencemipermiso.cl`), agregar el archivo `CNAME` con `vencemipermiso.cl` y pedir al usuario que lo escriba en Settings → Pages → Custom domain y active "Enforce HTTPS". No hacerlo antes: con la redirección de NIC todavía activa, la página quedaría saltando entre las dos direcciones y no cargaría.
+4. Después: registrar el dominio en Google Search Console (verificación por archivo HTML), agregar `sitemap.xml` y `robots.txt`.
+
+## Cómo trabajar con el usuario
+- Escribe en español. No sabe programar: dar pasos con clics concretos y pedir capturas.
+- Lo que requiere su cuenta (pagos, contraseñas, visibilidad del repo) lo hace él. Las claves nunca se piden por chat.
