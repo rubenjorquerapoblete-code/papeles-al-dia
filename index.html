@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Qué trámite migratorio te toca en Chile? | Papeles al día</title>
+<meta name="description" content="Responde 5 preguntas y descubre qué trámite migratorio te toca en Chile: documentos que necesitas, costo oficial de SERMIG y desde qué fecha puedes postular. Gratis y sin registrarte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--mint:#b8f5d0;--mint-ink:#0b0b0b;--line:light-dark(#d9d9d9,#333);--soft:light-dark(#f4f4f4,#171717);--warn:light-dark(#8a1c00,#ffb39e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(24px,3vw,32px)}h3{font-size:19px}
+p{margin:0 0 .8em;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.notice{background:var(--ink);color:var(--bg);font-size:14px;padding:10px max(5vw,16px)}
+.notice b{color:var(--mint)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,48px);align-items:start}
+.lead{font-size:18px}
+.mint{background:var(--mint);color:var(--mint-ink);border-radius:18px;padding:clamp(18px,3vw,32px)}
+.mint h2{color:var(--mint-ink)}
+.steps{display:flex;gap:6px;margin:0 0 18px}
+.steps span{flex:1;height:6px;border-radius:3px;background:rgba(0,0,0,.15)}
+.steps span.on{background:#0b0b0b}
+.q{display:none}.q.on{display:block}
+.q label.t{display:block;font-weight:600;font-size:19px;margin-bottom:12px}
+.opts{display:grid;gap:8px}
+.opts label{display:flex;gap:10px;align-items:center;background:#fff;color:#0b0b0b;border:2px solid transparent;border-radius:12px;padding:12px 14px;min-height:48px;cursor:pointer}
+.opts input{width:20px;height:20px;accent-color:#0b0b0b;flex:none}
+.opts label:has(input:checked){border-color:#0b0b0b}
+select,input[type=date]{font:inherit;font-size:16px;width:100%;min-height:48px;padding:10px 12px;border-radius:12px;border:2px solid #0b0b0b;background:#fff;color:#0b0b0b}
+.nav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+button{font:600 16px Inter,sans-serif;min-height:48px;padding:10px 20px;border-radius:12px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+button.main{background:#0b0b0b;color:#fff;border-color:#0b0b0b}
+.band.res button.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,label:focus-within,select:focus-visible,input:focus-visible{outline:3px solid #2b6cff;outline-offset:2px}
+.hint{font-size:14px;margin-top:8px;opacity:.8}
+.err{color:#8a1c00;font-weight:600;font-size:15px;margin-top:8px;min-height:1.2em}
+.res{border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(16px,3vw,32px)}
+.box{border:1px solid var(--line);border-radius:16px;padding:20px}
+.big{font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(28px,4vw,40px);line-height:1.05}
+.check{list-style:none;padding:0;margin:0}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--ink)}
+.check li:has(input:checked) span{text-decoration:line-through;opacity:.6}
+.timeline{display:grid;gap:10px}
+.tl{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;align-items:center}
+.tl .bar{height:34px;border-radius:8px;background:var(--soft);position:relative;overflow:hidden}
+.tl .bar i{position:absolute;inset:0 auto 0 0;background:var(--mint)}
+.tl .bar b{position:relative;display:block;padding:6px 10px;font-weight:600;color:var(--ink)}
+.tl .bar i+b{color:var(--mint-ink)}
+.warn{color:var(--warn);font-weight:600}
+.cta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.cta .box h3{margin-bottom:6px}
+.price{font-family:"Space Grotesk",Inter,sans-serif;font-size:26px}
+.sample{font-size:13px;opacity:.75}
+.toast{margin-top:10px;font-weight:600;min-height:1.3em}
+footer{border-top:1px solid var(--line);font-size:14px}
+footer ul{padding-left:18px;margin:0}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.q.on{animation:f .18s ease-out}@keyframes f{from{opacity:0;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<div class="notice"><b>Prototipo de prueba.</b> No es un sitio del gobierno ni de SERMIG. Los trámites oficiales se hacen en serviciomigraciones.cl. La información es orientativa y debe confirmarse antes de presentar.</div>
+
+<section class="band"><div class="wrap hero">
+  <div>
+    <h1>¿Qué trámite migratorio te toca en Chile?</h1>
+    <p class="lead">Responde 5 preguntas y en un minuto sabrás qué permiso pedir, qué documentos juntar, cuánto cobra SERMIG y desde qué fecha puedes postular.</p>
+    <p>Gratis y sin registrarte. No te pedimos RUT, pasaporte ni Clave Única: solo la fecha de vencimiento para calcular tus avisos.</p>
+    <p class="hint">Fuentes: fichas de residencia temporal y definitiva y tabla de aranceles del Servicio Nacional de Migraciones (SERMIG). Revisado en diciembre de 2026.</p>
+  </div>
+
+  <form class="mint" id="f" novalidate>
+    <div class="steps" id="steps"><span></span><span></span><span></span><span></span><span></span></div>
+
+    <div class="q" data-q="1">
+      <label class="t">1. ¿Qué permiso tienes hoy?</label>
+      <div class="opts">
+        <label><input type="radio" name="permiso" id="p-trans" value="transitoria"> Permanencia transitoria (turista)</label>
+        <label><input type="radio" name="permiso" id="p-temp" value="temporal"> Residencia temporal vigente</label>
+        <label><input type="radio" name="permiso" id="p-tram" value="tramite"> Tengo una solicitud en trámite</label>
+        <label><input type="radio" name="permiso" id="p-def" value="definitiva"> Residencia definitiva</label>
+        <label><input type="radio" name="permiso" id="p-none" value="vencido"> Mi permiso venció o no tengo</label>
+      </div>
+    </div>
+
+    <div class="q" data-q="2">
+      <label class="t" for="vence">2. ¿Cuándo vence tu permiso o tu cédula?</label>
+      <input type="date" id="vence">
+      <p class="hint">Si no tiene fecha de vencimiento, déjalo en blanco y sigue.</p>
+    </div>
+
+    <div class="q" data-q="3">
+      <label class="t">3. ¿Cuál es tu motivo principal para quedarte?</label>
+      <div class="opts">
+        <label><input type="radio" name="motivo" id="m-trab" value="trabajo"> Trabajo</label>
+        <label><input type="radio" name="motivo" id="m-fam" value="familia"> Familia (pareja, hijos o padres en Chile)</label>
+        <label><input type="radio" name="motivo" id="m-est" value="estudios"> Estudios</label>
+        <label><input type="radio" name="motivo" id="m-otro" value="otro"> Otro motivo</label>
+      </div>
+    </div>
+
+    <div class="q" data-q="4">
+      <label class="t">4. ¿Dónde estás ahora?</label>
+      <div class="opts">
+        <label><input type="radio" name="donde" id="d-cl" value="chile"> Dentro de Chile</label>
+        <label><input type="radio" name="donde" id="d-ext" value="fuera"> Fuera de Chile</label>
+      </div>
+    </div>
+
+    <div class="q" data-q="5">
+      <label class="t" for="pais">5. ¿Cuál es tu nacionalidad?</label>
+      <select id="pais">
+        <option value="">Elige un país</option>
+        <option>Venezuela</option><option>Perú</option><option>Colombia</option><option>Haití</option><option>Bolivia</option><option>Argentina</option><option>Ecuador</option><option>República Dominicana</option><option>Otro país</option>
+      </select>
+      <p class="hint">El costo de la residencia temporal cambia según la nacionalidad.</p>
+    </div>
+
+    <p class="err" id="err" role="alert"></p>
+    <div class="nav">
+      <button type="button" id="back">Atrás</button>
+      <button type="button" class="main" id="next">Siguiente</button>
+    </div>
+  </form>
+</div></section>
+
+<section class="band res" id="res" hidden><div class="wrap">
+  <h2 id="rTitle"></h2>
+  <p id="rText"></p>
+  <div class="grid">
+    <div class="box">
+      <h3>Documentos para juntar</h3>
+      <p class="hint">Según las fichas de SERMIG. Cada subcategoría puede pedir documentos extra: confírmalos antes de enviar.</p>
+      <ul class="check" id="docs"></ul>
+      <p class="hint" style="margin-top:12px"><b>Antes de subir:</b> todo en PDF. Documentos extranjeros apostillados o legalizados, y traducidos si no están en español o inglés. Los documentos privados deben tener menos de 30 días y los públicos menos de 60.</p>
+    </div>
+    <div class="box">
+      <h3>Costo oficial</h3>
+      <div class="big" id="cost"></div>
+      <p class="hint" id="costNote"></p>
+      <h3 style="margin-top:22px">Tus fechas de aviso</h3>
+      <div class="timeline" id="tl"></div>
+      <p id="tlNote" class="hint"></p>
+    </div>
+  </div>
+
+  <h2 style="margin-top:40px">¿Quieres que te avisemos?</h2>
+  <div class="cta">
+    <div class="box">
+      <h3>Aviso gratis por correo</h3>
+      <p>Te escribimos 90 días antes, cuando ya puedes postular, y te recordamos a los 60 y 30 días.</p>
+      <label for="mail" class="hint">Tu correo</label>
+      <input id="mail" type="email" autocomplete="email" placeholder="nombre@correo.com" style="font:inherit;font-size:16px;width:100%;min-height:48px;padding:10px 12px;border-radius:12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);margin:6px 0 10px">
+      <button type="button" class="main" id="sub">Quiero el aviso</button>
+      <p class="toast" id="subMsg" role="status"></p>
+    </div>
+    <div class="box">
+      <h3>Revisión de documentos</h3>
+      <div class="price">$9.990</div>
+      <p>Una persona revisa tus documentos antes de que los envíes, para evitar rechazos por papeles incompletos.</p>
+      <button type="button" id="rev">Me interesa</button>
+      <p class="toast" id="revMsg" role="status"></p>
+    </div>
+    <div class="box">
+      <h3>Hablar con un abogado</h3>
+      <p>Para casos con rechazo, permiso vencido, expulsión o situaciones familiares complejas.</p>
+      <button type="button" id="abo">Me interesa</button>
+      <p class="toast" id="aboMsg" role="status"></p>
+    </div>
+  </div>
+  <p class="sample" style="margin-top:12px">Precio de ejemplo. Al hacer clic se abre un formulario para dejar tus datos; no se cobra nada todavía. Tus datos se usan solo para avisarte y puedes pedir que los borremos cuando quieras.</p>
+</div></section>
+
+<footer class="band"><div class="wrap grid">
+  <div>
+    <h3>Ayuda gratuita</h3>
+    <ul>
+      <li>Servicio Nacional de Migraciones: serviciomigraciones.cl y ayuda.serviciomigraciones.cl</li>
+      <li>INCAMI: asesoría migratoria</li>
+      <li>Servicio Jesuita a Migrantes: app MigrApp</li>
+      <li>ACNUR Chile: orientación para personas refugiadas</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Cuidado con las estafas</h3>
+    <p>Nadie puede garantizarte que te aprueben un permiso. Paga los aranceles solo por los canales oficiales y desconfía de quien pida tu Clave Única.</p>
+  </div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const qs=[...document.querySelectorAll('.q')];
+let step=1;
+const val=n=>document.querySelector(`input[name=${n}]:checked`)?.value||'';
+
+const fees={transitoria:['US$100','Prórroga de permanencia transitoria, según la tabla de aranceles de SERMIG.'],
+ temporal:['Según tu nacionalidad','SERMIG fija el arancel de la residencia temporal por nacionalidad. Revisa la tabla de aranceles migratorios.'],
+ definitiva:['$142.726','Arancel de la residencia definitiva publicado por SERMIG.'],
+ nacional:['$39.742','Carta de nacionalización, según la tabla de aranceles de SERMIG.'],
+ none:['Sin arancel fijo','Depende de la solución que te indiquen. Consulta primero con una organización gratuita o un abogado.']};
+
+function plan(){
+ const p=val('permiso'),m=val('motivo'),d=val('donde');
+ const id='Pasaporte o documento de identidad de tu país, escaneado (hoja de datos)';
+ const ant='Certificado de antecedentes de tu país, apostillado o legalizado, con no más de 60 días desde su emisión (mayores de 18 años)';
+ const foto='Fotografía reciente a color, fondo blanco, sin lentes ni gorro, en JPG o PNG';
+ const mot={trabajo:['Contrato de trabajo legalizado ante notario o registrado en la Dirección del Trabajo','Liquidaciones de sueldo o boletas de honorarios','Cartola de cotizaciones de tu AFP','Certificado de cotizaciones de salud (Fonasa o Isapre)'],
+  familia:['Certificado de matrimonio, unión civil o nacimiento que pruebe el vínculo','Certificado de nacimiento o documento del familiar en Chile','Si otra persona te mantiene: declaración jurada de expensas ante notario y sus comprobantes de ingresos'],
+  estudios:['Certificado de matrícula o de alumno regular de una institución reconocida','Comprobante de cómo financias tus estudios'],
+  otro:['Documentos específicos de tu subcategoría: revisa la ficha de residencia temporal en SERMIG']}[m]||[];
+ if(p==='temporal')return{t:'Te toca: prorrogar la residencia temporal o pedir la definitiva',x:'Puedes postular a la prórroga o a la residencia definitiva con no más de 90 días de anticipación al vencimiento, en el Portal de Trámites Digitales de SERMIG. Si tu subcategoría lo permite, la definitiva te da residencia indefinida.',docs:[ant,id,'Cédula de identidad para extranjeros escaneada (mayores de 18 años)','Estampado electrónico de tu residencia temporal',foto,...mot],fee:'temporal',also:'Si pides la definitiva, el arancel es de $142.726.'};
+ if(p==='transitoria')return{t:d==='fuera'?'Te toca: pedir la residencia temporal desde el exterior':'Te toca: revisar si puedes pedir residencia o prorrogar tu estadía',x:d==='fuera'?'Desde fuera de Chile, la residencia temporal se pide en el Portal de Trámites Digitales de SERMIG. Necesitas pasaporte vigente por al menos un año. Una vez aprobada, tienes 90 días para entrar a Chile.':'Como turista, por regla general la residencia se pide desde el exterior. Revisa en SERMIG si tu caso tiene alguna excepción y, si necesitas más tiempo, la prórroga de la permanencia transitoria.',docs:[d==='fuera'?'Pasaporte vigente por al menos un año desde la solicitud, escaneado':id,ant,foto,...mot],fee:d==='fuera'?'temporal':'transitoria'};
+ if(p==='definitiva')return{t:'Te toca: mantener tu cédula al día o evaluar la nacionalidad',x:'Con residencia definitiva tu permiso no vence, pero tu cédula sí. Si llevas el tiempo exigido, también puedes evaluar la carta de nacionalización.',docs:['Cédula de identidad para extranjeros','Pasaporte vigente','Certificado o estampado de tu residencia definitiva'],fee:'nacional'};
+ if(p==='tramite')return{t:'Te toca: seguir tu solicitud y responder a tiempo',x:'Revisa el estado de tu solicitud en el Portal de Trámites Digitales de SERMIG y responde cualquier requerimiento dentro del plazo que te den. SERMIG puede pedir que tus documentos sigan vigentes al revisar el caso.',docs:['Número de solicitud','Comprobante de ingreso de la solicitud','Acceso al correo con el que postulaste'],fee:'none'};
+ return{t:'Te toca: pedir orientación antes de hacer cualquier trámite',x:'Con el permiso vencido, cada caso es distinto. Habla primero con una organización gratuita o un abogado de extranjería antes de pagar a un gestor.',docs:['Pasaporte o documento de identidad','Fecha de tu última entrada a Chile','Cualquier resolución o correo de SERMIG que tengas'],fee:'none',warn:true};
+}
+
+const fmt=d=>d.toLocaleDateString('es-CL',{day:'numeric',month:'long',year:'numeric'});
+function parseLocal(s){const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}
+
+function render(){
+ const r=plan();
+ $('rTitle').textContent=r.t;$('rText').textContent=r.x;$('rText').className=r.warn?'warn':'';
+ $('docs').innerHTML='';
+ r.docs.forEach((d,i)=>{const li=document.createElement('li');li.innerHTML=`<input type="checkbox" id="doc-${i}"><span></span>`;li.querySelector('span').textContent=d;li.querySelector('label');$('docs').append(li)});
+ const f=fees[r.fee];$('cost').textContent=f[0];$('costNote').textContent=f[1]+(r.also?' '+r.also:'');
+ const v=$('vence').value;$('tl').innerHTML='';
+ if(!v){$('tlNote').textContent='Sin fecha de vencimiento no podemos calcular tus avisos. Puedes volver a la pregunta 2.';return}
+ const end=parseLocal(v),today=new Date();today.setHours(0,0,0,0);
+ const left=Math.round((end-today)/864e5);
+ [90,60,30,0].forEach(n=>{const d=new Date(end);d.setDate(d.getDate()-n);const row=document.createElement('div');row.className='tl';
+  const pct=Math.max(4,100-n/90*100);
+  row.innerHTML=`<span></span><div class="bar"><i style="width:${pct}%"></i><b></b></div>`;
+  row.children[0].textContent=n?n+' días antes':'Vence';row.querySelector('b').textContent=fmt(d)+(d<today?' (ya pasó)':'');$('tl').append(row)});
+ const tmp=val('permiso')==='temporal';
+ $('tlNote').textContent=!tmp&&left>=0?(left<=90?`Quedan ${left} días: conviene empezar ahora.`:`Quedan ${left} días para el vencimiento.`):left<0?'Tu permiso ya venció. Busca orientación cuanto antes.':left<=90?`Quedan ${left} días: ya puedes postular. SERMIG acepta la solicitud desde 90 días antes del vencimiento.`:`Quedan ${left} días. Podrás postular desde el ${fmt(new Date(end.getFullYear(),end.getMonth(),end.getDate()-90))}.`;
+ $('tlNote').className=left<=90?'warn':'hint';
+}
+
+function show(){
+ qs.forEach(q=>q.classList.toggle('on',+q.dataset.q===step));
+ [...$('steps').children].forEach((s,i)=>s.classList.toggle('on',i<step));
+ $('back').style.visibility=step>1?'visible':'hidden';
+ $('next').textContent=step<5?'Siguiente':'Ver mi resultado';
+ $('err').textContent='';
+}
+function ok(){
+ if(step===1&&!val('permiso'))return'Elige una opción para seguir.';
+ if(step===3&&!val('motivo'))return'Elige una opción para seguir.';
+ if(step===4&&!val('donde'))return'Elige una opción para seguir.';
+ if(step===5&&!$('pais').value)return'Elige tu nacionalidad.';
+ return'';
+}
+$('next').addEventListener('click',()=>{const e=ok();if(e){$('err').textContent=e;return}
+ if(step<5){step++;show()}else{render();$('res').hidden=false;$('res').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});
+$('back').addEventListener('click',()=>{if(step>1){step--;show()}});
+$('f').addEventListener('submit',e=>e.preventDefault());
+// Pega aquí el enlace de tu formulario de Tally (por ejemplo https://tally.so/r/abc123)
+const FORM_URL='https://tally.so/r/OQPjd8';
+function enviar(interes,msgId,email){
+ const q=new URLSearchParams({interes,permiso:val('permiso'),vence:$('vence').value,motivo:val('motivo'),donde:val('donde'),pais:$('pais').value});
+ if(email)q.set('email',email);
+ if(!FORM_URL){$(msgId).textContent='Formulario aún no conectado (prueba).';return}
+ const w=window.open(FORM_URL+'?'+q,'_blank');if(w)w.opener=null;
+ $(msgId).textContent=w===null?'':'Se abrió el formulario en otra pestaña para confirmar tus datos.';
+ if(w===null){$(msgId).textContent='Abre el formulario aquí: ';const a=document.createElement('a');a.href=FORM_URL+'?'+q;a.target='_blank';a.rel='noopener';a.textContent='ir al formulario';$(msgId).append(a)}
+}
+$('sub').addEventListener('click',()=>{const m=$('mail').value.trim();
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){$('subMsg').textContent='Escribe un correo válido.';return}
+ enviar('aviso','subMsg',m)});
+$('rev').addEventListener('click',()=>enviar('revision','revMsg',$('mail').value.trim()));
+$('abo').addEventListener('click',()=>enviar('abogado','aboMsg',$('mail').value.trim()));
+show();
+}
+</script>
+</body>
+</html>
