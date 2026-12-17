@@ -3,6 +3,7 @@
 Herramienta gratuita para migrantes en Chile: un cuestionario de 5 preguntas que indica el trámite que probablemente corresponde, la lista de documentos, el costo oficial y las fechas para postular.
 
 ## Archivos
+- `docs/plan.md`: idea, demanda, ingresos y próximos pasos del negocio.
 - `index.html`: la página completa (HTML, CSS y JS en un solo archivo, sin dependencias). Se publica con GitHub Pages desde la rama `main`.
 
 ## Datos
