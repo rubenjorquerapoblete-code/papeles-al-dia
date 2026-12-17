@@ -10,6 +10,8 @@ Herramienta gratuita para migrantes en Chile: un cuestionario de 5 preguntas que
 - Requisitos y plazos: fichas de SERMIG de residencia temporal y definitiva (serviciomigraciones.cl), revisadas en diciembre de 2026.
 - Aranceles: residencia definitiva $142.726; carta de nacionalización $39.742; prórroga de permanencia transitoria US$100; residencia temporal según nacionalidad.
 - La prórroga y la definitiva se pueden pedir con no más de 90 días de anticipación al vencimiento.
+- Residencia temporal por trabajo, estudios y Mercosur: solo desde el extranjero. Un turista en Chile solo puede pedir residencia por reunificación familiar. Con oferta de trabajo: permiso de 90 días; al entrar, 45 días para presentar el contrato y obtener la prórroga de 1 año.
+- Residencia definitiva: al menos 24 meses con residencia temporal.
 - Al cambiar un dato, actualizar la fecha de revisión que se muestra en la página.
 
 ## Formulario
