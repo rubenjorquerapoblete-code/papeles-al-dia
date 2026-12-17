@@ -3,6 +3,7 @@
 Herramienta gratuita para migrantes en Chile: un cuestionario de 5 preguntas que indica el trámite que probablemente corresponde, la lista de documentos, el costo oficial y las fechas para postular.
 
 ## Archivos
+- Guías SEO (`residencia-definitiva/`, `residencia-temporal/`, `visa-de-trabajo-chile/`, `turista-en-chile-cambiar-a-residente/`, `reunificacion-familiar/`), `sitemap.xml` y `robots.txt` se generan con `python3 tools/guias.py`. Para cambiar una guía, edita `GUIAS` en ese archivo y vuelve a ejecutarlo; el bloque de guías de la portada (`id="guias"`) se edita a mano.
 - `docs/plan.md`: idea, demanda, ingresos y próximos pasos del negocio.
 - `index.html`: la página completa (HTML, CSS y JS en un solo archivo, sin dependencias). Se publica con GitHub Pages desde la rama `main`.
 

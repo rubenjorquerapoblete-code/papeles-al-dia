@@ -1,0 +1,159 @@
+# Genera las guías SEO, sitemap.xml y robots.txt. Uso: python3 tools/guias.py
+import json, os, html
+BASE = "https://vencemipermiso.cl"
+FECHA = "2026-12-17"
+FECHA_TXT = "diciembre de 2026"
+LOGO = open(os.path.join(os.path.dirname(__file__), "..", "logo.svg")).read().split("\n", 1)[1].rsplit("</svg>", 1)[0]
+
+GUIAS = [
+ {"slug": "residencia-definitiva",
+  "title": "Residencia definitiva en Chile 2026: requisitos, costo y cómo postular",
+  "desc": "Requisitos para la residencia definitiva en Chile: 24 meses con residencia temporal, documentos, costo de $142.726 y cuándo postular. Guía paso a paso.",
+  "h1": "Residencia definitiva en Chile: requisitos y cómo postular",
+  "lead": "La residencia definitiva te permite vivir en Chile de forma indefinida y hacer cualquier actividad lícita. Aquí tienes los requisitos, los documentos y las fechas, según las fichas del Servicio Nacional de Migraciones (SERMIG).",
+  "body": [
+   ("¿Quién puede pedir la residencia definitiva?", "<p>Las personas que tienen <b>residencia temporal vigente</b>, cuya subcategoría lo permite, y que han vivido en Chile al menos <b>24 meses (2 años)</b> con ese permiso.</p>"),
+   ("¿Cuándo postular?", "<p>Debes postular antes de que venza tu residencia temporal, con <b>no más de 90 días de anticipación</b> a la fecha de vencimiento. Si postulas antes de ese plazo, la solicitud no corresponde todavía; si dejas vencer el permiso, tu situación se complica.</p><p>Usa el <a href=\"/\">cuestionario de Papeles al día</a> para calcular desde qué día puedes postular.</p>"),
+   ("Documentos generales", "<ul><li>Certificado de antecedentes de tu país de origen, apostillado o legalizado, traducido si corresponde y vigente (mayores de 18 años).</li><li>Imagen escaneada de la hoja de datos del pasaporte o documento de identidad.</li><li>Imagen escaneada de la cédula de identidad chilena para extranjeros (mayores de 18 años).</li><li>Estampado electrónico de tu residencia temporal (o visa estampada en el pasaporte).</li><li>Fotografía reciente a color, fondo blanco, sin lentes ni gorro, en JPG o PNG.</li></ul>"),
+   ("Documentos si trabajas", "<p><b>Trabajador dependiente:</b> contrato de trabajo legalizado ante notario o registrado en el portal de la Dirección del Trabajo, liquidaciones de sueldo, cartola histórica de cotizaciones de tu AFP y certificado de cotizaciones de salud (Fonasa o Isapre).</p><p><b>Trabajador independiente:</b> inicio de actividades en el SII, informe anual de boletas de honorarios, boletas emitidas y carpeta tributaria.</p><p>Si otra persona te mantiene, se pide una declaración jurada de expensas ante notario y los comprobantes de ingresos de esa persona.</p>"),
+   ("¿Cuánto cuesta?", "<p>El arancel de la residencia definitiva publicado por SERMIG es de <b>$142.726</b>. Paga solo por los canales oficiales.</p>"),
+   ("¿Dónde se hace el trámite?", "<p>En el Portal de Trámites Digitales de SERMIG (tramites.serviciomigraciones.cl), entrando con ClaveÚnica o con la cuenta que creaste para postular. Ahí mismo puedes <b>consultar el estado de tu solicitud</b>.</p>"),
+  ],
+  "faq": [
+   ("¿Cuántos años necesito para la residencia definitiva en Chile?", "Necesitas al menos 24 meses (2 años) con residencia temporal vigente, en una subcategoría que permita pedir la definitiva."),
+   ("¿Cuánto cuesta la residencia definitiva en Chile?", "El arancel publicado por SERMIG es de $142.726."),
+   ("¿Con cuánta anticipación puedo pedir la residencia definitiva?", "Con no más de 90 días antes del vencimiento de tu residencia temporal."),
+   ("¿Cómo consulto mi residencia definitiva con ClaveÚnica?", "Entra al Portal de Trámites Digitales de SERMIG con tu ClaveÚnica y revisa el estado de tu solicitud."),
+  ]},
+ {"slug": "residencia-temporal",
+  "title": "Residencia temporal en Chile 2026: requisitos, prórroga y documentos",
+  "desc": "Cómo pedir o prorrogar la residencia temporal (visa temporal) en Chile: requisitos generales, documentos, plazos de 90 días y desde dónde se postula.",
+  "h1": "Residencia temporal en Chile: requisitos y prórroga",
+  "lead": "La residencia temporal (antes llamada visa temporaria) es el permiso para vivir en Chile por un tiempo limitado. Te explicamos quién la puede pedir, qué documentos necesitas y cómo prorrogarla.",
+  "body": [
+   ("¿Qué es y cuánto dura?", "<p>Es el permiso que otorga SERMIG a quienes quieren establecerse en Chile por un tiempo limitado. Dura <b>hasta 2 años</b> (los trabajadores de temporada tienen reglas propias) y se puede <b>prorrogar por 2 años</b> de forma sucesiva.</p>"),
+   ("¿Desde dónde se pide?", "<p>Por <b>trabajo, estudios o Mercosur</b>, la residencia temporal se pide <b>solo desde el extranjero</b>. La <a href=\"/reunificacion-familiar/\">reunificación familiar</a> se puede pedir estando en Chile o desde afuera. Si estás en Chile como turista, lee <a href=\"/turista-en-chile-cambiar-a-residente/\">qué puedes hacer</a>.</p>"),
+   ("Documentos generales", "<ul><li>Pasaporte o documento de identidad escaneado. Si postulas desde el extranjero, pasaporte vigente por al menos un año.</li><li>Certificado de antecedentes penales de tu país (o del país donde viviste los últimos 5 años), con menos de 60 días desde su emisión. Solo mayores de 18 años.</li><li>Fotografía reciente a color, fondo blanco, en JPG o PNG.</li><li>Documentos específicos de tu subcategoría (trabajo, estudios, familia, etc.).</li></ul>"),
+   ("Reglas de los documentos", "<ul><li>Todo en PDF.</li><li>Los documentos emitidos en el extranjero deben estar apostillados o legalizados.</li><li>Si no están en español o inglés, necesitan traducción oficial.</li><li>Documentos de entidades privadas: menos de 30 días desde su emisión. Documentos públicos: menos de 60 días.</li></ul>"),
+   ("Prórroga de la residencia temporal", "<p>La prórroga se pide en el Portal de Trámites Digitales con <b>no más de 90 días de anticipación</b> al vencimiento. Si ya cumples 24 meses, evalúa pedir directamente la <a href=\"/residencia-definitiva/\">residencia definitiva</a>.</p>"),
+   ("¿Desde cuándo cuenta la residencia?", "<p>Si la pediste en Chile, desde el día en que descargas el estampado electrónico. Si la pediste desde el extranjero, tienes 90 días para entrar a Chile y la vigencia cuenta desde tu ingreso.</p>"),
+   ("¿Cuánto cuesta?", "<p>El arancel de la residencia temporal depende de tu nacionalidad. Revisa la tabla de aranceles de SERMIG.</p>"),
+  ],
+  "faq": [
+   ("¿Cuánto dura la residencia temporal en Chile?", "Hasta 2 años, y se puede prorrogar por periodos de 2 años."),
+   ("¿Puedo pedir la residencia temporal estando en Chile?", "Por trabajo, estudios o Mercosur se pide solo desde el extranjero. La reunificación familiar se puede pedir estando en Chile."),
+   ("¿Cuándo pido la prórroga de la residencia temporal?", "Con no más de 90 días de anticipación al vencimiento de tu permiso."),
+  ]},
+ {"slug": "visa-de-trabajo-chile",
+  "title": "Visa de trabajo en Chile 2026: cómo pedirla con oferta laboral",
+  "desc": "Cómo obtener la visa de trabajo en Chile (residencia temporal por actividades remuneradas): se pide desde tu país con oferta formal, permiso de 90 días y contrato en 45 días.",
+  "h1": "Visa de trabajo en Chile: cómo pedirla",
+  "lead": "La visa de trabajo hoy se llama residencia temporal por actividades lícitas remuneradas. Se pide desde tu país, antes de viajar.",
+  "body": [
+   ("Se pide desde el extranjero", "<p>La residencia temporal por trabajo se solicita <b>solo desde el extranjero</b>, en el Portal de Trámites Digitales de SERMIG. Si ya estás en Chile como turista, no puedes cambiarte a esta residencia sin salir del país. Lee <a href=\"/turista-en-chile-cambiar-a-residente/\">qué hacer si estás como turista</a>.</p>"),
+   ("Cómo funciona con una oferta de trabajo", "<ol><li>Consigues una <b>oferta formal de trabajo</b> de una persona o empresa en Chile y la aceptas formalmente.</li><li>Postulas desde tu país. Si te aprueban, recibes un permiso de residencia temporal de <b>90 días</b>.</li><li>Al entrar a Chile tienes <b>45 días</b> para presentar el contrato de trabajo definitivo.</li><li>Con eso obtienes una <b>prórroga de 1 año</b>.</li></ol>"),
+   ("Documentos", "<ul><li>Pasaporte vigente por al menos un año.</li><li>Certificado de antecedentes de tu país, apostillado y con menos de 60 días.</li><li>Fotografía reciente a color, fondo blanco.</li><li>Oferta formal de trabajo aceptada.</li></ul>"),
+   ("¿Y si pierdo el trabajo?", "<p>Perder el empleo o cambiar de empleador no es por sí solo motivo para quitarte el permiso, salvo en el permiso de 90 días otorgado con la oferta laboral. Tu familia puede pedir residencia como dependiente tuyo.</p>"),
+  ],
+  "faq": [
+   ("¿Puedo pedir la visa de trabajo estando en Chile como turista?", "No. La residencia temporal por trabajo se pide solo desde el extranjero."),
+   ("¿Cuánto tiempo tengo para presentar el contrato?", "45 días desde que entras a Chile con el permiso de 90 días."),
+  ]},
+ {"slug": "turista-en-chile-cambiar-a-residente",
+  "title": "Entré a Chile como turista: ¿puedo cambiarme a residente? (2026)",
+  "desc": "Si estás en Chile como turista no puedes pedir residencia por trabajo o estudios desde Chile. Solo la reunificación familiar se pide estando aquí. Qué hacer paso a paso.",
+  "h1": "Estoy en Chile como turista: ¿puedo quedarme como residente?",
+  "lead": "Con la Ley de Migración 21.325, entrar como turista ya no sirve para quedarse a trabajar. Esto es lo que puedes hacer según tu caso.",
+  "body": [
+   ("La regla general", "<p>Si entraste con permanencia transitoria (turista), <b>no puedes cambiarte a residente por trabajo, estudios ni Mercosur estando en Chile</b>. Esas residencias se piden solo desde el extranjero.</p>"),
+   ("La excepción: reunificación familiar", "<p>Si eres cónyuge, conviviente civil, hijo o hija, o padre o madre de una persona <b>chilena</b> o de un <b>residente definitivo</b>, puedes pedir la <a href=\"/reunificacion-familiar/\">residencia temporal por reunificación familiar</a> estando en Chile.</p>"),
+   ("Si no tienes familia en Chile", "<ol><li>Revisa cuándo vence tu permiso de turista.</li><li>Sal de Chile antes de esa fecha, para no quedar en situación irregular.</li><li>Postula desde tu país a la residencia temporal que corresponda (por ejemplo, <a href=\"/visa-de-trabajo-chile/\">por trabajo</a>).</li></ol><p>Si necesitas más tiempo como turista, existe la prórroga de permanencia transitoria, con un arancel de US$100.</p>"),
+   ("Cuidado con las promesas", "<p>Nadie puede garantizarte que te aprueben un cambio de estatus. Desconfía de quien te cobre por \"arreglar\" tu situación desde Chile o te pida tu ClaveÚnica.</p>"),
+  ],
+  "faq": [
+   ("¿Un turista puede pedir residencia en Chile?", "Solo por reunificación familiar. Por trabajo, estudios o Mercosur hay que postular desde el extranjero."),
+   ("¿Qué pasa si se me vence la visa de turista en Chile?", "Quedas en situación migratoria irregular, lo que puede complicar tus futuras solicitudes. Lo recomendable es salir antes del vencimiento o pedir la prórroga de turista."),
+  ]},
+ {"slug": "reunificacion-familiar",
+  "title": "Reunificación familiar en Chile 2026: requisitos y documentos",
+  "desc": "Residencia temporal por reunificación familiar en Chile: quiénes pueden pedirla (cónyuge, conviviente civil, hijos, padres), documentos y cómo postular desde Chile o el extranjero.",
+  "h1": "Reunificación familiar en Chile: requisitos",
+  "lead": "Es la residencia temporal para quienes tienen un vínculo familiar con una persona chilena o con un residente definitivo. Es la única que un turista puede pedir estando en Chile.",
+  "body": [
+   ("¿Quién puede pedirla?", "<p>Personas extranjeras que sean <b>cónyuge, conviviente civil, hijo o hija, o padre o madre</b> de:</p><ul><li>una persona chilena, o</li><li>una persona extranjera con residencia definitiva en Chile.</li></ul>"),
+   ("¿Desde dónde se postula?", "<p>Se puede postular <b>estando en Chile o desde el extranjero</b>, en el Portal de Trámites Digitales de SERMIG.</p>"),
+   ("Documentos", "<ul><li>Pasaporte o documento de identidad escaneado.</li><li>Certificado de antecedentes de tu país, apostillado y con menos de 60 días (mayores de 18 años).</li><li>Fotografía reciente a color, fondo blanco.</li><li>Certificado que pruebe el vínculo: matrimonio, acuerdo de unión civil o nacimiento.</li><li>Documento de identidad de tu familiar chileno o residente definitivo.</li></ul><p>Los certificados extranjeros deben estar apostillados y, si no están en español o inglés, traducidos.</p>"),
+   ("¿Cuánto cuesta?", "<p>Es una residencia temporal: el arancel depende de tu nacionalidad según la tabla de SERMIG.</p>"),
+  ],
+  "faq": [
+   ("¿Puedo pedir reunificación familiar si entré como turista?", "Sí. Es la residencia que se puede pedir estando en Chile como turista."),
+   ("¿Qué familiares califican para la reunificación familiar en Chile?", "Cónyuge, conviviente civil, hijos e hijas, y padres o madres de una persona chilena o de un residente definitivo."),
+  ]},
+]
+
+CSS = """:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--mint:#b8f5d0;--line:light-dark(#d9d9d9,#333);--soft:light-dark(#f4f4f4,#171717)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+a{color:inherit}h1,h2{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1}h1{font-size:clamp(30px,5vw,44px);margin:0 0 .4em}h2{font-size:24px;margin:1.6em 0 .4em}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}.top{border-bottom:1px solid var(--line);padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}.brand svg{width:40px;height:40px}.brand b{font-family:"Space Grotesk",sans-serif;font-size:20px;display:block;line-height:1.1}.brand small{font-size:13px;opacity:.75}
+.notice{background:var(--soft);font-size:14px;padding:10px 0}.lead{font-size:19px}.meta{font-size:14px;opacity:.7}
+.cta{background:var(--mint);color:#0b0b0b;border-radius:16px;padding:20px;margin:28px 0}.cta a{display:inline-block;background:#0b0b0b;color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px;margin-top:8px}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0;font-size:14px}footer ul{padding-left:18px}"""
+
+def header():
+    return f'''<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Papeles al día, inicio"><svg viewBox="0 0 64 64" aria-hidden="true">{LOGO}</svg><span><b>Papeles al día</b><small>Trámites migratorios en Chile</small></span></a></div></header>
+<div class="notice"><div class="wrap"><b>Información independiente.</b> No somos SERMIG ni un sitio del gobierno. Los trámites oficiales se hacen solo en serviciomigraciones.cl. Confirma siempre los requisitos en la ficha oficial.</div></div>'''
+
+def links(actual):
+    return "".join(f'<li><a href="/{g["slug"]}/">{html.escape(g["h1"])}</a></li>' for g in GUIAS if g["slug"] != actual)
+
+def pagina(g):
+    url = f'{BASE}/{g["slug"]}/'
+    faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in g["faq"]]}
+    art = {"@context":"https://schema.org","@type":"Article","headline":g["h1"],"description":g["desc"],"dateModified":FECHA,"inLanguage":"es-CL","mainEntityOfPage":url,"publisher":{"@type":"Organization","name":"Papeles al día","url":BASE+"/"}}
+    secs = "".join(f"<h2>{h}</h2>{b}" for h,b in g["body"])
+    faqs = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q,a in g["faq"])
+    return f'''<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(g["title"])}</title>
+<meta name="description" content="{html.escape(g["desc"])}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="article"><meta property="og:title" content="{html.escape(g["title"])}"><meta property="og:description" content="{html.escape(g["desc"])}"><meta property="og:url" content="{url}"><meta property="og:locale" content="es_CL">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>{CSS}</style>
+<script type="application/ld+json">{json.dumps(art, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(faq, ensure_ascii=False)}</script>
+</head>
+<body>
+{header()}
+<main class="wrap">
+<p class="meta"><a href="/">Inicio</a> › Guías</p>
+<h1>{html.escape(g["h1"])}</h1>
+<p class="lead">{g["lead"]}</p>
+<p class="meta">Revisado en {FECHA_TXT} con las fichas del Servicio Nacional de Migraciones.</p>
+<div class="cta"><b>¿No sabes qué trámite te toca?</b><br>Responde 5 preguntas y te mostramos tu trámite, la lista de documentos y desde qué fecha puedes postular.<br><a href="/">Hacer el cuestionario gratis</a></div>
+{secs}
+<h2>Preguntas frecuentes</h2>
+{faqs}
+<div class="cta"><b>Que no se te venza el permiso.</b><br>Te avisamos por correo 90, 60 y 30 días antes del vencimiento. Gratis.<br><a href="/">Calcular mis fechas</a></div>
+</main>
+<footer><div class="wrap"><b>Otras guías</b><ul>{links(g["slug"])}</ul><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
+</body>
+</html>
+'''
+
+root = os.path.join(os.path.dirname(__file__), "..")
+for g in GUIAS:
+    d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w").write(pagina(g))
+urls = [BASE + "/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
+open(os.path.join(root, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>{FECHA}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+open(os.path.join(root, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+# Bloque de guías para la portada
+open(os.path.join(root, "tools", "_links.html"), "w").write("".join(f'<li><a href="/{g["slug"]}/">{html.escape(g["h1"])}</a></li>' for g in GUIAS))
+print("ok", len(GUIAS))
