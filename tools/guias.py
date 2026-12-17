@@ -170,6 +170,10 @@ TITULOS_SUB = {
  "reciprocidad-internacional": "Visa Mercosur en Chile 2026: requisitos y documentos",
  "embarazadas": "Residencia temporal para mujeres embarazadas en Chile",
 }
+def corta(t, n):
+    t = t.strip()
+    if len(t) <= n: return t
+    return t[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 def ul(xs): return "<ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in xs) + "</ul>" if xs else ""
 def sub_guias():
     out = []
@@ -184,17 +188,17 @@ def sub_guias():
         body.append(("Fuente oficial", f'<p>Ficha de SERMIG: <a href="{html.escape(x["url"])}" rel="nofollow">{html.escape(x["nombre"])}</a>. Revisa ahí los requisitos antes de postular.</p>'))
         t = TITULOS_SUB.get(x["slug"], x["nombre"] + " en Chile: requisitos")
         out.append({"slug": "residencia-temporal/" + x["slug"], "title": t, "h1": x["nombre"],
-            "desc": (x["para_quien"][:120] + " Requisitos, documentos y desde dónde postular.").replace("  ", " "),
+            "desc": corta(x["para_quien"], 110) + " Requisitos, documentos y desde dónde postular.",
             "lead": "Subcategoría de residencia temporal. Resumen de la ficha oficial de SERMIG: quién puede pedirla, desde dónde y qué documentos necesitas.",
             "body": body,
-            "faq": [(f"¿Desde dónde se pide la residencia por {x['nombre'].lower()}?", x["donde_postular"])] + ([("¿Qué documentos necesito?", "; ".join(x["documentos"][:4]))] if x["documentos"] else [])})
+            "faq": [(f"¿Desde dónde se pide la residencia por {x['nombre'].lower()}?", x["donde_postular"])] + ([("¿Qué documentos necesito?", "; ".join(d.rstrip(".") for d in x["documentos"][:4]) + ".")] if x["documentos"] else [])})
     for t in DATA["tramites"]:
         body = [("Resumen", f"<p>{html.escape(t['resumen'])}</p>")]
         if t["pasos"]: body.append(("Paso a paso", "<ol>" + "".join(f"<li>{html.escape(p)}</li>" for p in t["pasos"]) + "</ol>"))
         if t["notas"]: body.append(("Datos importantes", ul(t["notas"])))
         body.append(("Fuente oficial", f'<p>Ficha de SERMIG: <a href="{html.escape(t["url"])}" rel="nofollow">{html.escape(t["nombre"])}</a>.</p>'))
         out.append({"slug": TRAM_SLUG.get(t["slug"], t["slug"]), "title": t["nombre"] + " en Chile 2026: paso a paso", "h1": t["nombre"] + ": paso a paso",
-            "desc": t["resumen"][:150], "lead": t["resumen"], "body": body, "faq": [(f"¿Cómo se hace la {t['nombre'].lower()}?", " ".join(t["pasos"][:3]) or t["resumen"])]})
+            "desc": corta(t["resumen"], 150), "lead": t["resumen"], "body": body, "faq": [(f"¿Cómo se hace la {t['nombre'].lower()}?", " ".join(t["pasos"][:3]) or t["resumen"])]})
     return out
 GUIAS += sub_guias()
 
