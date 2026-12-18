@@ -80,6 +80,13 @@ button:focus-visible,label:focus-within,select:focus-visible,input:focus-visible
 .toast{margin-top:10px;font-weight:600;min-height:1.3em}
 footer{border-top:1px solid var(--line);font-size:14px}
 footer ul{padding-left:18px;margin:0}
+@media print{
+ body{background:#fff;color:#000}
+ .top,.notice,.hero,#guias,footer,.cta,.sample,#print,.res h2:not(#rTitle),.res .box:has(.price),.res .box:has(#mail){display:none!important}
+ .res{border:0}.res[hidden]{display:none}.grid{display:block}.box{border:1px solid #999;margin-bottom:12px}
+ .check input{-webkit-print-color-adjust:exact}
+ #res::before{content:"Papeles al día · vencemipermiso.cl — lista orientativa, confirma en serviciomigraciones.cl";display:block;font-size:12px;margin-bottom:8px}
+}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){.q.on{animation:f .18s ease-out}@keyframes f{from{opacity:0;transform:translateY(4px)}}}
 </style>
@@ -168,6 +175,7 @@ footer ul{padding-left:18px;margin:0}
       <h3>Documentos para juntar</h3>
       <p class="hint">Según las fichas de SERMIG. Cada subcategoría puede pedir documentos extra: confírmalos antes de enviar.</p>
       <ul class="check" id="docs"></ul>
+      <p style="margin-top:14px"><button type="button" class="main" id="print">Imprimir o guardar en PDF</button> <a href="/plantillas/" style="margin-left:8px">Plantillas gratis</a></p>
       <p class="hint" style="margin-top:12px"><b>Antes de subir:</b> todo en PDF. Documentos extranjeros apostillados o legalizados, y traducidos si no están en español o inglés. Los documentos privados deben tener menos de 30 días y los públicos menos de 60.</p>
     </div>
     <div class="box">
@@ -211,7 +219,7 @@ footer ul{padding-left:18px;margin:0}
   <h2>Guías de trámites migratorios en Chile</h2>
   <p>Requisitos, documentos y plazos explicados en simple, revisados con las fichas de SERMIG.</p>
   <ul class="guias"><li><a href="/residencia-definitiva/">Residencia definitiva en Chile: requisitos y cómo postular</a></li><li><a href="/residencia-temporal/">Residencia temporal en Chile: requisitos y prórroga</a></li><li><a href="/visa-de-trabajo-chile/">Visa de trabajo en Chile: cómo pedirla</a></li><li><a href="/turista-en-chile-cambiar-a-residente/">Estoy en Chile como turista: ¿puedo quedarme como residente?</a></li><li><a href="/reunificacion-familiar/">Reunificación familiar en Chile: requisitos</a></li></ul>
-  <p style="margin-top:16px"><a href="/guias/"><b>Ver todas las guías (23)</b></a> · <a href="/preparacion-de-tramites/"><b>Te ayudamos a preparar tu trámite</b></a></p>
+  <p style="margin-top:16px"><a href="/guias/"><b>Ver todas las guías (23)</b></a> · <a href="/plantillas/"><b>Plantillas gratis</b></a> · <a href="/preparacion-de-tramites/"><b>Te ayudamos a preparar tu trámite</b></a></p>
 </div></section>
 
 <footer class="band"><div class="wrap grid">
@@ -321,6 +329,7 @@ $('sub').addEventListener('click',()=>{const m=$('mail').value.trim();
  enviar('aviso','subMsg',m)});
 $('rev').addEventListener('click',()=>enviar('revision','revMsg',$('mail').value.trim()));
 $('abo').addEventListener('click',()=>enviar('abogado','aboMsg',$('mail').value.trim()));
+$('print').addEventListener('click',()=>window.print());
 show();
 }
 </script>

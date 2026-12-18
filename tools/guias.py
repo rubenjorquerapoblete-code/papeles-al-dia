@@ -144,7 +144,7 @@ def pagina(g):
 <div class="cta"><b>Que no se te venza el permiso.</b><br>Te avisamos por correo 90, 60 y 30 días antes del vencimiento. Gratis.<br><a href="/">Calcular mis fechas</a></div>
 </main>
 <div class="cta"><b>¿Quieres que te ayudemos a prepararlo?</b><br>Revisamos tus documentos y te acompañamos a llenar la solicitud. Nunca pedimos tu ClaveÚnica.<br><a href="/preparacion-de-tramites/">Ver planes</a></div>
-<footer><div class="wrap"><b>Guías principales</b><ul>{links(g["slug"])}</ul><p><a href="/guias/">Ver todas las guías</a></p><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
+<footer><div class="wrap"><b>Guías principales</b><ul>{links(g["slug"])}</ul><p><a href="/guias/">Ver todas las guías</a> · <a href="/plantillas/">Plantillas gratis</a></p><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
 </body>
 </html>
 '''
@@ -214,13 +214,43 @@ SERVICIO = {"slug": "preparacion-de-tramites", "title": "Preparación de trámit
  "faq": [("¿Necesitan mi ClaveÚnica?", "No. Tú envías la solicitud con tu propia ClaveÚnica; nosotros preparamos todo y te acompañamos."),
          ("¿El precio incluye el arancel de SERMIG?", "No. El arancel oficial se paga directamente a SERMIG.")]}
 
+
+def plantilla(id_, titulo, para, texto, nota):
+    return (titulo, f'<p>{para}</p><textarea id="{id_}" rows="14" style="width:100%;font:15px/1.5 Inter,sans-serif;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:var(--ink)">{html.escape(texto)}</textarea><p><button class="btn" type="button" data-copy="{id_}">Copiar texto</button> <button class="btn" type="button" data-print="{id_}" style="background:var(--soft);color:var(--ink)">Imprimir</button></p><p class="meta">{nota}</p>')
+PLANTILLAS = {"slug": "plantillas", "title": "Plantillas gratis para trámites migratorios en Chile | Papeles al día",
+ "h1": "Plantillas gratis para tus trámites migratorios",
+ "desc": "Modelos gratis de declaración jurada de expensas, carta de oferta de trabajo y declaración de motivos para la prórroga de turista en Chile. Copia, completa e imprime.",
+ "lead": "Modelos para copiar, completar e imprimir. <b>Son plantillas propias de Papeles al día, no formularios oficiales:</b> SERMIG no publica modelos de estos documentos. Revisa siempre lo que pide la ficha de tu trámite.",
+ "body": [
+  plantilla("expensas", "Declaración jurada de expensas",
+   "La pide SERMIG cuando otra persona te mantiene económicamente, por ejemplo en reunificación familiar o en la residencia definitiva. Según SERMIG, debe estar <b>firmada ante notario y autorizada con firma electrónica avanzada</b>.",
+   "DECLARACIÓN JURADA DE EXPENSAS\n\nYo, [NOMBRE COMPLETO DEL SOSTENEDOR], de nacionalidad [NACIONALIDAD], cédula de identidad o pasaporte N° [NÚMERO], con domicilio en [DIRECCIÓN, COMUNA, CIUDAD], declaro bajo juramento que me hago cargo de los gastos de manutención —alimentación, vivienda, salud y educación— de [NOMBRE COMPLETO DE LA PERSONA], de nacionalidad [NACIONALIDAD], pasaporte N° [NÚMERO], quien es mi [PARENTESCO: cónyuge / hijo / hija / madre / padre / conviviente civil], durante su residencia en Chile.\n\nMis ingresos provienen de [ACTIVIDAD: trabajo dependiente / independiente / pensión / otro] y ascienden a un monto mensual aproximado de $[MONTO]. Adjunto los documentos que acreditan mis ingresos.\n\nFormulo esta declaración para ser presentada ante el Servicio Nacional de Migraciones.\n\n[CIUDAD], [FECHA]\n\n\n______________________________\n[NOMBRE Y FIRMA DEL SOSTENEDOR]",
+   "Completa todo lo que está entre corchetes. Adjunta los comprobantes de ingresos del sostenedor que pide la ficha (liquidaciones, cotizaciones, boletas o pensión)."),
+  plantilla("oferta", "Carta de oferta formal de trabajo",
+   "Para la residencia temporal por actividades remuneradas, SERMIG pide una <b>oferta formal de trabajo</b> de una persona o empresa en Chile, <b>aceptada formalmente</b> por ti. Este modelo lo firma el empleador y luego tú.",
+   "OFERTA FORMAL DE TRABAJO\n\n[CIUDAD], [FECHA]\n\nEl empleador [NOMBRE O RAZÓN SOCIAL], RUT [RUT DEL EMPLEADOR], con domicilio en [DIRECCIÓN], representado por [NOMBRE DEL REPRESENTANTE], RUT [RUT], ofrece trabajo a:\n\n[NOMBRE COMPLETO DEL TRABAJADOR], de nacionalidad [NACIONALIDAD], pasaporte N° [NÚMERO].\n\nCargo: [CARGO]\nFunciones principales: [FUNCIONES]\nLugar de trabajo: [DIRECCIÓN, COMUNA]\nJornada: [HORAS SEMANALES]\nRemuneración bruta mensual: $[MONTO]\nTipo de contrato: [PLAZO FIJO / INDEFINIDO]\nFecha estimada de inicio: [FECHA]\n\nEsta oferta queda sujeta a que el trabajador obtenga el permiso de residencia correspondiente.\n\n\n______________________________\n[FIRMA Y NOMBRE DEL EMPLEADOR O REPRESENTANTE]\n\n\nACEPTACIÓN\n\nYo, [NOMBRE COMPLETO DEL TRABAJADOR], acepto formalmente la oferta de trabajo descrita.\n\n[CIUDAD], [FECHA]\n\n______________________________\n[FIRMA DEL TRABAJADOR]",
+   "Recuerda: con esta oferta se otorga un permiso de 90 días. Al entrar a Chile tienes 45 días para presentar el contrato definitivo."),
+  plantilla("motivos", "Declaración de motivos para la prórroga de turista",
+   "Para la prórroga de permanencia transitoria SERMIG pide, entre otros, una <b>declaración escrita de los motivos</b> por los que necesitas quedarte más tiempo y acreditar medios de subsistencia.",
+   "DECLARACIÓN DE MOTIVOS\nSolicitud de prórroga de permanencia transitoria\n\nYo, [NOMBRE COMPLETO], de nacionalidad [NACIONALIDAD], pasaporte N° [NÚMERO], ingresé a Chile el [FECHA DE INGRESO] en calidad de turista.\n\nSolicito la prórroga de mi permanencia transitoria por los siguientes motivos:\n[EXPLICA EN 2 O 3 FRASES POR QUÉ NECESITAS MÁS TIEMPO: por ejemplo, visita familiar, tratamiento médico, retraso de un vuelo]\n\nDurante mi estadía cuento con medios para mantenerme: [EXPLICA: ahorros, tarjeta, apoyo de un familiar], y me alojo en [DIRECCIÓN].\n\nMe comprometo a salir de Chile antes del término de la prórroga.\n\n[CIUDAD], [FECHA]\n\n______________________________\n[FIRMA]",
+   "La prórroga de turista se otorga una sola vez, por hasta 90 días, y cuesta US$100. No sirve para cambiarte a residente."),
+  ("¿Necesitas que alguien las revise?", '<p>Revisamos tus documentos y plantillas completadas antes de que las envíes: <a href="/preparacion-de-tramites/">ver planes</a>.</p>'),
+ ],
+ "faq": [("¿Estas plantillas son oficiales?", "No. Son modelos propios de Papeles al día. SERMIG no publica modelos de declaración jurada de expensas ni de oferta de trabajo."),
+         ("¿La declaración jurada de expensas debe ir ante notario?", "Sí. Según SERMIG debe estar firmada ante notario y autorizada con firma electrónica avanzada.")]}
+JS_PLANT = """<script>document.addEventListener('click',e=>{const c=e.target.closest('[data-copy]'),p=e.target.closest('[data-print]');
+if(c){const t=document.getElementById(c.dataset.copy);navigator.clipboard.writeText(t.value).then(()=>{c.textContent='¡Copiado!';setTimeout(()=>c.textContent='Copiar texto',1500)},()=>{t.select()})}
+if(p){const t=document.getElementById(p.dataset.print).value,w=window.open('');if(!w)return;w.document.write('<pre style="font:15px/1.6 serif;white-space:pre-wrap;margin:40px">'+t.replace(/[&<]/g,x=>x=='&'?'&amp;':'&lt;')+'</pre>');w.document.close();w.print()}})</script>"""
+
 root = os.path.join(os.path.dirname(__file__), "..")
 for g in GUIAS:
     d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(pagina(g))
-for g in [SERVICIO]:
+for g in [SERVICIO, PLANTILLAS]:
     d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
-    open(os.path.join(d, "index.html"), "w").write(pagina(g))
+    h = pagina(g)
+    if g is PLANTILLAS: h = h.replace("</body>", JS_PLANT + "\n</body>")
+    open(os.path.join(d, "index.html"), "w").write(h)
 # Índice de guías
 idx = {"slug": "guias", "title": "Guías de trámites migratorios en Chile 2026 | Papeles al día", "h1": "Todas las guías de trámites migratorios",
  "desc": "Guías de residencia temporal, residencia definitiva, visas de trabajo, estudiante, Mercosur, humanitaria y más trámites de SERMIG en Chile.",
@@ -229,7 +259,7 @@ idx = {"slug": "guias", "title": "Guías de trámites migratorios en Chile 2026 
  "faq": [("¿Estas guías son oficiales?", "No. Son resúmenes independientes de las fichas de SERMIG. Confirma siempre en serviciomigraciones.cl.")]}
 d = os.path.join(root, "guias"); os.makedirs(d, exist_ok=True)
 open(os.path.join(d, "index.html"), "w").write(pagina(idx))
-urls = [BASE + "/", BASE + "/guias/", BASE + "/preparacion-de-tramites/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
+urls = [BASE + "/", BASE + "/guias/", BASE + "/plantillas/", BASE + "/preparacion-de-tramites/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
 open(os.path.join(root, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>{FECHA}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(os.path.join(root, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 # Bloque de guías para la portada
