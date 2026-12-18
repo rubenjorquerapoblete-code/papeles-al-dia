@@ -144,7 +144,7 @@ def pagina(g):
 <div class="cta"><b>Que no se te venza el permiso.</b><br>Te avisamos por correo 90, 60 y 30 días antes del vencimiento. Gratis.<br><a href="/">Calcular mis fechas</a></div>
 </main>
 <div class="cta"><b>¿Quieres que te ayudemos a prepararlo?</b><br>Revisamos tus documentos y te acompañamos a llenar la solicitud. Nunca pedimos tu ClaveÚnica.<br><a href="/preparacion-de-tramites/">Ver planes</a></div>
-<footer><div class="wrap"><b>Guías principales</b><ul>{links(g["slug"])}</ul><p><a href="/guias/">Ver todas las guías</a> · <a href="/paso-a-paso-residencia-temporal/">Paso a paso hasta la cédula</a> · <a href="/plantillas/">Plantillas gratis</a> · <a href="/revisor-vigencia-documentos/">Revisor de vigencia</a></p><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
+<footer><div class="wrap"><b>Guías principales</b><ul>{links(g["slug"])}</ul><p><a href="/guias/">Ver todas las guías</a> · <a href="/paso-a-paso-residencia-temporal/">Paso a paso hasta la cédula</a> · <a href="/plantillas/">Plantillas gratis</a> · <a href="/revisor-vigencia-documentos/">Revisor de vigencia</a> · <a href="/privacidad/">Privacidad</a> · <a href="/terminos/">Términos</a></p><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
 </body>
 </html>
 '''
@@ -299,6 +299,72 @@ PASO = {"slug": "paso-a-paso-residencia-temporal", "title": "Residencia temporal
          ("¿Qué es el estampado electrónico?", "Es el documento digital que acredita tu residencia temporal en Chile. Reemplaza al estampado en el pasaporte y no tiene costo adicional al pago de los derechos."),
          ("¿Cuánto tiempo tengo para pagar la residencia temporal otorgada en Chile?", "180 días corridos.")]}
 
+# ---------- Páginas legales ----------
+# Completar antes de publicar: nombre de quien responde por el sitio y correo de contacto.
+RESPONSABLE = "[NOMBRE DEL RESPONSABLE]"
+CONTACTO = "[CORREO DE CONTACTO]"
+VIGENCIA_LEGAL = "18 de diciembre de 2026"
+
+PRIVACIDAD = {"slug": "privacidad", "title": "Política de privacidad | Papeles al día",
+ "h1": "Política de privacidad",
+ "desc": "Qué datos personales recoge Papeles al día (vencemipermiso.cl), para qué los usa, con quién los comparte, cuánto tiempo los guarda y cómo ejercer tus derechos según la Ley 21.719.",
+ "body": [
+  ("Quién es responsable de tus datos", f"<p>El responsable del tratamiento de tus datos es <b>{RESPONSABLE}</b>, a cargo del sitio Papeles al día (vencemipermiso.cl). Para cualquier consulta sobre tus datos escribe a <b>{CONTACTO}</b>.</p><p>Papeles al día es un sitio independiente. No somos el Servicio Nacional de Migraciones (SERMIG) ni otro organismo del Estado.</p>"),
+  ("El cuestionario no guarda tus respuestas", "<p>Las respuestas del cuestionario (tu permiso, la fecha de vencimiento, tu motivo, dónde estás y tu nacionalidad) se procesan <b>solo en tu navegador</b> para mostrarte el resultado. No se envían a ningún servidor ni las guardamos.</p><p>Solo nos llegan si tú aprietas un botón para recibir avisos o pedir ayuda. En ese caso se abre un formulario donde puedes revisarlas antes de enviarlas.</p>"),
+  ("Qué datos recogemos y para qué", "<ul><li><b>Avisos de vencimiento (gratis):</b> tu correo y tus respuestas del cuestionario. Los usamos solo para enviarte recordatorios 90, 60 y 30 días antes de que venza tu permiso.</li><li><b>Pedir ayuda o contratar un plan:</b> tu correo, tus respuestas y lo que nos cuentes de tu caso, para responderte y coordinar el servicio.</li><li><b>Servicio pagado:</b> los documentos que nos envíes en PDF (pasaporte, certificados, contratos y otros) y los datos que contengan. Los usamos solo para revisar tu caso y preparar tu solicitud.</li><li><b>Pago:</b> lo procesa Mercado Pago. No vemos ni guardamos los datos de tu tarjeta.</li></ul><p><b>Nunca pedimos tu ClaveÚnica</b> ni tus contraseñas.</p>"),
+  ("Datos sensibles", "<p>Algunos documentos de un trámite migratorio pueden incluir datos sensibles, como información de salud (por ejemplo, un certificado de embarazo o de tratamiento médico) o situaciones de violencia. Solo los tratamos si tú nos los envías y nos das tu <b>consentimiento expreso</b>, y únicamente para preparar tu trámite.</p>"),
+  ("Con qué base legal tratamos tus datos", "<p>Con tu <b>consentimiento</b>, que das al marcar la casilla de autorización del formulario, y, si contratas un plan, para <b>cumplir el servicio</b> que pediste. Puedes retirar tu consentimiento cuando quieras, sin efecto hacia atrás.</p>"),
+  ("Con quién compartimos tus datos", "<p>No vendemos ni arrendamos tus datos. Solo los usan, por encargo nuestro, los servicios necesarios para que el sitio funcione:</p><ul><li><b>Tally</b> (Bélgica): el formulario donde dejas tu correo y tus respuestas.</li><li><b>Mercado Pago</b>: el pago de los planes.</li><li><b>GitHub Pages</b> (Estados Unidos): el alojamiento del sitio.</li><li><b>Cloudflare</b> (Estados Unidos): la dirección del sitio (DNS).</li><li><b>Google Fonts</b> (Estados Unidos): los tipos de letra. Al cargar la página, tu navegador se conecta a Google, que recibe tu dirección IP.</li><li>El servicio de correo electrónico y de videollamada que usemos para atenderte.</li></ul><p>Algunos de estos servicios están fuera de Chile, por lo que tus datos pueden transferirse al extranjero. Solo usamos proveedores que se comprometen a proteger los datos personales.</p><p>No compartimos tus datos con SERMIG ni con otros organismos. La solicitud oficial la envías tú, con tu propia cuenta. Solo entregaremos datos a una autoridad si la ley nos obliga.</p>"),
+  ("Cuánto tiempo guardamos tus datos", "<ul><li><b>Avisos:</b> hasta la fecha de vencimiento de tu permiso o hasta que te des de baja, lo que ocurra primero.</li><li><b>Documentos del servicio pagado:</b> los borramos dentro de 30 días después de terminar el servicio.</li><li><b>Datos del pago:</b> el tiempo que exijan las normas tributarias.</li></ul>"),
+  ("Tus derechos", f"<p>Según la Ley 21.719 de protección de datos personales, puedes pedirnos en cualquier momento:</p><ul><li><b>Acceso:</b> saber qué datos tuyos tenemos.</li><li><b>Rectificación:</b> corregir datos equivocados.</li><li><b>Supresión:</b> que borremos tus datos.</li><li><b>Oposición:</b> que dejemos de usarlos.</li><li><b>Portabilidad:</b> recibir tus datos en un formato que puedas llevar a otro lado.</li><li><b>Bloqueo:</b> que suspendamos temporalmente su uso.</li></ul><p>Escríbenos a <b>{CONTACTO}</b>. Es gratis y te responderemos dentro de 30 días corridos. Si no quedas conforme, puedes reclamar ante la Agencia de Protección de Datos Personales.</p><p>Para dejar de recibir avisos basta con responder a cualquiera de nuestros correos pidiendo la baja.</p>"),
+  ("Seguridad", "<p>Pedimos los documentos por un canal seguro, limitamos el acceso a quien atiende tu caso y no guardamos datos personales en el código del sitio. Si ocurre una filtración que te afecte, te avisaremos y la informaremos como exige la ley.</p>"),
+  ("Cookies", "<p>Este sitio no usa cookies propias ni herramientas de publicidad. El formulario de Tally y el pago de Mercado Pago se abren en sus propios sitios, que tienen sus propias políticas.</p>"),
+  ("Cambios a esta política", f"<p>Si cambiamos esta política, publicaremos la nueva versión aquí con su fecha. Vigente desde el {VIGENCIA_LEGAL}.</p>"),
+ ]}
+
+TERMINOS = {"slug": "terminos", "title": "Términos del servicio | Papeles al día",
+ "h1": "Términos del servicio",
+ "desc": "Condiciones de uso de Papeles al día (vencemipermiso.cl) y de los planes pagados de revisión de documentos y preparación de trámites migratorios.",
+ "body": [
+  ("Qué es Papeles al día", f"<p>Papeles al día (vencemipermiso.cl) es un sitio independiente, a cargo de <b>{RESPONSABLE}</b>, que entrega información gratuita sobre trámites migratorios en Chile y ofrece ayuda pagada para preparar solicitudes. <b>No somos SERMIG ni un organismo del Estado</b>, y no somos un estudio de abogados.</p>"),
+  ("La información gratuita es orientativa", "<p>El cuestionario, las guías, las plantillas y el revisor de vigencia resumen las fichas oficiales del Servicio Nacional de Migraciones en la fecha de revisión que indica cada página. Los requisitos pueden cambiar. Confirma siempre en serviciomigraciones.cl antes de postular. Las plantillas son modelos propios, no formularios oficiales.</p>"),
+  ("Planes pagados", '<ul><li><b>Revisión de documentos: $14.990.</b> Revisamos que tus documentos cumplan las reglas de SERMIG (vigencia, apostilla, traducción y formato) y te decimos qué falta.</li><li><b>Preparación completa con videollamada: $24.990.</b> Incluye la revisión, te entregamos las respuestas de la solicitud listas para copiar y te acompañamos por videollamada mientras tú la envías.</li></ul><p>Los precios están en pesos chilenos e incluyen todos los cargos de Papeles al día. <b>No incluyen el arancel oficial de SERMIG</b>, que pagas directamente por los canales oficiales.</p>'),
+  ("Cómo se contrata", "<ol><li>Nos dejas tus datos en el formulario.</li><li>Te escribimos para confirmar tu caso y el plan que te sirve. Si tu caso es complejo (por ejemplo, rechazo, expulsión o permiso vencido) y no podemos ayudarte, te lo decimos antes de cobrar.</li><li>Te enviamos un link de pago de Mercado Pago. El servicio empieza cuando se confirma el pago.</li><li>Nos envías tus documentos por el canal que te indiquemos y te entregamos la revisión o la preparación.</li></ol>"),
+  ("Lo que no hacemos", "<ul><li><b>No garantizamos la aprobación</b> de ningún trámite: la decisión es solo de SERMIG.</li><li>No pedimos tu ClaveÚnica ni tus contraseñas. La solicitud la envías tú, con tu cuenta.</li><li>No cobramos aranceles oficiales ni ofrecemos “acelerar” trámites.</li><li>No damos asesoría legal ni te representamos ante SERMIG o tribunales.</li></ul>"),
+  ("Tu parte", "<p>Tú eres responsable de que tus datos y documentos sean verdaderos y estén completos, y de enviar la solicitud dentro de los plazos. Si nos das información incorrecta o incompleta, nuestra revisión puede no detectar problemas.</p>"),
+  ("Reembolsos", f"<ul><li>Si pides la devolución <b>antes de que empecemos</b> a revisar tus documentos, te devolvemos el 100%.</li><li>Si después de pagar vemos que no podemos ayudarte con tu caso, te devolvemos el 100%.</li><li>Una vez entregada la revisión o hecha la videollamada, el servicio se considera prestado.</li></ul><p>Pide la devolución escribiendo a <b>{CONTACTO}</b>. Lo devolvemos por el mismo medio de pago. Estas condiciones no limitan los derechos que te da la Ley 19.496 de protección de los derechos de los consumidores.</p>"),
+  ("Responsabilidad", "<p>Hacemos nuestro trabajo con cuidado, pero no respondemos por decisiones de SERMIG, por cambios en los requisitos oficiales después de nuestra revisión ni por fallas del Portal de Trámites Digitales. Si nos equivocamos en algo que nos toca, lo corregimos sin costo.</p>"),
+  ("Datos personales", '<p>Tratamos tus datos como explica nuestra <a href="/privacidad/">política de privacidad</a>, según la Ley 21.719.</p>'),
+  ("Ley aplicable y contacto", f"<p>Estos términos se rigen por las leyes de Chile. Para consultas o reclamos, escríbenos a <b>{CONTACTO}</b>. También puedes acudir al Servicio Nacional del Consumidor (SERNAC).</p><p>Vigentes desde el {VIGENCIA_LEGAL}.</p>"),
+ ]}
+
+def legal(g):
+    url = f'{BASE}/{g["slug"]}/'
+    secs = "".join(f"<h2>{h}</h2>{b}" for h,b in g["body"])
+    return f"""<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(g["title"])}</title>
+<meta name="description" content="{html.escape(g["desc"])}">
+<link rel="canonical" href="{url}">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>{CSS}</style>
+</head>
+<body>
+{header()}
+<main class="wrap">
+<p class="meta"><a href="/">Inicio</a> › {html.escape(g["h1"])}</p>
+<h1>{html.escape(g["h1"])}</h1>
+{secs}
+</main>
+<footer><div class="wrap"><p><a href="/">Inicio</a> · <a href="/guias/">Guías</a> · <a href="/privacidad/">Privacidad</a> · <a href="/terminos/">Términos</a></p></div></footer>
+</body>
+</html>
+"""
+
 root = os.path.join(os.path.dirname(__file__), "..")
 for g in GUIAS:
     d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
@@ -309,6 +375,9 @@ for g in [SERVICIO, PLANTILLAS, REVISOR, PASO]:
     if g is PLANTILLAS: h = h.replace("</body>", JS_PLANT + "\n</body>")
     if g is REVISOR: h = h.replace("</body>", JS_REV + "\n</body>")
     open(os.path.join(d, "index.html"), "w").write(h)
+for g in [PRIVACIDAD, TERMINOS]:
+    d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w").write(legal(g))
 # Índice de guías
 idx = {"slug": "guias", "title": "Guías de trámites migratorios en Chile 2026 | Papeles al día", "h1": "Todas las guías de trámites migratorios",
  "desc": "Guías de residencia temporal, residencia definitiva, visas de trabajo, estudiante, Mercosur, humanitaria y más trámites de SERMIG en Chile.",
@@ -317,7 +386,7 @@ idx = {"slug": "guias", "title": "Guías de trámites migratorios en Chile 2026 
  "faq": [("¿Estas guías son oficiales?", "No. Son resúmenes independientes de las fichas de SERMIG. Confirma siempre en serviciomigraciones.cl.")]}
 d = os.path.join(root, "guias"); os.makedirs(d, exist_ok=True)
 open(os.path.join(d, "index.html"), "w").write(pagina(idx))
-urls = [BASE + "/", BASE + "/guias/", BASE + "/plantillas/", BASE + "/revisor-vigencia-documentos/", BASE + "/paso-a-paso-residencia-temporal/", BASE + "/preparacion-de-tramites/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
+urls = [BASE + "/", BASE + "/guias/", BASE + "/plantillas/", BASE + "/revisor-vigencia-documentos/", BASE + "/paso-a-paso-residencia-temporal/", BASE + "/privacidad/", BASE + "/terminos/", BASE + "/preparacion-de-tramites/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
 open(os.path.join(root, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>{FECHA}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(os.path.join(root, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 # Bloque de guías para la portada
