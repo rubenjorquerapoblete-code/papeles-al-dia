@@ -25,7 +25,7 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 - [x] Google Search Console: propiedad de dominio verificada con Cloudflare y sitemap enviado (`https://vencemipermiso.cl/sitemap.xml`).
 
 ### Servicio pagado
-- [x] Modelo elegido por defecto: llenado asistido. Revisión de documentos $14.990; preparación completa con videollamada $24.990. Nunca se pide la ClaveÚnica. (El usuario puede cambiar precios.)
+- [x] Modelo elegido por defecto: llenado asistido. Revisión de documentos $14.990; preparación completa con videollamada $24.990. Nunca se pide la ClaveÚnica. Precios confirmados por el usuario el 18/12/2026.
 
 ## Pendiente (en orden)
 
