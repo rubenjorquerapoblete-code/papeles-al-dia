@@ -43,7 +43,7 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 
 ## Pendiente (en orden)
 
-1. [ ] **Indexación:** en Search Console, "Inspeccionar URL" → "Solicitar indexación" para la portada y las 5 guías principales. Revisar en 1-2 semanas el informe "Páginas".
+1. [ ] **Indexación:** solicitada el 18/12/2026 para la portada y las 5 guías principales. Ya estaban en Google: portada, residencia temporal, turista a residente y reunificación familiar. Aún no: residencia definitiva ("rastreada, sin indexar") y visa de trabajo ("Google no reconoce esta URL"; está en el sitemap y enlazada desde 28 páginas). **Revisar hacia el 1/1/2027** el informe "Páginas" y volver a inspeccionar esas 2.
 2. [ ] **Más herramientas gratis:** simulador de la solicitud (necesita capturas del portal de SERMIG sin datos personales); paso a paso completo desde los documentos hasta la cédula en el Registro Civil; más plantillas (poder simple, carta de patrocinio).
 3. [ ] **Cobro:** conectar Mercado Pago o Flow para los planes de $14.990 y $24.990.
 4. [ ] **Envío de avisos:** automatizar los correos a 90, 60 y 30 días con las respuestas de Tally (por ejemplo Tally → Google Sheets → Make/Zapier o Brevo).
