@@ -90,6 +90,10 @@ button:focus-visible,label:focus-within,select:focus-visible,input:focus-visible
 .mas{font-size:15px;margin-top:14px}button.link{border:0;padding:0;min-height:auto;background:none;text-decoration:underline;font:inherit;font-weight:600;color:inherit}
 .tools4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin-top:16px}
 .tools4 a{display:block;text-decoration:none;background:var(--soft);border-radius:14px;padding:16px}.tools4 b{display:block;font-size:17px}.tools4 small{opacity:.75}
+.chips{list-style:none;padding:0;margin:18px 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--mint);color:var(--mint-ink);font-weight:600;font-size:14px;padding:6px 12px;border-radius:99px}
+.indep{font-size:14px;opacity:.75;max-width:46ch}
+.populares{margin-top:18px;font-size:15px}
 .toast{margin-top:10px;font-weight:600;min-height:1.3em}
 footer{border-top:1px solid var(--line);font-size:14px}
 footer ul{padding-left:18px;margin:0}
@@ -113,15 +117,14 @@ footer ul{padding-left:18px;margin:0}
   <circle cx="44" cy="44" r="11" fill="#0b0b0b"/>
   <path d="M39 44.5l3.5 3.5 6.5-7" fill="none" stroke="#b8f5d0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg><span><b>Papeles al día</b><small>Trámites migratorios en Chile</small></span></a>
-  <span class="free">Gratis · sin registro</span>
 </div></header>
-<div class="notice"><b>Información independiente.</b> No somos el Servicio Nacional de Migraciones (SERMIG) ni un sitio del gobierno. Los trámites oficiales se hacen solo en serviciomigraciones.cl. Esta guía es orientativa: confirma siempre los requisitos en la ficha oficial antes de postular.</div>
 
 <section class="band"><div class="wrap hero">
   <div>
     <h1>¿Qué trámite migratorio te toca en Chile?</h1>
-    <p class="lead">Responde 5 preguntas y en un minuto sabrás qué permiso pedir, qué documentos juntar, cuánto cobra SERMIG y desde qué fecha puedes postular.</p>
-    <p>Gratis y sin registrarte. No te pedimos RUT, pasaporte ni Clave Única: solo la fecha de vencimiento para calcular tus avisos.</p>
+    <p class="lead">Responde 5 preguntas y te decimos qué hacer, qué documentos juntar y cuándo postular.</p>
+    <ul class="chips"><li>Gratis</li><li>1 minuto</li><li>Sin registro</li><li>Sin ClaveÚnica</li></ul>
+    <p class="indep">Sitio independiente: no somos SERMIG ni el gobierno. Los trámites oficiales se hacen solo en serviciomigraciones.cl.</p>
   </div>
 
   <form class="mint" id="f" novalidate>
@@ -217,15 +220,14 @@ footer ul{padding-left:18px;margin:0}
 </div></section>
 
 <section class="band" id="guias"><div class="wrap">
-  <h2>Guías de trámites migratorios en Chile</h2>
-  <p>Requisitos, documentos y plazos explicados en simple, revisados con las fichas de SERMIG.</p>
-  <ul class="guias"><li><a href="/residencia-definitiva/">Residencia definitiva en Chile: requisitos y cómo postular</a></li><li><a href="/residencia-temporal/">Residencia temporal en Chile: requisitos y prórroga</a></li><li><a href="/visa-de-trabajo-chile/">Visa de trabajo en Chile: cómo pedirla</a></li><li><a href="/turista-en-chile-cambiar-a-residente/">Estoy en Chile como turista: ¿puedo quedarme como residente?</a></li><li><a href="/reunificacion-familiar/">Reunificación familiar en Chile: requisitos</a></li></ul>
+  <h2>¿Ya sabes qué necesitas?</h2>
   <div class="tools4">
-    <a href="/guias/"><b>Todas las guías</b><small>23 trámites explicados</small></a>
-    <a href="/plantillas/"><b>Plantillas gratis</b><small>Expensas, oferta de trabajo y más</small></a>
-    <a href="/revisor-vigencia-documentos/"><b>¿Mis documentos sirven?</b><small>Revisa la vigencia en segundos</small></a>
-    <a href="/preparacion-de-tramites/"><b>Te ayudamos</b><small>Revisión desde $14.990</small></a>
+    <a href="/guias/"><b>Guías de trámites</b><small>Residencia, visas y prórrogas explicadas en simple</small></a>
+    <a href="/plantillas/"><b>Plantillas gratis</b><small>Declaración de expensas, oferta de trabajo y más</small></a>
+    <a href="/revisor-vigencia-documentos/"><b>¿Mis documentos sirven?</b><small>Revisa si siguen vigentes</small></a>
+    <a href="/preparacion-de-tramites/"><b>Te ayudamos</b><small>Revisión de documentos desde $14.990</small></a>
   </div>
+  <p class="populares">Más buscadas: <a href="/residencia-definitiva/">Residencia definitiva</a> · <a href="/residencia-temporal/">Residencia temporal</a> · <a href="/visa-de-trabajo-chile/">Visa de trabajo</a> · <a href="/turista-en-chile-cambiar-a-residente/">Soy turista</a> · <a href="/reunificacion-familiar/">Reunificación familiar</a></p>
 </div></section>
 
 <footer class="band"><div class="wrap grid">
