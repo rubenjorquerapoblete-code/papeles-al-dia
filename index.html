@@ -77,12 +77,25 @@ button:focus-visible,label:focus-within,select:focus-visible,input:focus-visible
 .guias{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;list-style:none;padding:0;margin:16px 0 0}
 .guias a{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-weight:600;text-decoration:none}
 .guias a:hover{border-color:var(--ink)}
+.narrow{max-width:760px}
+.kicker{font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.06em;opacity:.7;margin-bottom:4px}
+.plan3{list-style:none;padding:0;margin:20px 0;display:grid;gap:10px}
+.plan3 li{display:flex;gap:14px;align-items:center;background:var(--mint);color:var(--mint-ink);border-radius:14px;padding:14px 16px}
+.plan3 span{flex:none;width:34px;height:34px;border-radius:50%;background:#0b0b0b;color:#fff;display:grid;place-items:center;font-weight:700}
+.plan3 b{display:block}.plan3 small{font-size:15px}
+#res details.box{margin-bottom:12px}#res summary{font:700 19px "Space Grotesk",Inter,sans-serif;cursor:pointer;padding:4px 0}
+#res .row{margin:14px 0 8px}
+.ayuda{margin-top:20px}.mailrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.mailrow input{flex:1 1 220px;font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border-radius:12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink)}
+.mas{font-size:15px;margin-top:14px}button.link{border:0;padding:0;min-height:auto;background:none;text-decoration:underline;font:inherit;font-weight:600;color:inherit}
+.tools4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin-top:16px}
+.tools4 a{display:block;text-decoration:none;background:var(--soft);border-radius:14px;padding:16px}.tools4 b{display:block;font-size:17px}.tools4 small{opacity:.75}
 .toast{margin-top:10px;font-weight:600;min-height:1.3em}
 footer{border-top:1px solid var(--line);font-size:14px}
 footer ul{padding-left:18px;margin:0}
 @media print{
  body{background:#fff;color:#000}
- .top,.notice,.hero,#guias,footer,.cta,.sample,p:has(>#print),.res h2:not(#rTitle),.res .box:has(.price),.res .box:has(#mail){display:none!important}
+ .top,.notice,.hero,#guias,footer,.cta,.sample,p:has(>#print),.ayuda,.kicker{display:none!important}
  .res{border:0}.res[hidden]{display:none}.grid{display:block}.box{border:1px solid #999;margin-bottom:12px}
  .check input{-webkit-print-color-adjust:exact}
  #res::before{content:"Papeles al día · vencemipermiso.cl — lista orientativa, confirma en serviciomigraciones.cl";display:block;font-size:12px;margin-bottom:8px}
@@ -109,7 +122,6 @@ footer ul{padding-left:18px;margin:0}
     <h1>¿Qué trámite migratorio te toca en Chile?</h1>
     <p class="lead">Responde 5 preguntas y en un minuto sabrás qué permiso pedir, qué documentos juntar, cuánto cobra SERMIG y desde qué fecha puedes postular.</p>
     <p>Gratis y sin registrarte. No te pedimos RUT, pasaporte ni Clave Única: solo la fecha de vencimiento para calcular tus avisos.</p>
-    <p class="hint">Fuentes: fichas de residencia temporal y definitiva y tabla de aranceles del Servicio Nacional de Migraciones (SERMIG). Revisado en diciembre de 2026. Por ley, la residencia temporal por trabajo, estudios o Mercosur se pide desde el extranjero.</p>
   </div>
 
   <form class="mint" id="f" novalidate>
@@ -167,62 +179,57 @@ footer ul{padding-left:18px;margin:0}
   </form>
 </div></section>
 
-<section class="band res" id="res" hidden><div class="wrap">
+<section class="band res" id="res" hidden><div class="wrap narrow">
+  <p class="kicker">Tu resultado</p>
   <h2 id="rTitle"></h2>
   <p id="rText"></p>
-  <div class="grid">
-    <div class="box">
-      <h3>Documentos para juntar</h3>
-      <p class="hint">Según las fichas de SERMIG. Cada subcategoría puede pedir documentos extra: confírmalos antes de enviar.</p>
-      <ul class="check" id="docs"></ul>
-      <p style="margin-top:14px"><button type="button" class="main" id="print">Imprimir o guardar en PDF</button> <a href="/plantillas/" style="margin-left:8px">Plantillas gratis</a> · <a href="/revisor-vigencia-documentos/">¿Mis documentos siguen vigentes?</a></p>
-      <p class="hint" style="margin-top:12px"><b>Antes de subir:</b> todo en PDF. Documentos extranjeros apostillados o legalizados, y traducidos si no están en español o inglés. Los documentos privados deben tener menos de 30 días y los públicos menos de 60.</p>
-    </div>
-    <div class="box">
-      <h3>Costo oficial</h3>
-      <div class="big" id="cost"></div>
-      <p class="hint" id="costNote"></p>
-      <h3 style="margin-top:22px">Tus fechas de aviso</h3>
-      <div class="timeline" id="tl"></div>
-      <p id="tlNote" class="hint"></p>
-    </div>
-  </div>
 
-  <h2 style="margin-top:40px">¿Quieres que te avisemos?</h2>
-  <div class="cta">
-    <div class="box">
-      <h3>Aviso gratis por correo</h3>
-      <p>Te escribimos 90 días antes, cuando ya puedes postular, y te recordamos a los 60 y 30 días.</p>
-      <label for="mail" class="hint">Tu correo</label>
-      <input id="mail" type="email" autocomplete="email" placeholder="nombre@correo.com" style="font:inherit;font-size:16px;width:100%;min-height:48px;padding:10px 12px;border-radius:12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);margin:6px 0 10px">
-      <button type="button" class="main" id="sub">Quiero el aviso</button>
-      <p class="toast" id="subMsg" role="status"></p>
-    </div>
-    <div class="box">
-      <h3>Revisión de documentos</h3>
-      <div class="price">$14.990</div>
-      <p>Una persona revisa tus documentos antes de que los envíes, para evitar rechazos por papeles incompletos.</p>
-      <button type="button" id="rev">Me interesa</button>
-      <p class="toast" id="revMsg" role="status"></p>
-    </div>
-    <div class="box">
-      <h3>Hablar con un abogado</h3>
-      <p>Para casos con rechazo, permiso vencido, expulsión o situaciones familiares complejas.</p>
-      <button type="button" id="abo">Me interesa</button>
-      <p class="toast" id="aboMsg" role="status"></p>
-    </div>
+  <ol class="plan3">
+    <li><span>1</span><div><b>Junta tus documentos</b><small id="sDocs"></small></div></li>
+    <li><span>2</span><div><b>Paga el arancel oficial</b><small id="cost"></small></div></li>
+    <li><span>3</span><div><b>Postula en SERMIG</b><small id="sWhen"></small></div></li>
+  </ol>
+
+  <details class="box" open>
+    <summary>Lista de documentos</summary>
+    <ul class="check" id="docs"></ul>
+    <p class="row"><button type="button" class="main" id="print">Imprimir o guardar en PDF</button></p>
+    <p class="hint"><b>Antes de subir:</b> todo en PDF; documentos extranjeros apostillados y traducidos si no están en español o inglés. Privados: menos de 30 días. Públicos: menos de 60. <a href="/revisor-vigencia-documentos/">Revisa la vigencia aquí</a>.</p>
+  </details>
+
+  <details class="box">
+    <summary>Costo y fechas</summary>
+    <p class="hint" id="costNote"></p>
+    <div class="timeline" id="tl"></div>
+    <p id="tlNote" class="hint"></p>
+  </details>
+
+  <div class="box ayuda">
+    <h3>Te avisamos antes de que venza, gratis</h3>
+    <p>Te escribimos 90 días antes, cuando ya puedes postular, y te recordamos a los 60 y 30 días.</p>
+    <label for="mail" class="hint">Tu correo</label>
+    <div class="mailrow"><input id="mail" type="email" autocomplete="email" placeholder="nombre@correo.com"><button type="button" class="main" id="sub">Avisarme</button></div>
+    <p class="toast" id="subMsg" role="status"></p>
+    <p class="mas">¿Prefieres que te ayudemos? <button type="button" class="link" id="rev">Revisión de documentos ($14.990)</button> · <button type="button" class="link" id="abo">Hablar con un abogado</button> · <a href="/preparacion-de-tramites/">Ver planes</a></p>
+    <p class="toast" id="revMsg" role="status"></p><p class="toast" id="aboMsg" role="status"></p>
+    <p class="sample">Tus datos se usan solo para contactarte y puedes pedir que los borremos. No se cobra nada en este paso.</p>
   </div>
-  <p class="sample" style="margin-top:12px">Al hacer clic se abre un formulario para dejar tus datos. No se cobra nada en este paso: te contactamos primero por correo. Tus datos se usan solo para avisarte y puedes pedir que los borremos cuando quieras.</p>
 </div></section>
 
 <section class="band" id="guias"><div class="wrap">
   <h2>Guías de trámites migratorios en Chile</h2>
   <p>Requisitos, documentos y plazos explicados en simple, revisados con las fichas de SERMIG.</p>
   <ul class="guias"><li><a href="/residencia-definitiva/">Residencia definitiva en Chile: requisitos y cómo postular</a></li><li><a href="/residencia-temporal/">Residencia temporal en Chile: requisitos y prórroga</a></li><li><a href="/visa-de-trabajo-chile/">Visa de trabajo en Chile: cómo pedirla</a></li><li><a href="/turista-en-chile-cambiar-a-residente/">Estoy en Chile como turista: ¿puedo quedarme como residente?</a></li><li><a href="/reunificacion-familiar/">Reunificación familiar en Chile: requisitos</a></li></ul>
-  <p style="margin-top:16px"><a href="/guias/"><b>Ver todas las guías (23)</b></a> · <a href="/plantillas/"><b>Plantillas gratis</b></a> · <a href="/revisor-vigencia-documentos/"><b>Revisor de vigencia</b></a> · <a href="/preparacion-de-tramites/"><b>Te ayudamos a preparar tu trámite</b></a></p>
+  <div class="tools4">
+    <a href="/guias/"><b>Todas las guías</b><small>23 trámites explicados</small></a>
+    <a href="/plantillas/"><b>Plantillas gratis</b><small>Expensas, oferta de trabajo y más</small></a>
+    <a href="/revisor-vigencia-documentos/"><b>¿Mis documentos sirven?</b><small>Revisa la vigencia en segundos</small></a>
+    <a href="/preparacion-de-tramites/"><b>Te ayudamos</b><small>Revisión desde $14.990</small></a>
+  </div>
 </div></section>
 
 <footer class="band"><div class="wrap grid">
+  <p class="hint" style="grid-column:1/-1;margin:0">Fuentes: fichas y aranceles del Servicio Nacional de Migraciones (SERMIG), revisados en diciembre de 2026. Por ley, la residencia temporal por trabajo, estudios o Mercosur se pide desde el extranjero.</p>
   <div>
     <h3>Ayuda gratuita</h3>
     <ul>
@@ -282,8 +289,10 @@ function render(){
  $('rTitle').textContent=r.t;$('rText').textContent=r.x;$('rText').className=r.warn?'warn':'';
  $('docs').innerHTML='';
  r.docs.forEach((d,i)=>{const li=document.createElement('li');li.innerHTML=`<input type="checkbox" id="doc-${i}"><span></span>`;li.querySelector('span').textContent=d;li.querySelector('label');$('docs').append(li)});
+ $('sDocs').textContent=r.docs.length+' documentos (lista abajo)';
  const f=fees[r.fee];$('cost').textContent=f[0];$('costNote').textContent=f[1]+(r.also?' '+r.also:'');
  const v=$('vence').value;$('tl').innerHTML='';
+ $('sWhen').textContent=(val('permiso')==='temporal'&&v)?'Desde el '+fmt(new Date(parseLocal(v).getFullYear(),parseLocal(v).getMonth(),parseLocal(v).getDate()-90))+', en el Portal de Trámites Digitales':val('permiso')==='vencido'?'Primero pide orientación gratuita':'En el Portal de Trámites Digitales de SERMIG';
  if(!v){$('tlNote').textContent='Sin fecha de vencimiento no podemos calcular tus avisos. Puedes volver a la pregunta 2.';return}
  const end=parseLocal(v),today=new Date();today.setHours(0,0,0,0);
  const left=Math.round((end-today)/864e5);
@@ -299,7 +308,7 @@ function render(){
 function show(){
  qs.forEach(q=>q.classList.toggle('on',+q.dataset.q===step));
  [...$('steps').children].forEach((s,i)=>s.classList.toggle('on',i<step));
- $('back').style.visibility=step>1?'visible':'hidden';
+ $('back').hidden=step===1;
  $('next').textContent=step<5?'Siguiente':'Ver mi resultado';
  $('err').textContent='';
 }
@@ -330,6 +339,7 @@ $('sub').addEventListener('click',()=>{const m=$('mail').value.trim();
 $('rev').addEventListener('click',()=>enviar('revision','revMsg',$('mail').value.trim()));
 $('abo').addEventListener('click',()=>enviar('abogado','aboMsg',$('mail').value.trim()));
 $('print').addEventListener('click',()=>window.print());
+addEventListener('beforeprint',()=>document.querySelectorAll('#res details').forEach(d=>d.open=true));
 show();
 }
 </script>

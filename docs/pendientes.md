@@ -29,6 +29,8 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 - [x] Página `/plantillas/` con 3 modelos propios (no oficiales): declaración jurada de expensas, oferta formal de trabajo con aceptación y declaración de motivos para la prórroga de turista. Con botones para copiar e imprimir.
 - [x] Revisor de vigencia `/revisor-vigencia-documentos/`: antecedentes y documentos públicos 60 días, privados 30 días; enlazado desde el resultado del cuestionario, la portada y el pie de las guías.
 
+- [x] Resultado del cuestionario simplificado (18/12/2026): resumen en 3 pasos, lista y fechas plegables, un solo bloque de ayuda. Portada con 4 accesos (guías, plantillas, revisor, ayuda pagada).
+
 ### Servicio pagado
 - [x] Modelo elegido por defecto: llenado asistido. Revisión de documentos $14.990; preparación completa con videollamada $24.990. Nunca se pide la ClaveÚnica. Precios confirmados por el usuario el 18/12/2026.
 
