@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-18",
   "subcategorias": [
     {
       "slug": "reunificacion-familiar",
@@ -121,8 +121,8 @@
         "Copia de sentencia firme y ejecutoriada, resolución de prisión preventiva o documento con la medida de libertad vigilada o de la Ley 18.216.",
         "Si tiene hijo o cónyuge chileno: certificado de nacimiento, matrimonio o unión civil."
       ],
-      "duracion_y_prorroga": "",
-      "puede_trabajar": "",
+      "duracion_y_prorroga": "La ficha no indica duración. Gendarmería presenta la solicitud si hay prisión preventiva o pena privativa de libertad; con pena sustitutiva (Ley 18.216) o libertad condicional, la presenta la persona condenada.",
+      "puede_trabajar": "La ficha no lo dice. Lo que sí dice SERMIG en su página general: mientras tu solicitud de residencia está en trámite, el certificado de residencia en trámite te permite trabajar. Pregunta en SERMIG antes de aceptar un trabajo con este permiso.",
       "notas": [
         "Certificado de antecedentes con vigencia no superior a 60 días.",
         "Gendarmería orienta a la persona condenada y facilita la documentación."
@@ -140,8 +140,8 @@
         "Fotografía reciente a color, fondo blanco (JPG o PNG).",
         "Certificado de causa emitido por el tribunal respectivo."
       ],
-      "duracion_y_prorroga": "",
-      "puede_trabajar": "",
+      "duracion_y_prorroga": "Dura mientras el tribunal lo considere necesario para el proceso judicial.",
+      "puede_trabajar": "La ficha no lo dice. Lo que sí dice SERMIG en su página general: mientras tu solicitud de residencia está en trámite, el certificado de residencia en trámite te permite trabajar. Pregunta en SERMIG antes de aceptar un trabajo con este permiso.",
       "notas": [
         "Certificado de antecedentes con vigencia no superior a 60 días.",
         "Titulares de Permanencia Transitoria: copia de la TUM o del timbre de ingreso."
@@ -152,13 +152,82 @@
       "nombre": "Razones humanitarias",
       "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/razones-humanitarias/",
       "para_quien": "Personas extranjeras que se encuentran en Chile y son víctimas de algún tipo de violencia o vulnerabilidad.",
-      "donde_postular": "La ficha indica que es para personas que se encuentran en Chile. Cada caso tiene su propio procedimiento.",
+      "donde_postular": "Solo desde Chile. Según el caso, postula la persona, su madre, padre o tutor, o una institución (Ministerio Público, Tribunal de Familia o la Mesa Intersectorial sobre Trata de Personas).",
       "documentos": [],
       "duracion_y_prorroga": "",
-      "puede_trabajar": "",
+      "puede_trabajar": "La ficha no lo dice. Lo que sí dice SERMIG en su página general: mientras tu solicitud de residencia está en trámite, el certificado de residencia en trámite te permite trabajar. Pregunta en SERMIG antes de aceptar un trabajo con este permiso.",
       "notas": [
-        "Se subclasifica en 5 casos con requisitos distintos: niños, niñas y adolescentes; embarazadas; trata de personas; tráfico ilícito de personas; violencia intrafamiliar o de género.",
-        "Fichas de cada caso: /residencia-temporal/subcategorias/nna/, /embarazadas/, /trata/, /trafico/, /vif/."
+        "Hay 5 casos, cada uno con su propio procedimiento: niños, niñas y adolescentes; embarazadas; trata de personas; tráfico ilícito de migrantes; violencia intrafamiliar o de género.",
+        "En trata, tráfico y violencia intrafamiliar, la solicitud la presenta una institución, no la persona. Si estás en esa situación, pide ayuda primero (Carabineros 133, Fiscalía, Sernameg *1455)."
+      ],
+      "casos": [
+        {
+          "nombre": "Niños, niñas y adolescentes (NNA)",
+          "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/nna/",
+          "para_quien": "Niños, niñas y adolescentes que están en Chile, sin importar su situación migratoria ni la de sus padres o cuidadores. No se extiende al resto de la familia.",
+          "quien_postula": "El padre, la madre o la persona a cargo de su cuidado, desde la cuenta del niño en el Portal de Trámites Digitales (“Residencia Temporal en Chile”). Si tiene RUN y más de 14 años, puede postular con su propia ClaveÚnica. Si está sin compañía de un adulto, la pide la autoridad de protección.",
+          "documentos": [
+            "Del niño: pasaporte, documento de identidad o certificado del consulado de que el documento está en trámite.",
+            "Del niño: certificado de nacimiento apostillado o legalizado.",
+            "Del niño: fotografía reciente a color, fondo blanco (JPG o PNG).",
+            "Del niño: Tarjeta Única Migratoria (TUM), si entró por un paso habilitado.",
+            "Del niño: prueba de que está en Chile, por ejemplo control de niño sano, carnet de vacunas o certificado de alumno regular.",
+            "Del adulto: pasaporte, documento de identidad o constancia consular.",
+            "Del adulto: Declaración de Cuidados y expensas firmada ante notario con firma electrónica avanzada.",
+            "Si hay tutor legal: documento que acredite el cuidado personal o la curaduría."
+          ],
+          "notas": [
+            "Es gratis: no se pagan derechos.",
+            "No hay que pagar multas ni hacer la declaración voluntaria de ingreso clandestino.",
+            "Nunca se pide certificado de antecedentes a un niño.",
+            "No tener pasaporte o documento de identidad no impide postular.",
+            "Una vez otorgada, hay que pedir hora en el Registro Civil dentro de 30 días."
+          ]
+        },
+        {
+          "nombre": "Embarazadas",
+          "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/embarazadas/",
+          "para_quien": "Mujeres extranjeras mayores de 18 años que están en Chile como turistas o con residencia temporal y tienen un certificado médico de embarazo.",
+          "quien_postula": "La mujer o el Servicio de Salud correspondiente, desde Chile. Ver la guía de residencia para embarazadas.",
+          "documentos": [],
+          "notas": []
+        },
+        {
+          "nombre": "Víctimas de trata de personas",
+          "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/trata/",
+          "para_quien": "Personas extranjeras víctimas del delito de trata que están en Chile.",
+          "quien_postula": "Solo una institución de la Mesa Intersectorial sobre Trata de Personas. La persona no la pide por su cuenta.",
+          "documentos": [
+            "Los que adjunta la institución según el Protocolo Intersectorial de Atención a Víctimas de Trata de Personas."
+          ],
+          "notas": [
+            "Mientras el permiso está vigente, la víctima puede decidir si inicia acciones penales y civiles o si regulariza su residencia.",
+            "Denuncia anónima: *4242. PDI: +56 9 4072 9659. Orientación de Sernameg: *1455."
+          ]
+        },
+        {
+          "nombre": "Víctimas de tráfico ilícito de migrantes",
+          "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/trafico/",
+          "para_quien": "Personas extranjeras víctimas del delito de tráfico ilícito de migrantes.",
+          "quien_postula": "El Ministerio Público (Fiscalía). La persona no la pide por su cuenta.",
+          "documentos": [],
+          "notas": [
+            "La ficha no detalla documentos ni duración."
+          ]
+        },
+        {
+          "nombre": "Violencia intrafamiliar o de género",
+          "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/vif/",
+          "para_quien": "Mujeres extranjeras víctimas de violencia intrafamiliar o de género, cuando lo califica un Tribunal de Familia (o el Ministerio Público o el tribunal de la causa, si es delito).",
+          "quien_postula": "El Ministerio Público o el Tribunal de Familia, según corresponda.",
+          "documentos": [
+            "Si la causa aún no tiene sentencia: certificado de la causa emitido por el Ministerio Público que acredite que eres víctima."
+          ],
+          "notas": [
+            "El permiso dura hasta que termina el proceso judicial y se puede prorrogar si es necesario.",
+            "Si eras dependiente de tu agresor y hay sentencia condenatoria, puedes recibir residencia temporal como titular, sin trámite adicional, cuando el tribunal envíe la sentencia a SERMIG."
+          ]
+        }
       ]
     },
     {
@@ -200,7 +269,7 @@
         "Informe favorable de la Oficina Nacional de Asuntos Religiosos (ONAR) de SEGPRES."
       ],
       "duracion_y_prorroga": "Se puede pedir prórroga acreditando la continuidad de las actividades que dieron origen al permiso.",
-      "puede_trabajar": "",
+      "puede_trabajar": "La ficha no lo dice. Lo que sí dice SERMIG en su página general: mientras tu solicitud de residencia está en trámite, el certificado de residencia en trámite te permite trabajar. Pregunta en SERMIG antes de aceptar un trabajo con este permiso.",
       "notas": [
         "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
         "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días.",
@@ -221,7 +290,7 @@
         "Documentos que acrediten medios económicos para subsistir y financiar el tratamiento (basta un seguro de salud con coberturas suficientes para el tratamiento)."
       ],
       "duracion_y_prorroga": "Prórroga: acreditar la continuidad del tratamiento y solvencia económica para los gastos durante la residencia.",
-      "puede_trabajar": "",
+      "puede_trabajar": "La ficha no lo dice. Lo que sí dice SERMIG en su página general: mientras tu solicitud de residencia está en trámite, el certificado de residencia en trámite te permite trabajar. Pregunta en SERMIG antes de aceptar un trabajo con este permiso.",
       "notas": [
         "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
         "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
@@ -243,7 +312,7 @@
         "Rentista de activos financieros: certificado de titularidad de los activos (legalizado o apostillado, no necesario si rentan en Chile) y documentos de los ingresos que generan."
       ],
       "duracion_y_prorroga": "Prórroga: jubilados acreditan mantener la condición de jubilado y solvencia económica; rentistas acreditan con documentación vigente su condición de rentista y recursos suficientes.",
-      "puede_trabajar": "",
+      "puede_trabajar": "La ficha no lo dice. Lo que sí dice SERMIG en su página general: mientras tu solicitud de residencia está en trámite, el certificado de residencia en trámite te permite trabajar. Pregunta en SERMIG antes de aceptar un trabajo con este permiso.",
       "notas": [
         "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
         "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
@@ -262,7 +331,7 @@
         "Documentos de sustento económico que cubra al menos las necesidades básicas según indicadores del Ministerio de Desarrollo Social y Familia."
       ],
       "duracion_y_prorroga": "",
-      "puede_trabajar": "",
+      "puede_trabajar": "La ficha no lo dice. Lo que sí dice SERMIG en su página general: mientras tu solicitud de residencia está en trámite, el certificado de residencia en trámite te permite trabajar. Pregunta en SERMIG antes de aceptar un trabajo con este permiso.",
       "notas": [
         "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
         "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
@@ -283,7 +352,7 @@
         "Si es dueño/a o socio/a de una empresa constituida, puede agregar: escritura de constitución y modificaciones, certificado de inicio de actividades, carpeta tributaria electrónica y pago de patente municipal."
       ],
       "duracion_y_prorroga": "Prórroga: documentos del progreso en la materialización de la inversión, carpeta tributaria electrónica de la empresa, comprobante de patente municipal del periodo y documentos del vínculo contractual y renta asociada (apostillados o legalizados). Es condición la ejecución del Proyecto de Inversión y presentar la información como empresa consolidada.",
-      "puede_trabajar": "",
+      "puede_trabajar": "La ficha no lo dice como permiso general, pero la subcategoría es para personal que será contratado como trabajador dependiente o para prestar servicios en una empresa establecida en Chile. Pregunta en SERMIG si vas a hacer otro trabajo.",
       "notas": [
         "Carta de Patrocinio: https://tools.investchile.gob.cl/carta-patrocinio",
         "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
@@ -304,7 +373,7 @@
         "Carta o certificado de la institución extranjera que representa, con su función, intereses y renta asociada, apostillado o legalizado."
       ],
       "duracion_y_prorroga": "La estadía total durante las visitas no puede sumar más de seis meses en cada año calendario. Prórroga: acreditar la continuidad de las actividades que dieron origen al permiso.",
-      "puede_trabajar": "",
+      "puede_trabajar": "La ficha no lo dice. Lo que sí dice SERMIG en su página general: mientras tu solicitud de residencia está en trámite, el certificado de residencia en trámite te permite trabajar. Pregunta en SERMIG antes de aceptar un trabajo con este permiso.",
       "notas": [
         "Admite dependientes según art. 74 N° 1 y 2 de la Ley 21.325.",
         "Pasaporte con vigencia no inferior a un año; antecedentes con vigencia no superior a 60 días."
@@ -344,15 +413,17 @@
         "Tarjeta Única Migratoria (TUM) o último Estampado Electrónico.",
         "Certificado de embarazo del profesional tratante de la Red Asistencial del Ministerio de Salud, legalizado ante Notario Público con firma electrónica avanzada."
       ],
-      "duracion_y_prorroga": "",
-      "puede_trabajar": "",
+      "duracion_y_prorroga": "La ficha no indica duración. Según la página general de SERMIG, este permiso no se puede prorrogar.",
+      "puede_trabajar": "La ficha no lo dice. Lo que sí dice SERMIG en su página general: mientras tu solicitud de residencia está en trámite, el certificado de residencia en trámite te permite trabajar. Pregunta en SERMIG antes de aceptar un trabajo con este permiso.",
       "notas": [
         "Al enviar la solicitud llega un comprobante al correo, que puede servir para salir de Chile si es necesario.",
         "Si la solicitud es acogida, se pide entregar el certificado de embarazo original.",
         "Si cumple los requisitos, recibe el Certificado de Residencia Temporal en trámite.",
         "Tras otorgarse: descargar el Estampado Electrónico (previo pago si corresponde) y pedir hora en el Registro Civil para la cédula dentro de 30 días; si no, sanción según art. 106 Ley 21.325.",
         "Con RUN vigente puede acceder a atención pre y post natal en salud pública, licencias y fuero maternal, subsidio familiar, asignación maternal y subsidio al recién nacido.",
-        "Antecedentes con vigencia no superior a 60 días."
+        "Antecedentes con vigencia no superior a 60 días.",
+        "Con RUN vigente puedes acceder a licencia prenatal, postnatal y fuero maternal si estás trabajando.",
+        "El estampado electrónico se descarga previo pago de derechos si corresponde."
       ]
     }
   ],

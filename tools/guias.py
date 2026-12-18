@@ -182,6 +182,12 @@ def sub_guias():
         body = [("¿Para quién es?", f"<p>{html.escape(x['para_quien'])}</p>"),
                 ("¿Desde dónde se postula?", f"<p>{html.escape(x['donde_postular'])}</p>")]
         if x["documentos"]: body.append(("Documentos que pide SERMIG", ul(x["documentos"])))
+        for c in x.get("casos", []):
+            h = f"<p><b>Para quién:</b> {html.escape(c['para_quien'])}</p><p><b>Quién postula:</b> {html.escape(c['quien_postula'])}</p>"
+            if c["documentos"]: h += "<p><b>Documentos:</b></p>" + ul(c["documentos"])
+            if c["notas"]: h += ul(c["notas"])
+            h += f'<p><a href="{html.escape(c["url"])}" rel="nofollow">Ficha oficial: {html.escape(c["nombre"])}</a></p>'
+            body.append((c["nombre"], h))
         if x.get("duracion_y_prorroga"): body.append(("Duración y prórroga", f"<p>{html.escape(x['duracion_y_prorroga'])}</p>"))
         if x.get("puede_trabajar"): body.append(("¿Puedo trabajar?", f"<p>{html.escape(x['puede_trabajar'])}</p>"))
         if x["notas"]: body.append(("Datos importantes", ul(x["notas"])))
