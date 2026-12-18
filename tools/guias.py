@@ -302,7 +302,7 @@ PASO = {"slug": "paso-a-paso-residencia-temporal", "title": "Residencia temporal
 # ---------- Páginas legales ----------
 # Completar antes de publicar: nombre de quien responde por el sitio y correo de contacto.
 RESPONSABLE = "[NOMBRE DEL RESPONSABLE]"
-CONTACTO = "[CORREO DE CONTACTO]"
+CONTACTO = "contacto@vencemipermiso.cl"
 VIGENCIA_LEGAL = "18 de diciembre de 2026"
 
 PRIVACIDAD = {"slug": "privacidad", "title": "Política de privacidad | Papeles al día",

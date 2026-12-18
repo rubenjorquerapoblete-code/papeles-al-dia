@@ -50,7 +50,7 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 2. [ ] **Más herramientas gratis:** simulador de la solicitud (necesita capturas del portal de SERMIG sin datos personales). Poder simple: solo si se confirma que SERMIG acepta trámites por apoderado (las fichas no lo dicen). Carta de patrocinio: descartada, la única que piden las fichas es la de InvestChile y se pide en línea en su sitio.
 3. [ ] **Cobro:** elegido link de pago de Mercado Pago, enviado por correo tras confirmar el caso. El usuario crea por ahora solo el de $14.990 (revisión); el de $24.990 queda para después. Inicio de actividades en el SII: ya hecho (confirmado por el usuario el 18/12/2026).
 4. [ ] **Envío de avisos:** automatizar los correos a 90, 60 y 30 días con las respuestas de Tally (por ejemplo Tally → Google Sheets → Make/Zapier o Brevo).
-5. [ ] **Política de privacidad y términos:** redactados el 18/12/2026 (`/privacidad/` y `/terminos/`, en `PRIVACIDAD` y `TERMINOS` de `tools/guias.py`; enlazados en el pie de la portada y de las guías). **Falta antes de publicar en main:** completar `RESPONSABLE` y `CONTACTO` en `tools/guias.py` y volver a generar; enlazar `/privacidad/` desde la casilla de autorización de Tally. Conviene que un abogado los revise.
+5. [ ] **Política de privacidad y términos:** redactados el 18/12/2026 (`/privacidad/` y `/terminos/`, en `PRIVACIDAD` y `TERMINOS` de `tools/guias.py`; enlazados en el pie de la portada y de las guías). **Falta antes de publicar en main:** completar `RESPONSABLE` en `tools/guias.py` y volver a generar; enlazar `/privacidad/` desde la casilla de autorización de Tally. Conviene que un abogado los revise.
 6. [ ] **Difusión:** compartir en grupos de Facebook de migrantes en Chile. Meta: 100 correos en Tally.
 7. [ ] **Abogados aliados (en pausa, decisión del usuario 18/12/2026):** acordar derivación de casos complejos ($10.000–25.000 por contacto).
 8. [ ] **Más guías SEO:** certificado de antecedentes apostillado, consultar estado de solicitud, cédula de extranjería, nacionalidad chilena, multas migratorias.
@@ -58,5 +58,6 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 
 ## Datos útiles
 - Tally: formulario `OQPjd8`; respuestas en Submissions.
+- Correo de contacto: contacto@vencemipermiso.cl (Email Routing de Cloudflare, reenvía al correo del usuario).
 - Cloudflare: zona vencemipermiso.cl, servidores `abdullah.ns.cloudflare.com` y `nataly.ns.cloudflare.com`. No borrar el registro TXT de Google.
 - Claves guardadas en la configuración de Claude: Tally (api.tally.so). No hay token de Cloudflare guardado.
