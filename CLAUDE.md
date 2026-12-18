@@ -12,7 +12,7 @@ Herramienta gratuita para migrantes en Chile: un cuestionario de 5 preguntas que
 - Servicio pagado (llenado asistido): revisión $14.990, preparación completa con videollamada $24.990. Nunca pedir la ClaveÚnica.
 - Aranceles: residencia definitiva $142.726; carta de nacionalización $39.742; prórroga de permanencia transitoria US$100; residencia temporal según nacionalidad.
 - La prórroga y la definitiva se pueden pedir con no más de 90 días de anticipación al vencimiento.
-- Residencia temporal por trabajo, estudios y Mercosur: solo desde el extranjero. Un turista en Chile solo puede pedir residencia por reunificación familiar. Con oferta de trabajo: permiso de 90 días; al entrar, 45 días para presentar el contrato y obtener la prórroga de 1 año.
+- Residencia temporal por trabajo, estudios y Mercosur: solo desde el extranjero. Un turista en Chile solo puede pedir residencia por reunificación familiar o, en casos humanitarios, la residencia para embarazadas o por razones humanitarias (se piden desde Chile). Con oferta de trabajo: permiso de 90 días; al entrar, 45 días para presentar el contrato y obtener la prórroga de 1 año.
 - Residencia definitiva: al menos 24 meses con residencia temporal.
 - Al cambiar un dato, actualizar la fecha de revisión que se muestra en la página.
 

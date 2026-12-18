@@ -32,6 +32,8 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 - [x] Resultado del cuestionario simplificado (18/12/2026): resumen en 3 pasos, lista y fechas plegables, un solo bloque de ayuda. Portada con 4 accesos (guías, plantillas, revisor, ayuda pagada).
 - [x] Portada simplificada otra vez (18/12/2026): sin franja gris; título, una frase, etiquetas (Gratis, 1 minuto, Sin registro, Sin ClaveÚnica), aviso de sitio independiente en una línea, cuestionario y 4 accesos.
 
+- [x] Cuestionario con subcategorías nuevas (18/12/2026): Mercosur y embarazo a la vista; temporada, humanitaria, tratamiento médico, jubilado/rentista, inversionista y religioso en "Ver más motivos". Cada una con su resultado, documentos, enlace a su guía y a la ficha oficial. Brasil, Paraguay y Uruguay sumados a la nacionalidad.
+
 ### Servicio pagado
 - [x] Modelo elegido por defecto: llenado asistido. Revisión de documentos $14.990; preparación completa con videollamada $24.990. Nunca se pide la ClaveÚnica. Precios confirmados por el usuario el 18/12/2026.
 
@@ -39,15 +41,14 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 
 1. [ ] **Indexación:** en Search Console, "Inspeccionar URL" → "Solicitar indexación" para la portada y las 5 guías principales. Revisar en 1-2 semanas el informe "Páginas".
 2. [ ] **Completar datos que faltan** en `docs/subcategorias.json`: casos de razones humanitarias (NNA, trata, tráfico, violencia intrafamiliar) y "¿puede trabajar?" en las subcategorías donde la ficha no lo dice.
-3. [ ] **Cuestionario:** sumar las subcategorías nuevas (jubilado, inversionista, humanitaria, embarazada, temporada, religioso, tratamiento médico, Mercosur) como opciones del motivo, con su resultado.
-4. [ ] **Más herramientas gratis:** simulador de la solicitud (necesita capturas del portal de SERMIG sin datos personales); paso a paso completo desde los documentos hasta la cédula en el Registro Civil; más plantillas (poder simple, carta de patrocinio).
-5. [ ] **Cobro:** conectar Mercado Pago o Flow para los planes de $14.990 y $24.990.
-6. [ ] **Envío de avisos:** automatizar los correos a 90, 60 y 30 días con las respuestas de Tally (por ejemplo Tally → Google Sheets → Make/Zapier o Brevo).
-7. [ ] **Política de privacidad** (Ley 21.719) y términos del servicio pagado, enlazados en el pie de página.
-8. [ ] **Difusión:** compartir en grupos de Facebook de migrantes en Chile. Meta: 100 correos en Tally.
-9. [ ] **Abogados aliados:** acordar derivación de casos complejos ($10.000–25.000 por contacto).
-10. [ ] **Más guías SEO:** certificado de antecedentes apostillado, consultar estado de solicitud, cédula de extranjería, nacionalidad chilena, multas migratorias.
-11. [ ] **Fase 2 Perú:** carné de extranjería, CPP, cambio de calidad migratoria (tasas Banco de la Nación).
+3. [ ] **Más herramientas gratis:** simulador de la solicitud (necesita capturas del portal de SERMIG sin datos personales); paso a paso completo desde los documentos hasta la cédula en el Registro Civil; más plantillas (poder simple, carta de patrocinio).
+4. [ ] **Cobro:** conectar Mercado Pago o Flow para los planes de $14.990 y $24.990.
+5. [ ] **Envío de avisos:** automatizar los correos a 90, 60 y 30 días con las respuestas de Tally (por ejemplo Tally → Google Sheets → Make/Zapier o Brevo).
+6. [ ] **Política de privacidad** (Ley 21.719) y términos del servicio pagado, enlazados en el pie de página.
+7. [ ] **Difusión:** compartir en grupos de Facebook de migrantes en Chile. Meta: 100 correos en Tally.
+8. [ ] **Abogados aliados:** acordar derivación de casos complejos ($10.000–25.000 por contacto).
+9. [ ] **Más guías SEO:** certificado de antecedentes apostillado, consultar estado de solicitud, cédula de extranjería, nacionalidad chilena, multas migratorias.
+10. [ ] **Fase 2 Perú:** carné de extranjería, CPP, cambio de calidad migratoria (tasas Banco de la Nación).
 
 ## Datos útiles
 - Tally: formulario `OQPjd8`; respuestas en Submissions.
