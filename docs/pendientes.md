@@ -34,6 +34,8 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 
 - [x] Cuestionario con subcategorías nuevas (18/12/2026): Mercosur y embarazo a la vista; temporada, humanitaria, tratamiento médico, jubilado/rentista, inversionista y religioso en "Ver más motivos". Cada una con su resultado, documentos, enlace a su guía y a la ficha oficial. Brasil, Paraguay y Uruguay sumados a la nacionalidad.
 
+- [x] Cuestionario completo (18/12/2026): sumadas en "Ver más motivos" negocios de múltiple entrada, acuerdos internacionales (Working Holiday y TLC) y ex titulares de residencia definitiva, con documentos, nota y enlace a su guía. Quedan fuera a propósito Gendarmería y tribunales (las gestiona la institución).
+
 - [x] Datos completados (18/12/2026): los 5 casos de razones humanitarias (NNA, embarazadas, trata, tráfico, VIF) con quién postula, documentos y notas; "¿puede trabajar?" y prórroga en las subcategorías que faltaban (donde la ficha no lo dice, se indica así). Guías regeneradas.
 
 ### Servicio pagado
