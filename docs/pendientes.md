@@ -24,6 +24,10 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 - [x] Título, descripción, canonical, datos estructurados (Article, FAQPage, WebSite), `sitemap.xml` y `robots.txt`.
 - [x] Google Search Console: propiedad de dominio verificada con Cloudflare y sitemap enviado (`https://vencemipermiso.cl/sitemap.xml`).
 
+### Parte gratis
+- [x] Lista de documentos imprimible o en PDF desde el resultado del cuestionario (botón "Imprimir o guardar en PDF").
+- [x] Página `/plantillas/` con 3 modelos propios (no oficiales): declaración jurada de expensas, oferta formal de trabajo con aceptación y declaración de motivos para la prórroga de turista. Con botones para copiar e imprimir.
+
 ### Servicio pagado
 - [x] Modelo elegido por defecto: llenado asistido. Revisión de documentos $14.990; preparación completa con videollamada $24.990. Nunca se pide la ClaveÚnica. Precios confirmados por el usuario el 18/12/2026.
 
@@ -32,7 +36,7 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 1. [ ] **Indexación:** en Search Console, "Inspeccionar URL" → "Solicitar indexación" para la portada y las 5 guías principales. Revisar en 1-2 semanas el informe "Páginas".
 2. [ ] **Completar datos que faltan** en `docs/subcategorias.json`: casos de razones humanitarias (NNA, trata, tráfico, violencia intrafamiliar) y "¿puede trabajar?" en las subcategorías donde la ficha no lo dice.
 3. [ ] **Cuestionario:** sumar las subcategorías nuevas (jubilado, inversionista, humanitaria, embarazada, temporada, religioso, tratamiento médico, Mercosur) como opciones del motivo, con su resultado.
-4. [ ] **Plantillas propias** (no oficiales, decirlo en la página): declaración jurada de expensas, carta de oferta de trabajo, checklist en PDF. Venta posible a $3.990.
+4. [ ] **Más herramientas gratis:** revisor de vigencia del certificado de antecedentes (menos de 60 días); simulador de la solicitud (necesita capturas del portal de SERMIG sin datos personales); paso a paso completo desde los documentos hasta la cédula en el Registro Civil; más plantillas (poder simple, carta de patrocinio).
 5. [ ] **Cobro:** conectar Mercado Pago o Flow para los planes de $14.990 y $24.990.
 6. [ ] **Envío de avisos:** automatizar los correos a 90, 60 y 30 días con las respuestas de Tally (por ejemplo Tally → Google Sheets → Make/Zapier o Brevo).
 7. [ ] **Política de privacidad** (Ley 21.719) y términos del servicio pagado, enlazados en el pie de página.
