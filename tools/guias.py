@@ -144,7 +144,7 @@ def pagina(g):
 <div class="cta"><b>Que no se te venza el permiso.</b><br>Te avisamos por correo 90, 60 y 30 días antes del vencimiento. Gratis.<br><a href="/">Calcular mis fechas</a></div>
 </main>
 <div class="cta"><b>¿Quieres que te ayudemos a prepararlo?</b><br>Revisamos tus documentos y te acompañamos a llenar la solicitud. Nunca pedimos tu ClaveÚnica.<br><a href="/preparacion-de-tramites/">Ver planes</a></div>
-<footer><div class="wrap"><b>Guías principales</b><ul>{links(g["slug"])}</ul><p><a href="/guias/">Ver todas las guías</a> · <a href="/plantillas/">Plantillas gratis</a></p><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
+<footer><div class="wrap"><b>Guías principales</b><ul>{links(g["slug"])}</ul><p><a href="/guias/">Ver todas las guías</a> · <a href="/plantillas/">Plantillas gratis</a> · <a href="/revisor-vigencia-documentos/">Revisor de vigencia</a></p><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
 </body>
 </html>
 '''
@@ -242,14 +242,47 @@ JS_PLANT = """<script>document.addEventListener('click',e=>{const c=e.target.clo
 if(c){const t=document.getElementById(c.dataset.copy);navigator.clipboard.writeText(t.value).then(()=>{c.textContent='¡Copiado!';setTimeout(()=>c.textContent='Copiar texto',1500)},()=>{t.select()})}
 if(p){const t=document.getElementById(p.dataset.print).value,w=window.open('');if(!w)return;w.document.write('<pre style="font:15px/1.6 serif;white-space:pre-wrap;margin:40px">'+t.replace(/[&<]/g,x=>x=='&'?'&amp;':'&lt;')+'</pre>');w.document.close();w.print()}})</script>"""
 
+
+REVISOR = {"slug": "revisor-vigencia-documentos", "title": "¿Mi certificado de antecedentes sigue vigente para SERMIG? Revisor gratis",
+ "h1": "Revisor de vigencia de documentos",
+ "desc": "Calcula gratis si tu certificado de antecedentes o tus documentos siguen vigentes para SERMIG: 60 días para documentos públicos y antecedentes, 30 días para privados.",
+ "lead": "Escribe la fecha de emisión de tu documento y te decimos si todavía sirve para postular en SERMIG y hasta qué día.",
+ "body": [
+  ("Revisa tu documento", """<div class="cta" style="margin-top:0"><label for="rv-tipo"><b>¿Qué documento es?</b></label><br>
+<select id="rv-tipo" style="font:inherit;width:100%;min-height:46px;margin:6px 0 12px;border-radius:10px;border:2px solid #0b0b0b;padding:8px">
+<option value="60">Certificado de antecedentes penales (60 días)</option>
+<option value="60p">Otro documento de una institución pública: certificado de nacimiento, matrimonio, cotizaciones… (60 días)</option>
+<option value="30">Documento de una entidad privada: carta del empleador, banco, Isapre… (30 días)</option>
+</select>
+<label for="rv-emision"><b>Fecha de emisión</b> (la que aparece impresa en el documento)</label><br>
+<input type="date" id="rv-emision" style="font:inherit;width:100%;min-height:46px;margin:6px 0 12px;border-radius:10px;border:2px solid #0b0b0b;padding:8px">
+<label for="rv-post"><b>¿Cuándo vas a postular?</b></label><br>
+<input type="date" id="rv-post" style="font:inherit;width:100%;min-height:46px;margin:6px 0 12px;border-radius:10px;border:2px solid #0b0b0b;padding:8px">
+<button class="btn" type="button" id="rv-btn">Revisar</button>
+<p id="rv-out" role="status" style="font-weight:600;margin:14px 0 0"></p></div>"""),
+  ("La regla de SERMIG", "<ul><li><b>Certificado de antecedentes penales</b> del país de origen: vigencia no superior a <b>60 días</b> desde su emisión. Solo para mayores de 18 años.</li><li><b>Documentos de instituciones públicas</b>: se adjuntan dentro de <b>60 días</b> desde su emisión, salvo que el documento indique otra vigencia.</li><li><b>Documentos de entidades privadas</b>: dentro de <b>30 días</b> desde su emisión.</li><li>Los documentos emitidos en el extranjero deben estar <b>apostillados o legalizados</b>, y traducidos si no están en español o inglés.</li></ul><p>SERMIG también puede pedir que tus documentos sigan vigentes cuando revisa tu solicitud. Si se demora, ten a mano la forma de pedir uno nuevo.</p>"),
+  ("Consejo", "<p>Pide el certificado de antecedentes de último, cuando ya tengas listo todo lo demás. Así no se vence mientras juntas el resto. Si lo pides en tu país y lo tienes que apostillar, calcula también ese tiempo.</p>"),
+ ],
+ "faq": [("¿Cuántos días dura el certificado de antecedentes para SERMIG?", "60 días desde la fecha de emisión."),
+         ("¿Cuánto duran los documentos privados para SERMIG?", "30 días desde su emisión. Los documentos públicos, 60 días, salvo que indiquen otra vigencia.")]}
+JS_REV = """<script>{const $=i=>document.getElementById(i),f=d=>d.toLocaleDateString('es-CL',{day:'numeric',month:'long',year:'numeric'}),P=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const t=new Date();$('rv-post').value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+$('rv-btn').addEventListener('click',()=>{const o=$('rv-out');if(!$('rv-emision').value){o.textContent='Escribe la fecha de emisión.';return}
+const n=parseInt($('rv-tipo').value),e=P($('rv-emision').value),p=P($('rv-post').value||$('rv-emision').value),lim=new Date(e);lim.setDate(lim.getDate()+n);
+const usado=Math.round((p-e)/864e5),quedan=Math.round((lim-p)/864e5);
+if(usado<0){o.textContent='La fecha de postulación es anterior a la emisión. Revisa las fechas.';return}
+o.textContent=quedan>=0?`Sirve: al postular tendrá ${usado} días. Vale hasta el ${f(lim)}${quedan===0?' (hoy es el último día: postula hoy)':quedan<=10?` (te quedan solo ${quedan} días, postula pronto)`:` (te quedan ${quedan} días)`}.`:`Ya no sirve: venció el ${f(lim)}. Pide uno nuevo antes de postular.`;
+o.style.color=quedan<0?'#b3261e':quedan<=10?'#8a5a00':'#0b6b3a'})}</script>"""
+
 root = os.path.join(os.path.dirname(__file__), "..")
 for g in GUIAS:
     d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(pagina(g))
-for g in [SERVICIO, PLANTILLAS]:
+for g in [SERVICIO, PLANTILLAS, REVISOR]:
     d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
     h = pagina(g)
     if g is PLANTILLAS: h = h.replace("</body>", JS_PLANT + "\n</body>")
+    if g is REVISOR: h = h.replace("</body>", JS_REV + "\n</body>")
     open(os.path.join(d, "index.html"), "w").write(h)
 # Índice de guías
 idx = {"slug": "guias", "title": "Guías de trámites migratorios en Chile 2026 | Papeles al día", "h1": "Todas las guías de trámites migratorios",
@@ -259,7 +292,7 @@ idx = {"slug": "guias", "title": "Guías de trámites migratorios en Chile 2026 
  "faq": [("¿Estas guías son oficiales?", "No. Son resúmenes independientes de las fichas de SERMIG. Confirma siempre en serviciomigraciones.cl.")]}
 d = os.path.join(root, "guias"); os.makedirs(d, exist_ok=True)
 open(os.path.join(d, "index.html"), "w").write(pagina(idx))
-urls = [BASE + "/", BASE + "/guias/", BASE + "/plantillas/", BASE + "/preparacion-de-tramites/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
+urls = [BASE + "/", BASE + "/guias/", BASE + "/plantillas/", BASE + "/revisor-vigencia-documentos/", BASE + "/preparacion-de-tramites/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
 open(os.path.join(root, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>{FECHA}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(os.path.join(root, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 # Bloque de guías para la portada
