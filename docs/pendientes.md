@@ -38,13 +38,15 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 
 - [x] Datos completados (18/12/2026): los 5 casos de razones humanitarias (NNA, embarazadas, trata, tráfico, VIF) con quién postula, documentos y notas; "¿puede trabajar?" y prórroga en las subcategorías que faltaban (donde la ficha no lo dice, se indica así). Guías regeneradas.
 
+- [x] Guía `/paso-a-paso-residencia-temporal/` (18/12/2026): 7 pasos desde averiguar el trámite hasta la cédula en el Registro Civil, con plazos de las fichas (pago 180 días, estampado 120 días hábiles + 90 para entrar, cédula 30 días). Enlazada desde el resultado del cuestionario, "Más buscadas" de la portada y el pie de todas las guías. Está en `PASO` dentro de `tools/guias.py`.
+
 ### Servicio pagado
 - [x] Modelo elegido por defecto: llenado asistido. Revisión de documentos $14.990; preparación completa con videollamada $24.990. Nunca se pide la ClaveÚnica. Precios confirmados por el usuario el 18/12/2026.
 
 ## Pendiente (en orden)
 
 1. [ ] **Indexación:** solicitada el 18/12/2026 para la portada y las 5 guías principales. Ya estaban en Google: portada, residencia temporal, turista a residente y reunificación familiar. Aún no: residencia definitiva ("rastreada, sin indexar") y visa de trabajo ("Google no reconoce esta URL"; está en el sitemap y enlazada desde 28 páginas). **Revisar hacia el 1/1/2027** el informe "Páginas" y volver a inspeccionar esas 2.
-2. [ ] **Más herramientas gratis:** simulador de la solicitud (necesita capturas del portal de SERMIG sin datos personales); paso a paso completo desde los documentos hasta la cédula en el Registro Civil; más plantillas (poder simple, carta de patrocinio).
+2. [ ] **Más herramientas gratis:** simulador de la solicitud (necesita capturas del portal de SERMIG sin datos personales). Poder simple: solo si se confirma que SERMIG acepta trámites por apoderado (las fichas no lo dicen). Carta de patrocinio: descartada, la única que piden las fichas es la de InvestChile y se pide en línea en su sitio.
 3. [ ] **Cobro:** conectar Mercado Pago o Flow para los planes de $14.990 y $24.990.
 4. [ ] **Envío de avisos:** automatizar los correos a 90, 60 y 30 días con las respuestas de Tally (por ejemplo Tally → Google Sheets → Make/Zapier o Brevo).
 5. [ ] **Política de privacidad** (Ley 21.719) y términos del servicio pagado, enlazados en el pie de página.

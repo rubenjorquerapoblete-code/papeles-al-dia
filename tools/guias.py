@@ -144,7 +144,7 @@ def pagina(g):
 <div class="cta"><b>Que no se te venza el permiso.</b><br>Te avisamos por correo 90, 60 y 30 días antes del vencimiento. Gratis.<br><a href="/">Calcular mis fechas</a></div>
 </main>
 <div class="cta"><b>¿Quieres que te ayudemos a prepararlo?</b><br>Revisamos tus documentos y te acompañamos a llenar la solicitud. Nunca pedimos tu ClaveÚnica.<br><a href="/preparacion-de-tramites/">Ver planes</a></div>
-<footer><div class="wrap"><b>Guías principales</b><ul>{links(g["slug"])}</ul><p><a href="/guias/">Ver todas las guías</a> · <a href="/plantillas/">Plantillas gratis</a> · <a href="/revisor-vigencia-documentos/">Revisor de vigencia</a></p><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
+<footer><div class="wrap"><b>Guías principales</b><ul>{links(g["slug"])}</ul><p><a href="/guias/">Ver todas las guías</a> · <a href="/paso-a-paso-residencia-temporal/">Paso a paso hasta la cédula</a> · <a href="/plantillas/">Plantillas gratis</a> · <a href="/revisor-vigencia-documentos/">Revisor de vigencia</a></p><p>Esta guía es orientativa y no reemplaza la información oficial de serviciomigraciones.cl ni la asesoría de un abogado.</p></div></footer>
 </body>
 </html>
 '''
@@ -280,11 +280,30 @@ if(usado<0){o.textContent='La fecha de postulación es anterior a la emisión. R
 o.textContent=quedan>=0?`Sirve: al postular tendrá ${usado} días. Vale hasta el ${f(lim)}${quedan===0?' (hoy es el último día: postula hoy)':quedan<=10?` (te quedan solo ${quedan} días, postula pronto)`:` (te quedan ${quedan} días)`}.`:`Ya no sirve: venció el ${f(lim)}. Pide uno nuevo antes de postular.`;
 o.style.color=quedan<0?'#b3261e':quedan<=10?'#8a5a00':'#0b6b3a'})}</script>"""
 
+PASO = {"slug": "paso-a-paso-residencia-temporal", "title": "Residencia temporal en Chile paso a paso: de los documentos a la cédula",
+ "h1": "Paso a paso: de los documentos a tu cédula",
+ "desc": "Las 7 etapas de la residencia temporal en Chile: juntar documentos, postular en SERMIG, pagar, descargar el estampado electrónico y pedir la cédula en el Registro Civil.",
+ "lead": "El camino completo de la residencia temporal, en 7 pasos y en orden. Cada paso dice qué hacer, en qué plazo y dónde.",
+ "body": [
+  ("1. Averigua qué trámite te toca", '<p>Depende de tu permiso actual, tu motivo y si estás dentro o fuera de Chile. Por ley, la residencia temporal por trabajo, estudios o Mercosur se pide <b>desde el extranjero</b>. Un turista en Chile solo puede pedir desde aquí la reunificación familiar o, en casos humanitarios, la residencia para embarazadas o por razones humanitarias.</p><p><a class="btn" href="/">Hacer el cuestionario (1 minuto)</a></p>'),
+  ("2. Junta tus documentos", '<p>Cada subcategoría pide documentos propios, pero casi todas comparten estas reglas de SERMIG:</p><ul><li><b>Pasaporte</b> vigente por al menos un año si postulas desde el extranjero.</li><li><b>Certificado de antecedentes</b> de tu país (mayores de 18 años), con no más de <b>60 días</b> desde su emisión.</li><li>Documentos de <b>instituciones públicas</b>: dentro de <b>60 días</b> desde su emisión. De <b>entidades privadas</b> (empleador, banco): dentro de <b>30 días</b>.</li><li>Documentos extranjeros <b>apostillados o legalizados</b>. Si no están en español o inglés, con <b>traducción oficial</b>.</li><li>Todo escaneado en <b>PDF</b>. La foto, a color con fondo blanco, en <b>JPG o PNG</b>.</li></ul><p>Consejo: pide el certificado de antecedentes de último, para que no se venza mientras juntas el resto. Revisa tus fechas con el <a href="/revisor-vigencia-documentos/">revisor de vigencia</a> y usa nuestras <a href="/plantillas/">plantillas gratis</a> (declaración de expensas, oferta de trabajo).</p>'),
+  ("3. Postula en el Portal de Trámites Digitales", '<p>La solicitud se hace en línea, en el <a href="https://tramites.serviciomigraciones.cl/" rel="nofollow">Portal de Trámites Digitales de SERMIG</a>, con tu ClaveÚnica o con una cuenta del portal. Elige “Residencia Temporal en el extranjero” o “en Chile”, según dónde estés, y luego tu subcategoría. Adjunta los PDF y envía.</p><p>Guarda el número (ID) de tu solicitud y usa un correo que revises seguido: por ahí te llegan los avisos.</p>'),
+  ("4. Sigue tu solicitud y responde a tiempo", '<p>Revisa el estado en el mismo portal. Si SERMIG te pide un documento más (un “requerimiento”), respóndelo dentro del plazo que te indiquen. SERMIG puede pedir que tus documentos sigan vigentes al revisar tu caso.</p>'),
+  ("5. Paga los derechos", '<p>Cuando aprueban tu residencia, pagas el arancel, que SERMIG fija según tu nacionalidad. Si te la otorgaron en Chile, tienes <b>180 días corridos</b> para pagar.</p>'),
+  ("6. Descarga tu estampado electrónico", '<p>El estampado electrónico es el documento digital que prueba que eres residente temporal. Reemplaza al timbre en el pasaporte y no tiene costo extra.</p><ul><li><b>Si postulaste desde Chile</b> (desde el 14 de mayo de 2022): después de pagar, te llega activado a tu correo y queda en la bandeja de entrada del portal.</li><li><b>Si postulaste desde el extranjero:</b> entra al portal con la misma cuenta, busca tu trámite por su ID en la bandeja de entrada y descárgalo. Tienes <b>120 días hábiles</b> desde la notificación para descargarlo y luego <b>90 días corridos</b> para entrar a Chile.</li><li>Revisa que tus datos estén bien. Si hay un error, pide una rectificación.</li><li>Los permisos otorgados después del 12 de febrero de 2022 ya <b>no</b> se registran en la PDI.</li></ul><p>Más detalle en la guía del <a href="/estampado-electronico/">estampado electrónico</a>.</p>'),
+  ("7. Pide tu cédula en el Registro Civil", '<p>Con el estampado, pide hora en el <a href="https://www.registrocivil.cl/" rel="nofollow">Registro Civil</a> para tu cédula de identidad para extranjeros. El plazo es de <b>30 días</b>:</p><ul><li>desde que <b>entras a Chile</b>, si obtuviste la residencia en el extranjero;</li><li>desde que <b>descargas el estampado</b>, si la obtuviste en Chile.</li></ul><p>Si no cumples el plazo, puedes recibir una sanción (art. 106 de la Ley 21.325).</p>'),
+  ("Y después: no dejes que venza", '<p>Puedes pedir la <a href="/prorroga-residencia-temporal/">prórroga</a> o, si llevas al menos 24 meses con residencia temporal, la <a href="/residencia-definitiva/">residencia definitiva</a>. Ambas se piden con no más de <b>90 días</b> de anticipación al vencimiento. Te avisamos gratis por correo 90, 60 y 30 días antes.</p>'),
+  ("Fuente oficial", '<p>Fichas de SERMIG: <a href="https://serviciomigraciones.cl/residencia-temporal/" rel="nofollow">residencia temporal</a> y <a href="https://serviciomigraciones.cl/residencia-temporal/estampado-electronico/" rel="nofollow">estampado electrónico</a>. Los requisitos pueden cambiar: confírmalos antes de postular.</p>'),
+ ],
+ "faq": [("¿Cuánto tiempo tengo para sacar la cédula después de la residencia?", "30 días: desde que entras a Chile si la residencia se otorgó en el extranjero, o desde que descargas el estampado electrónico si se otorgó en Chile."),
+         ("¿Qué es el estampado electrónico?", "Es el documento digital que acredita tu residencia temporal en Chile. Reemplaza al estampado en el pasaporte y no tiene costo adicional al pago de los derechos."),
+         ("¿Cuánto tiempo tengo para pagar la residencia temporal otorgada en Chile?", "180 días corridos.")]}
+
 root = os.path.join(os.path.dirname(__file__), "..")
 for g in GUIAS:
     d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(pagina(g))
-for g in [SERVICIO, PLANTILLAS, REVISOR]:
+for g in [SERVICIO, PLANTILLAS, REVISOR, PASO]:
     d = os.path.join(root, g["slug"]); os.makedirs(d, exist_ok=True)
     h = pagina(g)
     if g is PLANTILLAS: h = h.replace("</body>", JS_PLANT + "\n</body>")
@@ -298,7 +317,7 @@ idx = {"slug": "guias", "title": "Guías de trámites migratorios en Chile 2026 
  "faq": [("¿Estas guías son oficiales?", "No. Son resúmenes independientes de las fichas de SERMIG. Confirma siempre en serviciomigraciones.cl.")]}
 d = os.path.join(root, "guias"); os.makedirs(d, exist_ok=True)
 open(os.path.join(d, "index.html"), "w").write(pagina(idx))
-urls = [BASE + "/", BASE + "/guias/", BASE + "/plantillas/", BASE + "/revisor-vigencia-documentos/", BASE + "/preparacion-de-tramites/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
+urls = [BASE + "/", BASE + "/guias/", BASE + "/plantillas/", BASE + "/revisor-vigencia-documentos/", BASE + "/paso-a-paso-residencia-temporal/", BASE + "/preparacion-de-tramites/"] + [f'{BASE}/{g["slug"]}/' for g in GUIAS]
 open(os.path.join(root, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>{FECHA}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(os.path.join(root, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 # Bloque de guías para la portada
