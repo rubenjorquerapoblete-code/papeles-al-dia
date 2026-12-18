@@ -42,6 +42,7 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 
 ### Servicio pagado
 - [x] Modelo elegido por defecto: llenado asistido. Revisión de documentos $14.990; preparación completa con videollamada $24.990. Nunca se pide la ClaveÚnica. Precios confirmados por el usuario el 18/12/2026.
+- [x] Ocultos del sitio (18/12/2026): botón "Hablar con un abogado" del cuestionario y plan de $24.990. La página `/preparacion-de-tramites/` ahora ofrece solo la revisión de $14.990.
 
 ## Pendiente (en orden)
 

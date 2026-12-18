@@ -231,8 +231,8 @@ footer ul{padding-left:18px;margin:0}
     <label for="mail" class="hint">Tu correo</label>
     <div class="mailrow"><input id="mail" type="email" autocomplete="email" placeholder="nombre@correo.com"><button type="button" class="main" id="sub">Avisarme</button></div>
     <p class="toast" id="subMsg" role="status"></p>
-    <p class="mas">¿Prefieres que te ayudemos? <button type="button" class="link" id="rev">Revisión de documentos ($14.990)</button> · <button type="button" class="link" id="abo">Hablar con un abogado</button> · <a href="/preparacion-de-tramites/">Ver planes</a></p>
-    <p class="toast" id="revMsg" role="status"></p><p class="toast" id="aboMsg" role="status"></p>
+    <p class="mas">¿Prefieres que te ayudemos? <button type="button" class="link" id="rev">Revisión de documentos ($14.990)</button> · <a href="/preparacion-de-tramites/">Cómo funciona</a></p>
+    <p class="toast" id="revMsg" role="status"></p>
     <p class="sample">Tus datos se usan solo para contactarte y puedes pedir que los borremos. No se cobra nada en este paso.</p>
   </div>
 </div></section>
@@ -243,7 +243,7 @@ footer ul{padding-left:18px;margin:0}
     <a href="/guias/"><b>Guías de trámites</b><small>Residencia, visas y prórrogas explicadas en simple</small></a>
     <a href="/plantillas/"><b>Plantillas gratis</b><small>Declaración de expensas, oferta de trabajo y más</small></a>
     <a href="/revisor-vigencia-documentos/"><b>¿Mis documentos sirven?</b><small>Revisa si siguen vigentes</small></a>
-    <a href="/preparacion-de-tramites/"><b>Te ayudamos</b><small>Revisión de documentos desde $14.990</small></a>
+    <a href="/preparacion-de-tramites/"><b>Te ayudamos</b><small>Revisión de documentos por $14.990</small></a>
   </div>
   <p class="populares">Más buscadas: <a href="/residencia-definitiva/">Residencia definitiva</a> · <a href="/residencia-temporal/">Residencia temporal</a> · <a href="/visa-de-trabajo-chile/">Visa de trabajo</a> · <a href="/turista-en-chile-cambiar-a-residente/">Soy turista</a> · <a href="/reunificacion-familiar/">Reunificación familiar</a> · <a href="/paso-a-paso-residencia-temporal/">Paso a paso hasta la cédula</a></p>
 </div></section>
@@ -399,7 +399,6 @@ $('sub').addEventListener('click',()=>{const m=$('mail').value.trim();
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){$('subMsg').textContent='Escribe un correo válido.';return}
  enviar('aviso','subMsg',m)});
 $('rev').addEventListener('click',()=>enviar('revision','revMsg',$('mail').value.trim()));
-$('abo').addEventListener('click',()=>enviar('abogado','aboMsg',$('mail').value.trim()));
 $('print').addEventListener('click',()=>window.print());
 addEventListener('beforeprint',()=>document.querySelectorAll('#res details').forEach(d=>d.open=true));
 show();
