@@ -13,7 +13,7 @@ Seguir la skill `meta-ads-campana`. Regla de oro: Claude prepara todo; el usuari
 - [x] Presentación: «Herramienta gratis para migrantes en Chile: responde 5 preguntas y sabe qué trámite te toca, qué documentos juntar y cuándo postular. Sitio independiente, no somos SERMIG.»
 - [x] Primera publicación: Reel con `video2_cuestionario_v2.mp4` (19/12/2026; el malo, borrado).
 - [ ] Instagram (opcional) conectado a la página.
-- [ ] Cuenta publicitaria: preguntar al usuario (nueva en CLP o la de Casa Útil 875832218890437).
+- [x] Cuenta publicitaria: la de Casa Útil, 875832218890437 (CLP), elegida por el usuario el 19/12/2026. Cuidado: la identidad del anuncio debe ser la página Papeles al día, no Casa Útil.
 - [ ] Campaña armada y revisada; el usuario publica.
 
 ## Campaña
