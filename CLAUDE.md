@@ -8,7 +8,7 @@ Herramienta gratuita para migrantes en Chile: un cuestionario de 5 preguntas que
 - `index.html`: la página completa (HTML, CSS y JS en un solo archivo, sin dependencias). Se publica con GitHub Pages desde la rama `main`.
 
 ## Datos
-- Requisitos y plazos: fichas de SERMIG (serviciomigraciones.cl) revisadas el 17/12/2026 (casos humanitarios y "¿puede trabajar?" el 18/12/2026; nacionalidad, etapas de la definitiva y multas el 19/12/2026); detalle por subcategoría en `docs/subcategorias.json`.
+- Requisitos y plazos: fichas de SERMIG (serviciomigraciones.cl) revisadas el 17/12/2026 (casos humanitarios y "¿puede trabajar?" el 18/12/2026; nacionalidad, etapas de la definitiva, multas y apostilla el 19/12/2026; cédula para extranjeros en ChileAtiende el 19/12/2026, costo $4.270); detalle por subcategoría en `docs/subcategorias.json`.
 - Servicio pagado: por ahora solo revisión de documentos $14.990 (link de pago de Mercado Pago enviado por correo). La preparación completa con videollamada ($24.990) y la derivación a abogados están en pausa y ocultas del sitio desde el 18/12/2026. Nunca pedir la ClaveÚnica.
 - Aranceles: residencia definitiva $142.726; carta de nacionalización $39.742; prórroga de permanencia transitoria US$100; residencia temporal según nacionalidad.
 - La prórroga y la definitiva se pueden pedir con no más de 90 días de anticipación al vencimiento.

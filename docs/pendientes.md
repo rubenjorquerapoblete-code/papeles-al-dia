@@ -49,6 +49,8 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 
 - [x] 3 guías nuevas (19/12/2026), con fichas de SERMIG leídas ese día: `/nacionalidad-chilena/`, `/consultar-estado-solicitud-sermig/` y `/multas-migratorias/` (tabla en UTM con 50% de rebaja). En `tools/guias.py` (lista después de `sub_guias()`). El resultado del cuestionario enlaza a ellas: definitiva → nacionalidad, en trámite → estado, vencido → multas.
 
+- [x] 2 guías más (19/12/2026): `/cedula-de-identidad-extranjeros/` (ficha 3337 de ChileAtiende: 30 días, $4.270, ~20 días hábiles, dura lo mismo que el permiso o 5 años con definitiva) y `/certificado-de-antecedentes-apostillado/` (guía N°4 de SERMIG sobre apostilla y legalización). Enlazadas desde el paso a paso. Con esto, la tarea de más guías SEO queda completa.
+
 ### Servicio pagado
 - [x] Modelo elegido por defecto: llenado asistido. Revisión de documentos $14.990; preparación completa con videollamada $24.990. Nunca se pide la ClaveÚnica. Precios confirmados por el usuario el 18/12/2026.
 - [x] Ocultos del sitio (18/12/2026): botón "Hablar con un abogado" del cuestionario y plan de $24.990. La página `/preparacion-de-tramites/` ahora ofrece solo la revisión de $14.990.
@@ -61,7 +63,6 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 5. [ ] **Revisión legal:** que un abogado revise `/privacidad/` y `/terminos/` cuando se pueda.
 6. [ ] **Difusión (en curso, 19/12/2026):** campaña Meta (FB + IG) de $10.000 en total por 3 días, objetivo Tráfico sin píxel (la privacidad dice que no hay herramientas de publicidad), UTM `?utm_source=meta&utm_medium=paid&utm_campaign=avisos-2026-12`. Videos listos (no van al repo): video 1 con IA en vidIQ (studio_a58787e4…, 110 créditos) + tarjeta final; video 2 = grabación del cuestionario real (gratis, sin precios). Página de Facebook creada (tipo Empresa). **Detalle y lo que falta en `docs/campana-meta.md`.** Se sigue desde una sesión de Claude en el PC del usuario (necesita su Chrome con Facebook). Meta puede tratarlo como tema social (migración). Meta grupos: 100 correos en Tally.
 7. [ ] **Abogados aliados (en pausa, decisión del usuario 18/12/2026):** acordar derivación de casos complejos ($10.000–25.000 por contacto).
-8. [ ] **Más guías SEO:** faltan certificado de antecedentes apostillado y cédula de extranjería (Registro Civil). Hechas el 19/12/2026: nacionalidad, estado de solicitud y multas.
 9. [ ] **Fase 2 Perú:** carné de extranjería, CPP, cambio de calidad migratoria (tasas Banco de la Nación).
 
 ## Datos útiles
