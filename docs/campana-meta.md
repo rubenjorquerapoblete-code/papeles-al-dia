@@ -11,7 +11,7 @@ Seguir la skill `meta-ads-campana`. Regla de oro: Claude prepara todo; el usuari
 - [x] Categorías: queda solo «Sitio web de educación».
 - [ ] Página: sitio web `https://vencemipermiso.cl` y correo `contacto@vencemipermiso.cl`. Sin teléfono ni dirección.
 - [x] Presentación: «Herramienta gratis para migrantes en Chile: responde 5 preguntas y sabe qué trámite te toca, qué documentos juntar y cuándo postular. Sitio independiente, no somos SERMIG.»
-- [ ] Primera publicación: el Reel con la versión mala se publicó el 19/12/2026; borrarlo y subir `video2_cuestionario_v2.mp4`.
+- [x] Primera publicación: Reel con `video2_cuestionario_v2.mp4` (19/12/2026; el malo, borrado).
 - [ ] Instagram (opcional) conectado a la página.
 - [ ] Cuenta publicitaria: preguntar al usuario (nueva en CLP o la de Casa Útil 875832218890437).
 - [ ] Campaña armada y revisada; el usuario publica.
