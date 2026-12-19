@@ -71,3 +71,6 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 - Brevo: clave API `avisos-github` (restringida a emails transaccionales) guardada en GitHub como `BREVO_API_KEY`. **Vence el 19/12/2027** (o tras 90 días sin uso): renovarla antes.
 - Cloudflare: zona vencemipermiso.cl, servidores `abdullah.ns.cloudflare.com` y `nataly.ns.cloudflare.com`. No borrar el registro TXT de Google.
 - Claves guardadas en la configuración de Claude: Tally (api.tally.so). No hay token de Cloudflare guardado.
+
+## Redes sociales (19-12-2026)
+- **Instagram de Papeles al día:** revisar si ya existe y conectarlo a la página de Facebook. Usted solo inicia sesión; Claude prepara textos, imágenes y la programación de publicaciones.

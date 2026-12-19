@@ -1,0 +1,10 @@
+# Lo que el dueño ya decidió o respondió
+
+No volver a preguntar nada de esta lista. Cada respuesta nueva se agrega aquí con fecha, en el momento. Si una decisión cambia, se tacha la antigua y se anota la nueva.
+
+Las respuestas anteriores al 19-12-2026 están en `docs/plan.md`, `docs/pendientes.md` y `docs/campana-meta.md`. Antes de preguntar, buscar ahí; al encontrar una respuesta que se use seguido, copiarla a este archivo.
+
+## Decisiones
+- La memoria del proyecto (este archivo, traspaso y pendientes) se carga sola al iniciar cada sesión y se actualiza al terminar (19-12-2026).
+- Redes sociales: sí quiere páginas de Facebook e Instagram para Papeles al día (19-12-2026). Crear la página necesita que él inicie sesión una vez; desde ahí Claude prepara y programa las publicaciones.
+- Facebook: la página Papeles al día ya existe; los anuncios usan la cuenta publicitaria de Casa Útil, pero van con la página Papeles al día.
