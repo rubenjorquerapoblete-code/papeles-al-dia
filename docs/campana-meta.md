@@ -10,7 +10,7 @@ Seguir la skill `meta-ads-campana`. Regla de oro: Claude prepara todo; el usuari
 - [x] Página de Facebook «Papeles al día» creada por el usuario, tipo **Empresa**: https://www.facebook.com/profile.php?id=61597417306751 (ID 61597417306751). Portada, foto de perfil y categoría «Sitio web de educación» ya puestas.
 - [x] Categorías: queda solo «Sitio web de educación».
 - [ ] Página: sitio web `https://vencemipermiso.cl` y correo `contacto@vencemipermiso.cl`. Sin teléfono ni dirección.
-- [ ] Presentación: «Herramienta gratis para migrantes en Chile: responde 5 preguntas y sabe qué trámite te toca, qué documentos juntar y cuándo postular. Sitio independiente, no somos SERMIG.»
+- [x] Presentación: «Herramienta gratis para migrantes en Chile: responde 5 preguntas y sabe qué trámite te toca, qué documentos juntar y cuándo postular. Sitio independiente, no somos SERMIG.»
 - [ ] Primera publicación: Reel con video2_cuestionario.mp4.
 - [ ] Instagram (opcional) conectado a la página.
 - [ ] Cuenta publicitaria: preguntar al usuario (nueva en CLP o la de Casa Útil 875832218890437).
