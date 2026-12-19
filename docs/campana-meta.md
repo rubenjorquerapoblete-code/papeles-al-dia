@@ -5,13 +5,13 @@ Seguir la skill `meta-ads-campana`. Regla de oro: Claude prepara todo; el usuari
 ## Estado (19/12/2026)
 - [x] Videos verticales 9:16 listos (el usuario los recibió en el chat de Claude; no están en el repo):
   - `video1_ia_final.mp4`: 19 s, IA (vidIQ) + voz en español + subtítulos + tarjeta final vencemipermiso.cl.
-  - `video2_cuestionario.mp4`: 22 s, grabación del cuestionario real, sin precios.
+  - `video2_cuestionario_v2.mp4`: 22 s, grabación del cuestionario real, sin precios. (La primera versión, `video2_cuestionario.mp4`, salía chica en una esquina con fondo gris: no usarla.)
 - [x] Imágenes de la página: `fb_perfil.png` (logo, 720×720) y `fb_portada.png` (1640×624).
 - [x] Página de Facebook «Papeles al día» creada por el usuario, tipo **Empresa**: https://www.facebook.com/profile.php?id=61597417306751 (ID 61597417306751). Portada, foto de perfil y categoría «Sitio web de educación» ya puestas.
 - [x] Categorías: queda solo «Sitio web de educación».
 - [ ] Página: sitio web `https://vencemipermiso.cl` y correo `contacto@vencemipermiso.cl`. Sin teléfono ni dirección.
 - [x] Presentación: «Herramienta gratis para migrantes en Chile: responde 5 preguntas y sabe qué trámite te toca, qué documentos juntar y cuándo postular. Sitio independiente, no somos SERMIG.»
-- [ ] Primera publicación: Reel con video2_cuestionario.mp4.
+- [ ] Primera publicación: el Reel con la versión mala se publicó el 19/12/2026; borrarlo y subir `video2_cuestionario_v2.mp4`.
 - [ ] Instagram (opcional) conectado a la página.
 - [ ] Cuenta publicitaria: preguntar al usuario (nueva en CLP o la de Casa Útil 875832218890437).
 - [ ] Campaña armada y revisada; el usuario publica.
