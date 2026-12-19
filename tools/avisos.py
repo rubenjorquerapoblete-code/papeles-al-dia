@@ -163,8 +163,26 @@ def armar(p, hoy):
     return None
 
 
+def enviar(brevo, para, titulo, parrafos, enlaces):
+    pedir("https://api.brevo.com/v3/smtp/email", brevo, {
+        "sender": REMITENTE, "replyTo": REMITENTE, "to": [{"email": para}],
+        "subject": titulo, "htmlContent": correo_html(titulo, parrafos, enlaces),
+        "headers": {"List-Unsubscribe": "<mailto:contacto@vencemipermiso.cl?subject=BAJA>"},
+        "tags": ["aviso"]})
+
+
 def main():
     tally, brevo = os.environ.get("TALLY_API_KEY"), os.environ.get("BREVO_API_KEY")
+    if os.environ.get("MUESTRA") == "1":  # un correo de ejemplo a nuestra propia casilla
+        if not brevo:
+            sys.exit("Falta la clave BREVO_API_KEY.")
+        hoy = dt.datetime.now(TZ).date()
+        ej = {"correo": REMITENTE["email"], "inscrito": hoy - dt.timedelta(days=1), "permiso": "temporal",
+              "motivo": "trabajo", "vence": hoy + dt.timedelta(days=90)}
+        t, ps, ls = armar({**ej, "inscrito": dt.date(2000, 1, 1)}, hoy)
+        enviar(brevo, REMITENTE["email"], "[Muestra] " + t, ps, ls)
+        print("Correo de muestra enviado a la casilla de Papeles al día.")
+        return
     if not tally or (not brevo and not DRY):
         sys.exit("Faltan las claves TALLY_API_KEY o BREVO_API_KEY.")
     hoy = dt.datetime.now(TZ).date()
@@ -183,11 +201,7 @@ def main():
             enviados += 1
             continue
         try:
-            pedir("https://api.brevo.com/v3/smtp/email", brevo, {
-                "sender": REMITENTE, "replyTo": REMITENTE, "to": [{"email": p["correo"]}],
-                "subject": titulo, "htmlContent": correo_html(titulo, parrafos, enlaces),
-                "headers": {"List-Unsubscribe": "<mailto:contacto@vencemipermiso.cl?subject=BAJA>"},
-                "tags": ["aviso"]})
+            enviar(brevo, p["correo"], titulo, parrafos, enlaces)
             enviados += 1
         except Exception as e:  # sin datos personales en el registro
             errores += 1

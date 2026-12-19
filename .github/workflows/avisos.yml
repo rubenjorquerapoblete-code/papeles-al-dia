@@ -9,6 +9,10 @@ on:
         description: "Solo probar (no envía correos)"
         type: boolean
         default: true
+      muestra:
+        description: "Enviar solo un correo de muestra a contacto@vencemipermiso.cl"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -23,4 +27,5 @@ jobs:
           TALLY_API_KEY: ${{ secrets.TALLY_API_KEY }}
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.prueba && '1' || '0' }}
+          MUESTRA: ${{ github.event_name == 'workflow_dispatch' && inputs.muestra && '1' || '0' }}
         run: python3 tools/avisos.py
