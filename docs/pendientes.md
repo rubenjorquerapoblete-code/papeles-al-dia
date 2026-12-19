@@ -43,6 +43,8 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 - [x] Política de privacidad `/privacidad/` y términos `/terminos/` publicados (19/12/2026): responsable Ruben Jorquera Poblete (persona natural), contacto contacto@vencemipermiso.cl. Están en `PRIVACIDAD` y `TERMINOS` de `tools/guias.py`; enlazados en el pie de la portada y de las guías.
 - [x] Correo contacto@vencemipermiso.cl con Email Routing de Cloudflare (19/12/2026), probado.
 
+- [x] Tally `OQPjd8` actualizado por API (19/12/2026): casilla de autorización ampliada (avisos y contacto si pidió ayuda, con baja cuando quiera), texto con enlace a `/privacidad/` debajo, y agradecimiento sin mención a abogados.
+
 ### Servicio pagado
 - [x] Modelo elegido por defecto: llenado asistido. Revisión de documentos $14.990; preparación completa con videollamada $24.990. Nunca se pide la ClaveÚnica. Precios confirmados por el usuario el 18/12/2026.
 - [x] Ocultos del sitio (18/12/2026): botón "Hablar con un abogado" del cuestionario y plan de $24.990. La página `/preparacion-de-tramites/` ahora ofrece solo la revisión de $14.990.
@@ -53,7 +55,7 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 2. [ ] **Más herramientas gratis:** simulador de la solicitud (necesita capturas del portal de SERMIG sin datos personales). Poder simple: solo si se confirma que SERMIG acepta trámites por apoderado (las fichas no lo dicen). Carta de patrocinio: descartada, la única que piden las fichas es la de InvestChile y se pide en línea en su sitio.
 3. [ ] **Cobro:** elegido link de pago de Mercado Pago, enviado por correo tras confirmar el caso. El usuario crea por ahora solo el de $14.990 (revisión); el de $24.990 queda para después. Inicio de actividades en el SII: ya hecho (confirmado por el usuario el 18/12/2026).
 4. [ ] **Envío de avisos:** automatizar los correos a 90, 60 y 30 días con las respuestas de Tally (por ejemplo Tally → Google Sheets → Make/Zapier o Brevo).
-5. [ ] **Tally:** en la casilla de autorización del formulario `OQPjd8`, enlazar https://vencemipermiso.cl/privacidad/ (lo hace el usuario). Conviene que un abogado revise privacidad y términos.
+5. [ ] **Revisión legal:** que un abogado revise `/privacidad/` y `/terminos/` cuando se pueda.
 6. [ ] **Difusión:** compartir en grupos de Facebook de migrantes en Chile. Meta: 100 correos en Tally.
 7. [ ] **Abogados aliados (en pausa, decisión del usuario 18/12/2026):** acordar derivación de casos complejos ($10.000–25.000 por contacto).
 8. [ ] **Más guías SEO:** certificado de antecedentes apostillado, consultar estado de solicitud, cédula de extranjería, nacionalidad chilena, multas migratorias.
