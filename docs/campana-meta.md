@@ -1,0 +1,37 @@
+# Campaña Meta (Facebook + Instagram): Papeles al día
+
+Seguir la skill `meta-ads-campana`. Regla de oro: Claude prepara todo; el usuario aprieta «Publicar» y paga.
+
+## Estado (19/12/2026)
+- [x] Videos verticales 9:16 listos (el usuario los recibió en el chat de Claude; no están en el repo):
+  - `video1_ia_final.mp4`: 19 s, IA (vidIQ) + voz en español + subtítulos + tarjeta final vencemipermiso.cl.
+  - `video2_cuestionario.mp4`: 22 s, grabación del cuestionario real, sin precios.
+- [x] Imágenes de la página: `fb_perfil.png` (logo, 720×720) y `fb_portada.png` (1640×624).
+- [x] Página de Facebook «Papeles al día» creada por el usuario, tipo **Empresa**.
+- [ ] Página: quitar categorías «Sitio web de noticias y medios» y «Servicio de ingeniería»; dejar «Sitio web de educación» y agregar «Servicio de asesoría» o «Consultor».
+- [ ] Página: sitio web `https://vencemipermiso.cl`, correo `contacto@vencemipermiso.cl`, foto de perfil y portada. Sin teléfono ni dirección.
+- [ ] Biografía: «Herramienta gratis para migrantes en Chile: responde 5 preguntas y sabe qué trámite te toca, qué documentos juntar y cuándo postular. Sitio independiente, no somos SERMIG.»
+- [ ] Instagram (opcional) conectado a la página.
+- [ ] Cuenta publicitaria: preguntar al usuario (nueva en CLP o la de Casa Útil 875832218890437).
+- [ ] Campaña armada y revisada; el usuario publica.
+
+## Campaña
+- Nombre: `Papeles al dia - Avisos - Trafico Chile - 3 dias`
+- Objetivo: **Tráfico** (clics al sitio). **Sin píxel**: la política de privacidad dice que el sitio no usa herramientas de publicidad.
+- Presupuesto: **$10.000 CLP en total** (≈ $3.334 por día), 3 días.
+- Ubicación: Chile. Edad 20–55. Ubicaciones Advantage+, **excluir Audience Network**.
+- Público: amplio, o intereses en migración, Venezuela, Colombia, Perú, Bolivia, Haití. Nunca segmentar por origen étnico.
+- 2 anuncios (uno por video) para ver cuál funciona mejor.
+- URL: `https://vencemipermiso.cl/?utm_source=meta&utm_medium=paid&utm_campaign=avisos-2026-12`
+- Llamado a la acción: **Más información**.
+- Mejoras automáticas con IA de Meta: **apagadas**.
+- Texto principal: «¿Se te vence el permiso en Chile? Responde 5 preguntas gratis y descubre qué trámite te toca, qué documentos necesitas y desde qué fecha puedes postular. Te avisamos por correo antes de que venza. Sitio independiente: no somos SERMIG.»
+- Título: «Tu trámite migratorio en 1 minuto, gratis»
+- Descripción: «Sin registro y sin ClaveÚnica»
+- Nunca prometer aprobación ni usar nombres, logos o colores de SERMIG o gob.cl.
+- Meta puede tratarlo como anuncio de **tema social** (migración) y pedir verificar identidad o el aviso «Pagado por». Si lo rechaza, leer el motivo y proponer el ajuste.
+
+## Seguimiento
+- 24 h: ¿aprobado y entregando?
+- 72 h: gasto, alcance, clics, CTR, CPC. Comparar con inscripciones nuevas en Tally (`OQPjd8`, Submissions).
+- CTR < 1 % → cambiar el video o el texto.
