@@ -1,0 +1,26 @@
+name: Avisos de vencimiento
+
+on:
+  schedule:
+    - cron: "17 12 * * *"   # todos los días, cerca de las 9:00 de Chile
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Solo probar (no envía correos)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  avisos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enviar avisos
+        env:
+          TALLY_API_KEY: ${{ secrets.TALLY_API_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.prueba && '1' || '0' }}
+        run: python3 tools/avisos.py
