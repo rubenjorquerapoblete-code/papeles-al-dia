@@ -100,7 +100,8 @@ a{color:inherit}h1,h2{font-family:"Space Grotesk",Inter,sans-serif;line-height:1
 .cta{background:var(--mint);color:#0b0b0b;border-radius:16px;padding:20px;margin:28px 0}.cta a{display:inline-block;background:#0b0b0b;color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px;margin-top:8px}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}
 .btn{display:inline-block;background:#0b0b0b;color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px}
-footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0;font-size:14px}footer ul{padding-left:18px}"""
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0;font-size:14px}footer ul{padding-left:18px}
+table{border-collapse:collapse;width:100%;margin:8px 0 16px;font-size:14px}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;overflow-wrap:normal}th{background:var(--soft)}"""
 
 def header():
     return f'''<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Papeles al día, inicio"><svg viewBox="0 0 64 64" aria-hidden="true">{LOGO}</svg><span><b>Papeles al día</b><small>Trámites migratorios en Chile</small></span></a></div></header>
@@ -207,6 +208,66 @@ def sub_guias():
             "desc": corta(t["resumen"], 150), "lead": t["resumen"], "body": body, "faq": [(f"¿Cómo se hace la {t['nombre'].lower()}?", " ".join(t["pasos"][:3]) or t["resumen"])]})
     return out
 GUIAS += sub_guias()
+
+# Guías de trámites que no son residencia (fichas de SERMIG leídas el 19/12/2026)
+OF = "https://serviciomigraciones.cl"
+GUIAS += [
+ {"slug": "nacionalidad-chilena",
+  "title": "Nacionalidad chilena 2026: requisitos de la carta de nacionalización",
+  "desc": "Requisitos para nacionalizarse chileno: 5 años con residencia definitiva (2 si tienes vínculo con chileno), documentos, costo de $39.742 y dónde postular.",
+  "h1": "Nacionalidad chilena: requisitos de la carta de nacionalización",
+  "lead": "La carta de nacionalización es la forma en que una persona extranjera obtiene la nacionalidad chilena. Aquí tienes quién puede pedirla, los documentos y dónde se postula, según la ficha del Servicio Nacional de Migraciones (SERMIG).",
+  "body": [
+   ("¿Quién puede pedirla?", "<ul><li><b>Sin vínculo con chilenos:</b> mayor de 18 años, con <b>residencia definitiva vigente</b> y <b>5 años o más</b> viviendo en Chile, contados desde que obtuviste el estampado electrónico de la residencia temporal que dio origen a tu definitiva.</li><li><b>Con vínculo con chilenos:</b> residente definitivo con <b>2 años de residencia continua</b>, contados igual, que sea cónyuge de chileno o chilena (al menos 2 años de matrimonio inscrito en Chile y viviendo juntos), pariente por sangre hasta el segundo grado (hijo, nieto, abuelo, hermano) o adoptado por chileno, o hijo de padre o madre que perdió la nacionalidad chilena antes de su nacimiento.</li><li><b>Hijos de 14 a 17 años</b> de extranjeros, con residencia definitiva y 5 años en Chile, con autorización notarial de sus padres.</li><li><b>Menores de 18 años</b> hijos de una persona refugiada que ya se nacionalizó.</li></ul><p>Nacionalizarse no es obligatorio: puedes seguir con tu residencia definitiva.</p>"),
+   ("¿Dónde se pide?", "<p>Solo desde Chile, en el Portal de Trámites Digitales de SERMIG (tramites.serviciomigraciones.cl), entrando con <b>ClaveÚnica</b>.</p>"),
+   ("Documentos generales", "<ul><li>Hoja de identificación del pasaporte escaneada (si no tienes, el documento de identidad de tu país o un certificado consular).</li><li>Certificado de antecedentes penales de tu país, apostillado o legalizado y traducido si corresponde (mayores de 18 años).</li><li>Certificado de viajes de la PDI, solo si entraste a Chile siendo menor de edad y no puedes obtener los antecedentes de tu país.</li><li>Fotografía reciente a color, fondo blanco, sin lentes ni gorro, en JPG o PNG.</li></ul>"),
+   ("Documentos de tu trabajo", "<ul><li>Un documento que pruebe la actividad que haces hoy en Chile.</li><li>La <b>Carpeta Tributaria Regular para Créditos</b> del SII, para mostrar que tus impuestos están al día.</li><li>El <b>Certificado de Deudas Fiscales</b> de la Tesorería (TGR).</li><li>Si eres socio de una empresa, lo mismo por cada empresa.</li></ul>"),
+   ("Documentos si tienes vínculo con chilenos", "<ul><li><b>Cónyuge:</b> certificado de matrimonio inscrito en Chile, certificado de nacimiento del cónyuge y documentos que prueben que viven juntos hoy y desde hace 2 años.</li><li><b>Padre o madre de hijo chileno:</b> certificado de nacimiento de tus hijos chilenos.</li><li><b>Nieto, abuelo o hermano:</b> certificados de nacimiento que prueben el vínculo.</li></ul>"),
+   ("¿Cuánto cuesta?", "<p>El arancel de la carta de nacionalización es de <b>$39.742</b>, según la tabla de aranceles de SERMIG. Paga solo por los canales oficiales.</p>"),
+   ("¿Cómo sé en qué va mi solicitud?", '<p>En el Portal de Trámites Digitales, en “Consulta estado de trámite”, con tu ClaveÚnica. Mira nuestra guía para <a href="/consultar-estado-solicitud-sermig/">consultar el estado de tu solicitud</a>. Mantén tus documentos vigentes: SERMIG puede pedirlos de nuevo al revisar tu caso.</p>'),
+   ("Fuente oficial", f'<p>Ficha de SERMIG: <a href="{OF}/nacionalidad/" rel="nofollow">Nacionalidad</a>. Revisa ahí los requisitos antes de postular.</p>'),
+  ],
+  "faq": [
+   ("¿Cuántos años necesito para nacionalizarme chileno?", "5 años o más con residencia en Chile si no tienes vínculo con chilenos, o 2 años si eres cónyuge, pariente cercano o adoptado de chileno, contados desde el estampado electrónico. En ambos casos debes tener residencia definitiva vigente."),
+   ("¿Cuánto cuesta la carta de nacionalización en Chile?", "El arancel publicado por SERMIG es de $39.742."),
+   ("¿Es obligatorio nacionalizarse al tener la residencia definitiva?", "No. Solicitar la nacionalización no es una obligación."),
+  ]},
+ {"slug": "consultar-estado-solicitud-sermig",
+  "title": "Cómo consultar el estado de tu solicitud en SERMIG (2026)",
+  "desc": "Cómo ver en qué etapa está tu solicitud de residencia o nacionalidad en SERMIG y qué significa cada etapa: recepcionada, análisis, documentos, resolución y firma.",
+  "h1": "Cómo consultar el estado de tu solicitud en SERMIG",
+  "lead": "Si ya postulaste a una residencia temporal, a la residencia definitiva o a la nacionalidad, puedes ver en línea en qué etapa va tu solicitud. Esto es lo que significa cada etapa, según SERMIG.",
+  "body": [
+   ("¿Dónde lo veo?", "<p>Entra al Portal de Trámites Digitales de SERMIG (tramites.serviciomigraciones.cl) y elige <b>“Consulta estado de trámite”</b>. Inicia sesión con tu <b>ClaveÚnica</b> o con la cuenta del portal que usaste para postular. Ten a mano el <b>número (ID) de tu solicitud</b>: aparece en el correo de envío y en tu historial de trámites.</p><p>Revisa también el correo con el que postulaste: ahí llegan los avisos de SERMIG.</p>"),
+   ("Las etapas (residencia definitiva)", "<ol><li><b>Recepcionada:</b> SERMIG recibió tu solicitud. El comprobante de envío solo prueba que la enviaste.</li><li><b>Análisis:</b> SERMIG la está revisando. Si la acoge, te llega por correo el <b>certificado de residencia definitiva en trámite</b>.</li><li><b>Solicitud de documentos adicionales o pago de derechos:</b> solo en algunos casos. Entra a la bandeja de entrada del portal, busca tu solicitud y presiona “Ir al trámite”.</li><li><b>Resolución:</b> SERMIG está preparando la respuesta.</li><li><b>Firma:</b> la autoridad está revisando la resolución.</li><li><b>Resuelta y notificada:</b> la respuesta llegó a tu correo y a la bandeja del portal.</li></ol>"),
+   ("Si te piden documentos o te avisan un rechazo", "<p>Si SERMIG te envía una <b>notificación previa al rechazo</b>, tienes <b>10 días hábiles</b> desde el envío para presentar descargos con documentos que respalden tu caso. Si los envías a tiempo, vuelve a evaluar tu solicitud.</p><p>Si tu certificado de residencia definitiva en trámite vence mientras esperas, puedes pedir una <b>ampliación</b> en el mismo portal.</p>"),
+   ("Cuando te la aprueban", '<p>Desde que SERMIG te notifica la residencia definitiva tienes <b>30 días corridos</b> para pedir hora en el Registro Civil para tu cédula. Si no lo haces, es una infracción con multa. Mira el <a href="/paso-a-paso-residencia-temporal/">paso a paso hasta la cédula</a>.</p>'),
+   ("Fuente oficial", f'<p>Ficha de SERMIG: <a href="{OF}/residencia-definitiva/etapas/" rel="nofollow">Etapas de la solicitud de residencia definitiva</a>.</p>'),
+  ],
+  "faq": [
+   ("¿Cómo consulto mi solicitud de residencia con ClaveÚnica?", "Entra al Portal de Trámites Digitales de SERMIG, elige “Consulta estado de trámite” e inicia sesión con tu ClaveÚnica o con la cuenta del portal."),
+   ("¿Qué hago si me llega una notificación previa al rechazo?", "Tienes 10 días hábiles desde el envío de la notificación para entregar documentos que respalden tu caso, en la bandeja de entrada del portal."),
+  ]},
+ {"slug": "multas-migratorias",
+  "title": "Multas migratorias en Chile 2026: cuánto se paga y cómo declararla",
+  "desc": "Multas por permiso vencido, trabajar sin autorización o no pedir la cédula a tiempo: tabla en UTM con 50% de rebaja al declarar tu infracción en SERMIG.",
+  "h1": "Multas migratorias en Chile: cuánto se paga y cómo declararla",
+  "lead": "Si tu permiso venció, trabajaste sin autorización o no pediste hora para tu cédula a tiempo, puedes declarar tu infracción en línea y pagar la multa con 50% de rebaja. Así lo explica SERMIG.",
+  "body": [
+   ("¿Cuándo se declara una infracción?", "<p>Solo si <b>entraste a Chile por un paso habilitado</b> y cometiste alguna de estas infracciones:</p><ul><li>Seguir en Chile con el <b>permiso vencido</b>.</li><li><b>Trabajar</b> sin un permiso que lo autorice.</li><li>No pedir hora para la <b>cédula</b> dentro de los 30 días siguientes a obtener tu residencia (mayores de 18 años).</li></ul><p>Si SERMIG te pide declarar una infracción en una notificación, declárala con el artículo que indica: si no, tu solicitud no podrá avanzar.</p>"),
+   ("¿Por qué conviene hacerlo?", "<ul><li>Con una multa sin pagar <b>no puedes salir de Chile</b>.</li><li>Tus otros trámites migratorios quedan <b>suspendidos</b> hasta que la resuelvas.</li><li>Si la declaras tú, la multa se <b>rebaja en un 50%</b>.</li><li>La multa <b>sube</b> mientras más días pasen.</li></ul><p>Niños, niñas y adolescentes no pagan multas migratorias.</p>"),
+   ("Cómo se hace", "<ol><li>Entra al Portal de Trámites Digitales de SERMIG con tu ClaveÚnica o tu cuenta, al trámite “Declaración de infracción”. Se puede hacer desde Chile o desde el extranjero.</li><li>Elige la infracción y escribe las fechas: la de vencimiento está en tu Tarjeta Única Migratoria (turistas) o en tu estampado electrónico (residencia temporal).</li><li>El sistema calcula la multa en UTM.</li><li>Decide si presentas <b>descargos</b> (10 días hábiles para adjuntar documentos y unos 15 días hábiles de revisión) o si aceptas la multa.</li><li>Paga en línea en la Tesorería con tarjeta de débito o crédito. Tienes 10 días hábiles desde la notificación.</li><li>Descarga la resolución y el comprobante, y <b>finaliza el trámite</b> en el portal.</li></ol>"),
+   ("Tabla: permiso vencido", "<p>Valores en UTM, ya con el 50% de rebaja por declarar.</p><table><tr><th>Días de irregularidad</th><th>Primera vez</th><th>Reincidente</th></tr><tr><td>1 a 90</td><td>0,25</td><td>1</td></tr><tr><td>91 a 120</td><td>0,5</td><td>2</td></tr><tr><td>121 a 180</td><td>1,5</td><td>2,5</td></tr><tr><td>181 a 270</td><td>2,5</td><td>3,5</td></tr><tr><td>271 a 360</td><td>3</td><td>4,5</td></tr><tr><td>361 o más</td><td>4</td><td>5</td></tr></table>"),
+   ("Tabla: trabajar sin autorización y cédula", "<table><tr><th>Trabajar sin autorización</th><th>Primera vez</th><th>Reincidente</th></tr><tr><td>1 a 90 días</td><td>0,25</td><td>1</td></tr><tr><td>91 a 180 días</td><td>0,5</td><td>1,5</td></tr><tr><td>181 a 270 días</td><td>0,75</td><td>2</td></tr><tr><td>271 días o más</td><td>1</td><td>2,5</td></tr></table><table><tr><th>Retraso en pedir hora para la cédula</th><th>Primera vez</th><th>Reincidente</th></tr><tr><td>1 a 30 días</td><td>0,25</td><td>0,5</td></tr><tr><td>31 días o más</td><td>0,5</td><td>1</td></tr></table><p>El valor de la UTM en pesos cambia cada mes: revísalo en sii.cl.</p>"),
+   ("Evita la multa", '<p>La mejor forma es no dejar vencer tu permiso. Te avisamos gratis por correo 90, 60 y 30 días antes: <a href="/">calcula tus fechas</a>. Si tu permiso ya venció, pide orientación gratuita antes de hacer cualquier trámite.</p>'),
+   ("Fuente oficial", f'<p>Ficha de SERMIG: <a href="{OF}/declarar-infraccion/" rel="nofollow">Declaración de infracción y cálculo de multa</a>.</p>'),
+  ],
+  "faq": [
+   ("¿Cuánto es la multa por permiso vencido en Chile?", "Si la declaras tú, la primera vez va desde 0,25 UTM (1 a 90 días) hasta 4 UTM (361 días o más). Los valores ya incluyen la rebaja del 50%."),
+   ("¿Puedo salir de Chile con una multa migratoria sin pagar?", "No. Para salir del país debes pagar todas las multas por infracciones migratorias."),
+   ("¿Cuánto tiempo tengo para pagar la multa?", "10 días hábiles desde la notificación de la resolución."),
+  ]},
+]
 
 SERVICIO = {"slug": "preparacion-de-tramites", "title": "Revisión de documentos para trámites migratorios en Chile | Papeles al día",
  "h1": "Revisamos tus documentos antes de que postules",
