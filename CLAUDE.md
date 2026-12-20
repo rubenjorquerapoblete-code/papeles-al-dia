@@ -54,3 +54,6 @@ Dominio vencemipermiso.cl: listo (NIC Chile → Cloudflare, 4 A + 1 CNAME en sol
   - `analizar_video.py`: pasa lo que se habla a texto en su idioma original, sin traducir, con la hora de cada frase, y saca imágenes del video.
   - `captura_pantalla.py`: toma una foto de la pantalla para analizarla.
 - Si el computador no está conectado, dilo y pide que te envíe la captura o el video.
+
+## Idioma (dueño, 20-12-2026)
+- Responder **siempre en español**, en todos los proyectos: mensajes, resúmenes finales, preguntas y avisos.
