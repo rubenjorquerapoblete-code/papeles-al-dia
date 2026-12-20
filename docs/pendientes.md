@@ -74,3 +74,7 @@ Actualizar este archivo cada vez que se termine algo. Antes de empezar una tarea
 
 ## Redes sociales (19-12-2026)
 - **Instagram de Papeles al día:** revisar si ya existe y conectarlo a la página de Facebook. Usted solo inicia sesión; Claude prepara textos, imágenes y la programación de publicaciones.
+
+## Revisiones diarias automáticas
+Registro corto de cada revisión diaria (tarea programada). La siguiente revisión mira las respuestas de Tally posteriores a la fecha de la última línea.
+- 20/12/2026 13:25 UTC: Tally `OQPjd8` con 2 respuestas en total, ambas pruebas del dueño del 17/12 (nadie nuevo). Sitio y las 36 URL del sitemap responden 200. SERMIG sin cambios: ninguna ficha usada fue modificada después del 17/12/2026 (aranceles modificada el 01/12/2026); definitiva $142.726, carta de nacionalización $39.742 y prórroga de transitoria USD 100 siguen iguales; plazo de 90 días y 24 meses sin cambio.
