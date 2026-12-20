@@ -48,3 +48,9 @@ Dominio vencemipermiso.cl: listo (NIC Chile → Cloudflare, 4 A + 1 CNAME en sol
 - El dueño solo hace lo que exige pagar, poner una contraseña o iniciar sesión. Todo lo demás lo hace Claude.
 - **Guardar directo en `main`** (autorizado por el dueño, 19-12-2026): al terminar, Claude sube los cambios a `main` sin pedir Merge. Excepción: lo que se publica en un sitio público o llega a clientes espera la aprobación del dueño en una solicitud de cambio.
 - En este proyecto todo lo que llega a `main` se publica en vencemipermiso.cl: cambios a páginas, guías o textos del sitio esperan aprobación; los de `docs/` y `.claude/` pueden ir directo.
+
+## Ver la pantalla y entender videos del dueño (20-12-2026)
+- Si el dueño pide revisar algo de su pantalla o un video, no le pidas que lo describa ni lo copie: conecta la carpeta «Proyectos Claude» de su computador (él aprueba la conexión una vez por sesión) y usa las herramientas de `D:\Proyectos Claude\_herramientas` (guía en su `LEEME.md`):
+  - `analizar_video.py`: pasa lo que se habla a texto en su idioma original, sin traducir, con la hora de cada frase, y saca imágenes del video.
+  - `captura_pantalla.py`: toma una foto de la pantalla para analizarla.
+- Si el computador no está conectado, dilo y pide que te envíe la captura o el video.
