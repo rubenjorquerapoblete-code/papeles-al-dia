@@ -10,3 +10,4 @@ Las respuestas anteriores al 19-12-2026 están en `docs/plan.md`, `docs/pendient
 - Facebook: la página Papeles al día ya existe; los anuncios usan la cuenta publicitaria de Casa Útil, pero van con la página Papeles al día.
 - Guardar directo en `main` sin pedir Merge (19-12-2026). Excepción: lo que se publica en un sitio público o llega a clientes espera su aprobación en una solicitud de cambio.
 - Idioma: responder SIEMPRE en español en todos los proyectos, también los mensajes finales y avisos (20-12-2026).
+- Meta (22-12-2026): no se usa Meta for Developers; no crear clave ni aplicación. La campaña se arma en el Administrador de anuncios desde el Chrome del dueño, se deja en borrador, y él aprieta «Publicar» y maneja los pagos.

@@ -15,6 +15,8 @@ Seguir la skill `meta-ads-campana`. Regla de oro: Claude prepara todo; el usuari
 - [ ] Instagram (opcional) conectado a la página.
 - [x] Cuenta publicitaria: la de Casa Útil, 875832218890437 (CLP), elegida por el usuario el 19/12/2026. Cuidado: la identidad del anuncio debe ser la página Papeles al día, no Casa Útil.
 - [ ] Campaña armada y revisada; el usuario publica.
+  - 22/12/2026: no se pudo armar desde una sesión en la nube (no controla Chrome). Hay que hacerlo en una sesión **local** en el computador del dueño, con la extensión Claude en Chrome.
+  - 22/12/2026: los dos videos no estaban en `C:\Users\LEGION\Downloads` (solo `fb_perfil.png` y `fb_portada.png`). Descargarlos del chat donde se entregaron antes de empezar.
 
 ## Campaña
 - Nombre: `Papeles al dia - Avisos - Trafico Chile - 3 dias`
